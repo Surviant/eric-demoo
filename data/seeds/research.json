@@ -1,0 +1,2367 @@
+[
+ {
+  "storeId": "american-rag-cie",
+  "summary": [
+   "21 denim brands found from 6 pages.",
+   "1 sale item excluded from margin estimates."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "AMO",
+    "lowestPrice": 286,
+    "highestPrice": 328,
+    "typicalPrice": 298,
+    "stylesSeen": 9,
+    "storeCostRange": [
+     119.2,
+     149
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      149,
+      178.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      216,
+      216
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/esme",
+     "https://americanrag.com/products/143-2",
+     "https://americanrag.com/products/regina-1",
+     "https://americanrag.com/products/regina",
+     "https://americanrag.com/products/frida-wide-leg-1",
+     "https://americanrag.com/products/billie-1",
+     "https://americanrag.com/products/143",
+     "https://americanrag.com/products/frida-wide-leg-admire",
+     "https://americanrag.com/products/annette-persuasion"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "ART COMMUNITY",
+    "lowestPrice": 388,
+    "highestPrice": 388,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/denim-straight-leg-pant"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "BLUE BLUE JAPAN",
+    "lowestPrice": 334,
+    "highestPrice": 334,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/unisex-wide-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "DL1961",
+    "lowestPrice": 259,
+    "highestPrice": 299,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/sienna-low-slung-jeans-1",
+     "https://americanrag.com/products/kaylen-loose-straight-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "EDYSON",
+    "lowestPrice": 248,
+    "highestPrice": 258,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/jack-barrel-1",
+     "https://americanrag.com/products/paul-relaxed-low-rise"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "HEY GANG",
+    "lowestPrice": 295,
+    "highestPrice": 375,
+    "typicalPrice": 295,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     118,
+     147.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      147.5,
+      177
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      213,
+      213
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/the-loose-crop",
+     "https://americanrag.com/products/the-loose-crop-washed-black",
+     "https://americanrag.com/products/the-loose-crop-selvedge",
+     "https://americanrag.com/products/the-loose-crop-earle-wash"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "L'AGENCE",
+    "lowestPrice": 295,
+    "highestPrice": 295,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/joanne-wide-leg"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "LEVI'S",
+    "lowestPrice": 99,
+    "highestPrice": 295,
+    "typicalPrice": 110,
+    "stylesSeen": 17,
+    "storeCostRange": [
+     44,
+     55
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      55,
+      66
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      28,
+      28
+     ],
+     "percent": [
+      25,
+      25
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/blue-tab-145-marker-loose-bt-kite",
+     "https://americanrag.com/products/blue-tab-145-marker-loose-bt-flyer",
+     "https://americanrag.com/products/blue-tab-511-bt-511-black-rinse",
+     "https://americanrag.com/products/baggy-barrel-max-volume",
+     "https://americanrag.com/products/501-og-chemicals",
+     "https://americanrag.com/products/505-jack-of-all-trades",
+     "https://americanrag.com/products/578-baggy-bags-to-riches-1",
+     "https://americanrag.com/products/501-levis-original-a-soft",
+     "https://americanrag.com/products/517-b00tcut-tough-as-boots",
+     "https://americanrag.com/products/578-baggy-vtg-bags",
+     "https://americanrag.com/products/501-og-never-settle-stretch",
+     "https://americanrag.com/products/blue-tab-marker-loose-blue-wel",
+     "https://americanrag.com/products/505-bt-blue-deep-well",
+     "https://americanrag.com/products/501-90s-ankle-by-your-side",
+     "https://americanrag.com/products/baggy-dad-barrel-rebel-edge",
+     "https://americanrag.com/products/ribcage-full-length-automate",
+     "https://americanrag.com/products/low-loose-rose-up-ll"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "MOTHER",
+    "lowestPrice": 268,
+    "highestPrice": 268,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/the-half-pipe-ankle-1"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "NAKED & FAMOUS",
+    "lowestPrice": 189,
+    "highestPrice": 195,
+    "typicalPrice": 195,
+    "stylesSeen": 5,
+    "storeCostRange": [
+     78,
+     97.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      97.5,
+      117
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      113,
+      113
+     ],
+     "percent": [
+      58,
+      58
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/weird-guy-black-cobra-stretch",
+     "https://americanrag.com/products/maudie-linen-blend",
+     "https://americanrag.com/products/www-hard-twist-herringbone",
+     "https://americanrag.com/products/bestie-linen-blend",
+     "https://americanrag.com/products/www-secret-agent"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "NICHOLAS DALEY",
+    "lowestPrice": 506,
+    "highestPrice": 506,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/carpenter-jean-1"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "PAIGE",
+    "lowestPrice": 199,
+    "highestPrice": 305,
+    "typicalPrice": 219,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     87.6,
+     109.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      109.5,
+      131.4
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      137,
+      137
+     ],
+     "percent": [
+      63,
+      63
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/normandie-black-shadow",
+     "https://americanrag.com/products/normandie-cellar",
+     "https://americanrag.com/products/rylann",
+     "https://americanrag.com/products/anessa-31in-welt"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "RAILCAR FINE GOODS",
+    "lowestPrice": 238,
+    "highestPrice": 268,
+    "typicalPrice": 238,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     95.2,
+     119
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      119,
+      142.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      156,
+      156
+     ],
+     "percent": [
+      66,
+      66
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/rebels-x111-modern-straight-le",
+     "https://americanrag.com/products/rebels-x110-modern-straight-le",
+     "https://americanrag.com/products/emily-x122-shadow-wabash"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "RE/DONE",
+    "lowestPrice": 256,
+    "highestPrice": 295,
+    "typicalPrice": 295,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     118,
+     147.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      147.5,
+      177
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      213,
+      213
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/loosie",
+     "https://americanrag.com/products/beau-jean-cuffed",
+     "https://americanrag.com/products/lean-jean"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "RRL",
+    "lowestPrice": 459,
+    "highestPrice": 459,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/slim-fit-selvedge-jean"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "SNOW PEAK",
+    "lowestPrice": 220,
+    "highestPrice": 220,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/takibi-denim-pants-1"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "SON OF THE CHEESE",
+    "lowestPrice": 450,
+    "highestPrice": 450,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/wide-denim-5-pocket-pants-1",
+     "https://americanrag.com/products/wide-denim-5-pocket-pants"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "STUSSY",
+    "lowestPrice": 160,
+    "highestPrice": 160,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/new-classic-jean"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "THE TINY BIG SISTER",
+    "lowestPrice": 200,
+    "highestPrice": 250,
+    "typicalPrice": 225,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     90,
+     112.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      112.5,
+      135
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      143,
+      143
+     ],
+     "percent": [
+      64,
+      64
+     ]
+    },
+    "evidenceUrls": [
+     "https://americanrag.com/products/stripes-denim",
+     "https://americanrag.com/products/emb-horses-denim",
+     "https://americanrag.com/products/denim-roses-embroidery"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "W'MENSWEAR",
+    "lowestPrice": 570,
+    "highestPrice": 570,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/boro-work-jean"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "WON HUNDRED",
+    "lowestPrice": 225,
+    "highestPrice": 225,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://americanrag.com/products/alexandra",
+     "https://americanrag.com/products/alexandra-liu-blue"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:25:14.271Z"
+ },
+ {
+  "storeId": "anastasia-boutique",
+  "summary": [
+   "1 denim brand found from 4 pages.",
+   "0 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "info@anastasiaboutique.com",
+  "brands": [
+   {
+    "brand": "Couldn't determine",
+    "lowestPrice": 410,
+    "highestPrice": 410,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://anastasiaboutique.com/products/jean-paul-gaultier-striped-jeans"
+    ],
+    "marginNote": "Brand couldn't be determined"
+   },
+   {
+    "brand": "Undercover",
+    "lowestPrice": 615,
+    "highestPrice": 615,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://anastasiaboutique.com/products/undercover-denim-pant"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:15:57.850Z"
+ },
+ {
+  "storeId": "ascot-shop",
+  "summary": [
+   "2 denim brands found from 3 pages.",
+   "0 sale items excluded from margin estimates."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "AG",
+    "lowestPrice": 198,
+    "highestPrice": 228,
+    "typicalPrice": 198,
+    "stylesSeen": 7,
+    "storeCostRange": [
+     79.2,
+     99
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      99,
+      118.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      134,
+      134
+     ],
+     "percent": [
+      68,
+      68
+     ]
+    },
+    "evidenceUrls": [
+     "https://ascotshop.com/products/everett-dark-blue",
+     "https://ascotshop.com/products/everett-black",
+     "https://ascotshop.com/products/tellis-black",
+     "https://ascotshop.com/products/tellis-desert-stone",
+     "https://ascotshop.com/products/everett-white",
+     "https://ascotshop.com/products/tellis-bundled",
+     "https://ascotshop.com/products/tellis-tailor"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Paige",
+    "lowestPrice": 179,
+    "highestPrice": 199,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://ascotshop.com/products/federal-black-shadow",
+     "https://ascotshop.com/products/federal-icecap"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:19:52.405Z"
+ },
+ {
+  "storeId": "ayi-san-diego",
+  "summary": [
+   "2 denim brands found from 3 pages.",
+   "0 sale items excluded from margin estimates."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "Laagam",
+    "lowestPrice": 160,
+    "highestPrice": 160,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://shop-ayi.com/products/dallas-indigo-denim-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "Still Here",
+    "lowestPrice": 325,
+    "highestPrice": 325,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://shop-ayi.com/products/cool-wide-leg-ccb",
+     "https://shop-ayi.com/products/cool-wide-leg-drawstring-jeans-copy-1"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:16:40.736Z"
+ },
+ {
+  "storeId": "denim-lab",
+  "summary": [
+   "12 denim brands found from 5 pages.",
+   "3 sale items excluded from margin estimates."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "7 for All Mankind",
+    "lowestPrice": 178,
+    "highestPrice": 248,
+    "typicalPrice": 198,
+    "stylesSeen": 18,
+    "storeCostRange": [
+     79.2,
+     99
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      99,
+      118.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      143,
+      143
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/7-for-all-mankind-slim-illusion-the-ankle-skinny",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-the-ankle-skinny-bair-denim",
+     "https://www.thedenimlab.com/products/the-slim-illusion-midrise-super-skinny-oldk-jeans",
+     "https://www.thedenimlab.com/products/the-kimmie-bootcut-jeans",
+     "https://www.thedenimlab.com/products/the-super-skinny-acb-jeans",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-standard-straight-leg-faded-black",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-straight-tapered-straight-leg-npac",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-standard-straight-leg-dark-wash",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-slimmy-luxe-performance",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-standard-straight-leg-blmi",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-the-straight-tapered-leg-monc",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-the-straight-tapered-leg",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-slimmy-slim-straight-leg-dark",
+     "https://www.thedenimlab.com/products/the-straight-tapered-straight-leg-luxe-performance-denim",
+     "https://www.thedenimlab.com/products/thestraighttaperedstraightlegdenim",
+     "https://www.thedenimlab.com/products/the-straight-tapered-straight-leg",
+     "https://www.thedenimlab.com/products/slimmy-slim-straight-leg",
+     "https://www.thedenimlab.com/products/7-for-all-mankind-straight-tapered-straight-leg"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "AG JEANS",
+    "lowestPrice": 178,
+    "highestPrice": 275,
+    "typicalPrice": 220,
+    "stylesSeen": 18,
+    "storeCostRange": [
+     88,
+     110
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      110,
+      132
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      165,
+      165
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedtheleggingankleinrapids",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedtheprimacigarettelegin08y-idh",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedthemilaanklesuperhigh-rise",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedthefarrahhigh-riseskinnyankle3y",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedtheex-boyfriendslimslouchyslim09y",
+     "https://www.thedenimlab.com/products/thelegginganklesuperskinnyankleag-eddenim",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedthefarrahskinnyankleinodb",
+     "https://www.thedenimlab.com/products/agjeansmilaanklein17yearsenduring",
+     "https://www.thedenimlab.com/products/thetellismodernslimstrawberry",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedthedylanslimskinnycharcoal",
+     "https://www.thedenimlab.com/products/the-everett-slim-straight-charcoal",
+     "https://www.thedenimlab.com/products/thetellismodernslimdenim",
+     "https://www.thedenimlab.com/products/the-tellis-modern-slim-blue",
+     "https://www.thedenimlab.com/products/theeverettslimstraightdenim",
+     "https://www.thedenimlab.com/products/thetellismodernslim",
+     "https://www.thedenimlab.com/products/thetellismodernslimblack",
+     "https://www.thedenimlab.com/products/thedylanslimskinny",
+     "https://www.thedenimlab.com/products/agadrianogoldschmiedthedylanslimskinnydestructed"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "CITIZENS OF HUMANITY",
+    "lowestPrice": 184,
+    "highestPrice": 239,
+    "typicalPrice": 224,
+    "stylesSeen": 11,
+    "storeCostRange": [
+     89.6,
+     112
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      112,
+      134.4
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      169,
+      169
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/oliviahighriseslimankleexposedflydenim",
+     "https://www.thedenimlab.com/products/citizens-of-humanity-core-slim-straight-leg-jeans-in-ultimate",
+     "https://www.thedenimlab.com/products/citizens-of-humanity-sid-straight-leg-jeans-in-crow",
+     "https://www.thedenimlab.com/products/citizens-of-humanity-sid-classic-straight-argo",
+     "https://www.thedenimlab.com/products/citizens-of-humanity-sid-classic-straight-leg-jeans-in-reese-wash",
+     "https://www.thedenimlab.com/products/citizensofhumanityclassicstraightinhayes",
+     "https://www.thedenimlab.com/products/citizensofhumanitygageclassicstraightinink",
+     "https://www.thedenimlab.com/products/citizensofhumanitybowerystandardintaylor",
+     "https://www.thedenimlab.com/products/citizensofhumanitysidstraightlegjeans",
+     "https://www.thedenimlab.com/products/bowerystandardslimdenim",
+     "https://www.thedenimlab.com/products/gageclassicstraight"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "DIESEL",
+    "lowestPrice": 178,
+    "highestPrice": 298,
+    "typicalPrice": 218,
+    "stylesSeen": 31,
+    "storeCostRange": [
+     87.2,
+     109
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      109,
+      130.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      163,
+      163
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/deisel-sandy-regular-slim-straight",
+     "https://www.thedenimlab.com/products/diesel-skinzee-low-sateen",
+     "https://www.thedenimlab.com/products/diesel-skinzee-slim-skinny-regular-waist",
+     "https://www.thedenimlab.com/products/diesel-skinzee-super-skinny-high-waist",
+     "https://www.thedenimlab.com/products/diesel-skinzee-super-skinny-low-waist-grey",
+     "https://www.thedenimlab.com/products/diesel-skinzee-low-waist-super-skinny",
+     "https://www.thedenimlab.com/products/safado-slim-straight-c84uh-jeans",
+     "https://www.thedenimlab.com/products/buster-trousers-smooth-grey-0839n-jeans",
+     "https://www.thedenimlab.com/products/dieselistortl32inblackdenim",
+     "https://www.thedenimlab.com/products/beltherl32trousers",
+     "https://www.thedenimlab.com/products/diesellarkeebeexregulartapered084tu",
+     "https://www.thedenimlab.com/products/diesel-buster-0848i",
+     "https://www.thedenimlab.com/products/diesel-safado-0842k",
+     "https://www.thedenimlab.com/products/busterl32denim",
+     "https://www.thedenimlab.com/products/diesel-narrot-red",
+     "https://www.thedenimlab.com/products/dieselbusterl32inblackdenim",
+     "https://www.thedenimlab.com/products/dieselsafadol32trousers",
+     "https://www.thedenimlab.com/products/dieseld-vider081atcarrot",
+     "https://www.thedenimlab.com/products/dieselbuster081aqtapered",
+     "https://www.thedenimlab.com/products/dieselmharkyl32trousersinblackdenim",
+     "https://www.thedenimlab.com/products/dieselteppharl32trousers84zc",
+     "https://www.thedenimlab.com/products/dieselteppharl32trousers69ac",
+     "https://www.thedenimlab.com/products/diesellarkeel32regularstraight084vg",
+     "https://www.thedenimlab.com/products/busterl32trousersdenim",
+     "https://www.thedenimlab.com/products/diesel-buster-0886z",
+     "https://www.thedenimlab.com/products/diesel-buster-0669f",
+     "https://www.thedenimlab.com/products/dieselteppharl32trousersdenim",
+     "https://www.thedenimlab.com/products/dieselteppharl32trousersslimcarrot084vi",
+     "https://www.thedenimlab.com/products/buster-l32-denim-dark-wash",
+     "https://www.thedenimlab.com/products/busterl32trousers900denim",
+     "https://www.thedenimlab.com/products/busterl32trousersblackdenim"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "DL-1961",
+    "lowestPrice": 158,
+    "highestPrice": 209,
+    "typicalPrice": 189,
+    "stylesSeen": 12,
+    "storeCostRange": [
+     75.6,
+     94.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      94.5,
+      113.4
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      134,
+      134
+     ],
+     "percent": [
+      71,
+      71
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/dl-1961chrissyultrahighriseskinnyporter",
+     "https://www.thedenimlab.com/products/maraanklemidriseinstasculpteverettstraight",
+     "https://www.thedenimlab.com/products/dl-1961florencemid-riseinstaculptskinnyinflorence",
+     "https://www.thedenimlab.com/products/dl-1961farrowcrophighriseskinnyintoledo",
+     "https://www.thedenimlab.com/products/dl-1961florencecropmidriseskinnyinsantafe",
+     "https://www.thedenimlab.com/products/dl-1961marguaxmid-riseinstasculptankleskinny",
+     "https://www.thedenimlab.com/products/dl-1961margauxmidriseankleskinnyshasta",
+     "https://www.thedenimlab.com/products/dl-1961chrissyultrahigh-riseinreeves",
+     "https://www.thedenimlab.com/products/dl-1961russell34slimstraightinsprout",
+     "https://www.thedenimlab.com/products/dl-1961hunterskinny",
+     "https://www.thedenimlab.com/products/dl-1961coopertaperedslim",
+     "https://www.thedenimlab.com/products/nick-smart-denim"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "HUDSON",
+    "lowestPrice": 189,
+    "highestPrice": 189,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/hudson-midrise-collin"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "J BRAND",
+    "lowestPrice": 158,
+    "highestPrice": 286,
+    "typicalPrice": 224,
+    "stylesSeen": 16,
+    "storeCostRange": [
+     89.6,
+     112
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      112,
+      134.4
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      169,
+      169
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/mid-rise-skinny-sustainable-denim-in-moral-jeans",
+     "https://www.thedenimlab.com/products/jbrand-roux-mid-rise-biker-crop",
+     "https://www.thedenimlab.com/products/jbrand-lo",
+     "https://www.thedenimlab.com/products/jbrand-stacked-super-skinny",
+     "https://www.thedenimlab.com/products/jbrand-maria-high-rise-skinny-leg",
+     "https://www.thedenimlab.com/products/kamila-mid-rise-back-zip-skinny",
+     "https://www.thedenimlab.com/products/jbrand811skinnyjeansinreflecting",
+     "https://www.thedenimlab.com/products/jbrand",
+     "https://www.thedenimlab.com/products/womensdenim",
+     "https://www.thedenimlab.com/products/madame-mid-rise-super-skinny-luxe-satin-denim",
+     "https://www.thedenimlab.com/products/j-brand-tyler-slim-fit-in-wilde",
+     "https://www.thedenimlab.com/products/j-brand-tyler-slim-fit-in-resin",
+     "https://www.thedenimlab.com/products/j-brand-kane-straight-fit-in-auburn",
+     "https://www.thedenimlab.com/products/j-brand-kane-straight-fit-in-industrial",
+     "https://www.thedenimlab.com/products/jbrand-kane-straight-fit-in-black",
+     "https://www.thedenimlab.com/products/jbrand-kane-straight-fit-in-cohen"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "JACK & JONES",
+    "lowestPrice": 59,
+    "highestPrice": 109,
+    "typicalPrice": 79,
+    "stylesSeen": 11,
+    "storeCostRange": [
+     31.6,
+     39.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      39.5,
+      47.4
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      24,
+      24
+     ],
+     "percent": [
+      30,
+      30
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/timleonge067slimfitjeans",
+     "https://www.thedenimlab.com/products/jackjonesmenssuperstretchslimfitclarkjeans",
+     "https://www.thedenimlab.com/products/timoriginalslimstraight-fitjeans009noos",
+     "https://www.thedenimlab.com/products/glenfoxam892noos",
+     "https://www.thedenimlab.com/products/jjtimoriginalcr006noos",
+     "https://www.thedenimlab.com/products/jjtimoriginalam814",
+     "https://www.thedenimlab.com/products/jjtimoriginalam014noos",
+     "https://www.thedenimlab.com/products/jjglennfelixam458pcwspsnoos",
+     "https://www.thedenimlab.com/products/jjmikeoriginalam761noos",
+     "https://www.thedenimlab.com/products/jjmikeoriginalam771noos",
+     "https://www.thedenimlab.com/products/jjglennjjfelixam668noos"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "JOE’S",
+    "lowestPrice": 165,
+    "highestPrice": 198,
+    "typicalPrice": 178,
+    "stylesSeen": 18,
+    "storeCostRange": [
+     71.2,
+     89
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      89,
+      106.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      123,
+      123
+     ],
+     "percent": [
+      69,
+      69
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/theiconankle",
+     "https://www.thedenimlab.com/products/flawlessmidriseskinny",
+     "https://www.thedenimlab.com/products/theiconanklemidriseskinnyankle",
+     "https://www.thedenimlab.com/products/joesjeanstheiconankleinkamala",
+     "https://www.thedenimlab.com/products/joeswomensmidriseskinnygeorgina",
+     "https://www.thedenimlab.com/products/joes-tailored-fit-in-clive-denim",
+     "https://www.thedenimlab.com/products/joes-brixton-straightnarrow-lino",
+     "https://www.thedenimlab.com/products/joes-brixton-straightnarrow-in-driss",
+     "https://www.thedenimlab.com/products/joes-vintage-the-classic-in-emile",
+     "https://www.thedenimlab.com/products/joes-brixton-straightnarrow-feras",
+     "https://www.thedenimlab.com/products/joes-slim-fit-in-jase",
+     "https://www.thedenimlab.com/products/joes-brixton-straightnarrow-in-wiley",
+     "https://www.thedenimlab.com/products/joes-vintage-reserve-in-bastiaan",
+     "https://www.thedenimlab.com/products/brixton-straightnarrow-dark-charcoal",
+     "https://www.thedenimlab.com/products/thebrixtonstraightandnarrow-kinetic",
+     "https://www.thedenimlab.com/products/joestheasherslimfitinelio",
+     "https://www.thedenimlab.com/products/the-brixton-straight-and-narrow-dean",
+     "https://www.thedenimlab.com/products/thebrixtonstraightandnarrow-flynn-1"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "LEVI’S",
+    "lowestPrice": 69.5,
+    "highestPrice": 138,
+    "typicalPrice": 98,
+    "stylesSeen": 23,
+    "storeCostRange": [
+     39.2,
+     49
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      49,
+      58.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      43,
+      43
+     ],
+     "percent": [
+      44,
+      44
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/724-high-rise-slim-straight-jeans",
+     "https://www.thedenimlab.com/products/501-original-fit-distressed-medium-wash-high-rise-jeans",
+     "https://www.thedenimlab.com/products/womens-wedgie-jeans",
+     "https://www.thedenimlab.com/products/501-original-fit-straight-leg-jeans",
+     "https://www.thedenimlab.com/products/womens-relaxed-boyfriend-tapered-leg-jeans",
+     "https://www.thedenimlab.com/products/wedgie-ripped-high-waist-crop-straight-leg-jeans",
+     "https://www.thedenimlab.com/products/70s-high-rise-flare-jeans",
+     "https://www.thedenimlab.com/products/womens-501-original-fit-jeans",
+     "https://www.thedenimlab.com/products/levis-724-high-rise-straight-dark-wash",
+     "https://www.thedenimlab.com/products/levis-high-rise-skinny-leg-tapered-mom-jeans",
+     "https://www.thedenimlab.com/products/levis-womens-premium-501-crop-jeans-1",
+     "https://www.thedenimlab.com/products/501-skinny-high-rise-denim-jeans-grey",
+     "https://www.thedenimlab.com/products/levis-womens-premium-501-crop-jeans",
+     "https://www.thedenimlab.com/products/501-skinny-womens-jeans-black",
+     "https://www.thedenimlab.com/products/leviswomens501skinny",
+     "https://www.thedenimlab.com/products/501womenskinnylevis",
+     "https://www.thedenimlab.com/products/levis-501-crop-jeans-come-clean",
+     "https://www.thedenimlab.com/products/levi-501-skinny-in-blue",
+     "https://www.thedenimlab.com/products/leviswomens720high-risesuper-skinnyjeanswaterless",
+     "https://www.thedenimlab.com/products/levi-724-high-rise-slim-straight",
+     "https://www.thedenimlab.com/products/ribcage-bootcut-womens-jeans",
+     "https://www.thedenimlab.com/products/levis720highrisesuperskinnycroppedjean",
+     "https://www.thedenimlab.com/products/levis710superskinnyrippedjeans"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "MIOU MUSE",
+    "lowestPrice": 74,
+    "highestPrice": 74,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/cut-out-wide-leg-denim-pants",
+     "https://www.thedenimlab.com/products/paperbag-waist-washed-pants"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "PAIGE",
+    "lowestPrice": 169,
+    "highestPrice": 225,
+    "typicalPrice": 193.5,
+    "stylesSeen": 18,
+    "storeCostRange": [
+     77.4,
+     96.75
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      96.75,
+      116.1
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      138.5,
+      138.5
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.thedenimlab.com/products/paige-skyline-mid-rise-straight-leg-black",
+     "https://www.thedenimlab.com/products/paige-skyline-mid-rise-straight-leg-vista",
+     "https://www.thedenimlab.com/products/paigeskylinestraightmidriseleginacadia",
+     "https://www.thedenimlab.com/products/paigehoxtonanklepeghighskinnyvintageinhapcoveredbtnjasa",
+     "https://www.thedenimlab.com/products/paigehoxtonanklepeghighriseankleskinnydenim",
+     "https://www.thedenimlab.com/products/skylinestraight",
+     "https://www.thedenimlab.com/products/verdugoultraskinnynewton",
+     "https://www.thedenimlab.com/products/paigefederalvintageartichokeslimstraight",
+     "https://www.thedenimlab.com/products/paige-federal-soot",
+     "https://www.thedenimlab.com/products/paige-federal-warm-clay",
+     "https://www.thedenimlab.com/products/paige-normandie-navy-cadet",
+     "https://www.thedenimlab.com/products/paigefederalslimstraightvintageskyfall",
+     "https://www.thedenimlab.com/products/paigefederalslimstraightblackshadow",
+     "https://www.thedenimlab.com/products/paigenormandieincastrogreen",
+     "https://www.thedenimlab.com/products/paige-federal-vintage-slim-straight",
+     "https://www.thedenimlab.com/products/federal-slim-straight",
+     "https://www.thedenimlab.com/products/paige-normandie-flint",
+     "https://www.thedenimlab.com/products/paigenormandieinkwell"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-07T23:25:51.734Z"
+ },
+ {
+  "storeId": "let-it-bleed",
+  "summary": [
+   "0 denim brands found from 5 pages.",
+   "15 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "info@letitbleed.shop",
+  "brands": [
+   {
+    "brand": "Couldn't determine",
+    "lowestPrice": 69,
+    "highestPrice": 89,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://letitbleed.shop/products/womens-pleated-white-leg-jean",
+     "https://letitbleed.shop/products/wrangler%C2%AE-wanderer-622-high-rise-flare-jean"
+    ],
+    "marginNote": "Brand couldn't be determined"
+   }
+  ],
+  "savedOn": "2026-12-07T23:11:39.814Z"
+ },
+ {
+  "storeId": "m-fredric",
+  "summary": [
+   "5 denim brands found from 2 pages.",
+   "0 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "onlineorders@mfredric.com",
+  "brands": [
+   {
+    "brand": "ELAN INTERNATIONAL",
+    "lowestPrice": 98,
+    "highestPrice": 98,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://mfredric.com/products/high-rise-barrel-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "FREE PEOPLE",
+    "lowestPrice": 78,
+    "highestPrice": 168,
+    "typicalPrice": 148,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     59.2,
+     74
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      74,
+      88.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      93,
+      93
+     ],
+     "percent": [
+      63,
+      63
+     ]
+    },
+    "evidenceUrls": [
+     "https://mfredric.com/products/alter-ego-wide-leg-jean",
+     "https://mfredric.com/products/breezy-denim-pull-on-pants",
+     "https://mfredric.com/products/stick-around-slim-curve-jean"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "JADED GYPSY",
+    "lowestPrice": 198,
+    "highestPrice": 198,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://mfredric.com/products/peace-love-jeans",
+     "https://mfredric.com/products/peaceful-walks-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "LEVEL 99",
+    "lowestPrice": 138,
+    "highestPrice": 138,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://mfredric.com/products/anabelle-cropped-wide-leg"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "PAIGE PREMIUM DENIM",
+    "lowestPrice": 258,
+    "highestPrice": 278,
+    "typicalPrice": 268,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     107.2,
+     134
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      134,
+      160.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      213,
+      213
+     ],
+     "percent": [
+      79,
+      79
+     ]
+    },
+    "evidenceUrls": [
+     "https://mfredric.com/products/sofia-31-jean",
+     "https://mfredric.com/products/laurel-canyon-32-jean",
+     "https://mfredric.com/products/anessa-31-jean"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-07T23:29:07.182Z"
+ },
+ {
+  "storeId": "mohawk-general-store",
+  "summary": [
+   "4 denim brands found from 2 pages.",
+   "3 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "weborders@mohawkgeneralstore.com",
+  "brands": [
+   {
+    "brand": "Hommegirls",
+    "lowestPrice": 350,
+    "highestPrice": 350,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.mohawkgeneralstore.com/products/hommegirls-1-jean"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "orSlow",
+    "lowestPrice": 285,
+    "highestPrice": 380,
+    "typicalPrice": 350,
+    "stylesSeen": 6,
+    "storeCostRange": [
+     140,
+     175
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      175,
+      210
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      268,
+      268
+     ],
+     "percent": [
+      77,
+      77
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.mohawkgeneralstore.com/products/101-dads-fit-denim-pant-black-denim-stone",
+     "https://www.mohawkgeneralstore.com/products/orslow-101-dads-fit-denim-pant-denim-stone",
+     "https://www.mohawkgeneralstore.com/products/101-dads-fit-denim-pant",
+     "https://www.mohawkgeneralstore.com/products/101-dads-fit-pant",
+     "https://www.mohawkgeneralstore.com/products/orslow-105-90s-pant-denim-used",
+     "https://www.mohawkgeneralstore.com/products/orslow-105xx-1950s-selvedge-denim-pant"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Still By Hand",
+    "lowestPrice": 245,
+    "highestPrice": 245,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.mohawkgeneralstore.com/products/still-by-hand-5-pocket-denim-pant-navy-1"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "Tibi",
+    "lowestPrice": 545,
+    "highestPrice": 545,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.mohawkgeneralstore.com/products/tibi-5-pocket-alec-jean-dark-denim"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:34:49.511Z"
+ },
+ {
+  "storeId": "quirk-la",
+  "summary": [
+   "1 denim brand found from 6 pages.",
+   "0 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "hello@shopquirkla.com",
+  "brands": [
+   {
+    "brand": "PX",
+    "lowestPrice": 98,
+    "highestPrice": 98,
+    "typicalPrice": 98,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     39.2,
+     49
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      49,
+      58.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      16,
+      16
+     ],
+     "percent": [
+      16,
+      16
+     ]
+    },
+    "evidenceUrls": [
+     "https://shopquirkla.com/product/px-sherpa-lined-denim-trucker-jacket/",
+     "https://shopquirkla.com/product/px-sherpa-lined-denim-zip-jacket/?attribute_size=L",
+     "https://shopquirkla.com/product/px-sherpa-lined-denim-zip-jacket/?attribute_size=M"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-07T23:17:24.874Z"
+ },
+ {
+  "storeId": "snake-oil-provisions",
+  "summary": [
+   "11 denim brands found from 3 pages.",
+   "9 sale items excluded from margin estimates."
+  ],
+  "contactEmail": "info@snakeoilprovisions.com",
+  "brands": [
+   {
+    "brand": "Aaron Levine New York",
+    "lowestPrice": 398,
+    "highestPrice": 398,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/aaron-levine-90s-washed-denim-jeans-rinse",
+     "https://www.snakeoilprovisions.com/products/aaron-levine-90s-washed-denim-jeans-rinse-black"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "Brain Dead",
+    "lowestPrice": 265,
+    "highestPrice": 320,
+    "typicalPrice": 295,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     118,
+     147.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      147.5,
+      177
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      231,
+      231
+     ],
+     "percent": [
+      78,
+      78
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/brain-dead-type-00-15-5oz-selvedge-denim-indigo",
+     "https://www.snakeoilprovisions.com/products/brain-dead-type-00-15oz-selvedge-denim-pant-light-washed-indigo",
+     "https://www.snakeoilprovisions.com/products/brain-dead-type-00-14-25oz-selvedge-denim-pant-solid-black",
+     "https://www.snakeoilprovisions.com/products/brain-dead-type-00-15oz-selvedge-denim-pant-indigo"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Full Count",
+    "lowestPrice": 335,
+    "highestPrice": 540,
+    "typicalPrice": 417.5,
+    "stylesSeen": 8,
+    "storeCostRange": [
+     167,
+     208.75
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      208.75,
+      250.5
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      353.5,
+      353.5
+     ],
+     "percent": [
+      85,
+      85
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/1108ec-straight-jean-ecru",
+     "https://www.snakeoilprovisions.com/products/1108xx-straight-jean-indigo",
+     "https://www.snakeoilprovisions.com/products/full-count-1101ec-13-7oz-straight-jean-ecru",
+     "https://www.snakeoilprovisions.com/products/full-count-1101ss-13-7oz-straight-jean-dartford",
+     "https://www.snakeoilprovisions.com/products/full-count-1108-slim-straight-dartford",
+     "https://www.snakeoilprovisions.com/products/full-count-1101-13-7oz-straight-jean-indigo",
+     "https://www.snakeoilprovisions.com/products/full-count-1101-more-than-just-fear-indigo-blue",
+     "https://www.snakeoilprovisions.com/products/full-count-gfc1002hw-wide-denim-hand-wash-indigo"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Imogene + Willie",
+    "lowestPrice": 235,
+    "highestPrice": 265,
+    "typicalPrice": 250,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     100,
+     125
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      125,
+      150
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      186,
+      186
+     ],
+     "percent": [
+      74,
+      74
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/imogene-willie-henry-indigo-rigid-jp",
+     "https://www.snakeoilprovisions.com/products/imogene-willie-henry-black-rigid-jp",
+     "https://www.snakeoilprovisions.com/products/imogene-willie-willie-indigo-rigid-jp",
+     "https://www.snakeoilprovisions.com/products/imogene-willie-willie-black-rigid"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Momotaro",
+    "lowestPrice": 315,
+    "highestPrice": 315,
+    "typicalPrice": 315,
+    "stylesSeen": 5,
+    "storeCostRange": [
+     126,
+     157.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      157.5,
+      189
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      251,
+      251
+     ],
+     "percent": [
+      80,
+      80
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/momotaro-15-7oz-gtb-classic-straight-jean-indigo",
+     "https://www.snakeoilprovisions.com/products/momotaro-15-7oz-100-classic-straight-jean-black",
+     "https://www.snakeoilprovisions.com/products/momotaro-14-7oz-100-standard-straight-jean-black",
+     "https://www.snakeoilprovisions.com/products/momotaro-mmjb0100-100-14-7oz-standard-straight-fit-jeans-indigo",
+     "https://www.snakeoilprovisions.com/products/momotaro-mmjb6404-100-straight-kyomontsuki-dyed-black"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Omoto",
+    "lowestPrice": 265,
+    "highestPrice": 415,
+    "typicalPrice": 285,
+    "stylesSeen": 5,
+    "storeCostRange": [
+     114,
+     142.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      142.5,
+      171
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      221,
+      221
+     ],
+     "percent": [
+      78,
+      78
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/omoto-0811-15-5oz-slub-nep-denim-loose-fit-button-fly-indigo",
+     "https://www.snakeoilprovisions.com/products/omoto-0815-13-5oz-denim-loose-fit-button-fly-indigo",
+     "https://www.snakeoilprovisions.com/products/omoto-0611",
+     "https://www.snakeoilprovisions.com/products/omoto-0615-13-5oz-denim-relax-fit-button-fly",
+     "https://www.snakeoilprovisions.com/products/omoto-0615-13-5oz-denim-relax-fit-button-fly-2-years-washed"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Rogue Territory",
+    "lowestPrice": 265,
+    "highestPrice": 265,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/15oz-stealth-stanton-slim-straight-jean-black"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "RRL",
+    "lowestPrice": 345,
+    "highestPrice": 495,
+    "typicalPrice": 395,
+    "stylesSeen": 6,
+    "storeCostRange": [
+     158,
+     197.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      197.5,
+      237
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      331,
+      331
+     ],
+     "percent": [
+      84,
+      84
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/rrl-slim-fit-jeans-black",
+     "https://www.snakeoilprovisions.com/products/rrl-slim-fit-selvedge-jean-indigo-rinse",
+     "https://www.snakeoilprovisions.com/products/rrl-vintage-5-pocket-black-on-black-jean",
+     "https://www.snakeoilprovisions.com/products/rrl-vintage-5-pocket-east-west-selvedge-jean",
+     "https://www.snakeoilprovisions.com/products/rrl-vintage-5-pocket-jean-grandfalls-wash",
+     "https://www.snakeoilprovisions.com/products/rrl-vintage-5-pocket-bridgeview-jean"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Schaeffer's Garment Hotel",
+    "lowestPrice": 425,
+    "highestPrice": 425,
+    "typicalPrice": 425,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     170,
+     212.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      212.5,
+      255
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      361,
+      361
+     ],
+     "percent": [
+      85,
+      85
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/schaeffers-garment-hotel-tall-slim-rope-indigo",
+     "https://www.snakeoilprovisions.com/products/schaeffers-garment-hotel-103-tall-straight-sulphur-black",
+     "https://www.snakeoilprovisions.com/products/schaeffers-garment-hotel-103-paloma"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "The Flat Head",
+    "lowestPrice": 315,
+    "highestPrice": 345,
+    "typicalPrice": 325,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     130,
+     162.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      162.5,
+      195
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      261,
+      261
+     ],
+     "percent": [
+      80,
+      80
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/the-flat-head-fn-d111-14-5oz-left-hand-twill-zimbabwe-cotton-wide-straight-jeans-indigo",
+     "https://www.snakeoilprovisions.com/products/the-flat-head-fn-3005-14-5oz-straight-jeans-indigo",
+     "https://www.snakeoilprovisions.com/products/the-flat-head-fn-8004-18oz-wide-tapered-jean-indigo",
+     "https://www.snakeoilprovisions.com/products/the-flat-head-fn-211f-left-hand-zimbabwe-cotton-wide-straight-fade-jeans"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "UES",
+    "lowestPrice": 250,
+    "highestPrice": 275,
+    "typicalPrice": 255,
+    "stylesSeen": 4,
+    "storeCostRange": [
+     102,
+     127.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      127.5,
+      153
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      191,
+      191
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://www.snakeoilprovisions.com/products/fall-2025-400-tb-tapered-leg-jean-black",
+     "https://www.snakeoilprovisions.com/products/ues-400t-tapered-leg-denim-pants-indigo",
+     "https://www.snakeoilprovisions.com/products/ues-400z-classic-straight-denim-pants-indigo",
+     "https://www.snakeoilprovisions.com/products/ues-400-ww-wwii-model-denim-pants-indigo"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-07T23:20:25.774Z"
+ },
+ {
+  "storeId": "strand-section",
+  "summary": [
+   "11 denim brands found from 3 pages.",
+   "8 sale items excluded from margin estimates."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "AG DENIM",
+    "lowestPrice": 245,
+    "highestPrice": 265,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://strandsection.com/products/stella-ankle-flight",
+     "https://strandsection.com/products/brinley-crop-15-years-bouquet"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "AGODLE",
+    "lowestPrice": 228,
+    "highestPrice": 258,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://strandsection.com/products/ren-jean-echo",
+     "https://strandsection.com/products/lana-jean-liberty"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "AGOLDE",
+    "lowestPrice": 218,
+    "highestPrice": 268,
+    "typicalPrice": 258,
+    "stylesSeen": 12,
+    "storeCostRange": [
+     103.2,
+     129
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      129,
+      154.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      176,
+      176
+     ],
+     "percent": [
+      68,
+      68
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/lana-jean-waive",
+     "https://strandsection.com/products/arc-criss-cross-jean-phase",
+     "https://strandsection.com/products/stovepipe-29-slick",
+     "https://strandsection.com/products/ren-high-rise-wide-leg-obsurca",
+     "https://strandsection.com/products/ren-jean-trail",
+     "https://strandsection.com/products/arc-jean-brink",
+     "https://strandsection.com/products/ren-jean-orten",
+     "https://strandsection.com/products/arc-jean-29-type",
+     "https://strandsection.com/products/cocktail-ankle-jean-outline",
+     "https://strandsection.com/products/90s-pinch-waist-jean-stage",
+     "https://strandsection.com/products/harper-jean-echo",
+     "https://strandsection.com/products/harper-straight-jean-tempo"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "BETRO SIMONE",
+    "lowestPrice": 248,
+    "highestPrice": 288,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://strandsection.com/products/alexa-wide-leg-galloway",
+     "https://strandsection.com/products/elsa-baggy-jean-arno"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "FRAME",
+    "lowestPrice": 228,
+    "highestPrice": 358,
+    "typicalPrice": 288,
+    "stylesSeen": 13,
+    "storeCostRange": [
+     115.2,
+     144
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      144,
+      172.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      206,
+      206
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/the-gray-tolerate",
+     "https://strandsection.com/products/the-rodeo-nebula",
+     "https://strandsection.com/products/le-slim-palazzo-modernist-pocket-courduroy-rich-military",
+     "https://strandsection.com/products/the-swing-lucky-raw-after",
+     "https://strandsection.com/products/the-crossover-loose-dodger",
+     "https://strandsection.com/products/le-slim-palazzo-dovetail-raw-fray",
+     "https://strandsection.com/products/le-sleek-straight-daylily-raw-fray",
+     "https://strandsection.com/products/the-reboot-crop-sonnet",
+     "https://strandsection.com/products/the-icon-provence",
+     "https://strandsection.com/products/le-slim-palazzo-crop-white-raw-fray",
+     "https://strandsection.com/products/le-slim-palazzo-harbor-pocket-archive",
+     "https://strandsection.com/products/le-slim-palazzo-gossamer",
+     "https://strandsection.com/products/the-bow-cargo-flax-flax"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "JEANERICA",
+    "lowestPrice": 230,
+    "highestPrice": 330,
+    "typicalPrice": 260,
+    "stylesSeen": 3,
+    "storeCostRange": [
+     104,
+     130
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      130,
+      156
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      178,
+      178
+     ],
+     "percent": [
+      68,
+      68
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/kyoto-dark-blue-righe",
+     "https://strandsection.com/products/fuji-light-classic-vintage",
+     "https://strandsection.com/products/belem-natural-white"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "MOUSSY",
+    "lowestPrice": 380,
+    "highestPrice": 415,
+    "typicalPrice": 395,
+    "stylesSeen": 11,
+    "storeCostRange": [
+     158,
+     197.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      197.5,
+      237
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      313,
+      313
+     ],
+     "percent": [
+      79,
+      79
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/western-straight-prescott",
+     "https://strandsection.com/products/curved-boy-minneapolis",
+     "https://strandsection.com/products/id-straight-idabel",
+     "https://strandsection.com/products/odessa-straight-low-light-blue",
+     "https://strandsection.com/products/straight-low-wheeling",
+     "https://strandsection.com/products/id-straight-mid-idabel",
+     "https://strandsection.com/products/slim-straight-groveland",
+     "https://strandsection.com/products/cheval-low-rise-straight-blue",
+     "https://strandsection.com/products/straight-foster-blue",
+     "https://strandsection.com/products/boys-pants-elko",
+     "https://strandsection.com/products/mv-harlem-side-line-jean-dark-blue"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "RAG & BONE",
+    "lowestPrice": 228,
+    "highestPrice": 288,
+    "typicalPrice": 278,
+    "stylesSeen": 6,
+    "storeCostRange": [
+     111.2,
+     139
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      139,
+      166.8
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      196,
+      196
+     ],
+     "percent": [
+      71,
+      71
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/kinsley-low-rise-full-bootcut-dark-rinse",
+     "https://strandsection.com/products/rb-miramar-terry-track-pull-on-sutton",
+     "https://strandsection.com/products/logan-wide-leg-jean-lyon",
+     "https://strandsection.com/products/saige-relaxed-straight-jeans-echo",
+     "https://strandsection.com/products/peyton-mid-rise-full-length-bootcut-rhinebeck",
+     "https://strandsection.com/products/saige-ankle-relaxed-straight-jean-ludow"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "RE/DONE",
+    "lowestPrice": 275,
+    "highestPrice": 450,
+    "typicalPrice": 295,
+    "stylesSeen": 13,
+    "storeCostRange": [
+     118,
+     147.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      147.5,
+      177
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      213,
+      213
+     ],
+     "percent": [
+      72,
+      72
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/70s-bootcut-barely-worn",
+     "https://strandsection.com/products/70s-bootcut-opal-indigo",
+     "https://strandsection.com/products/grayson-love-letter-blue",
+     "https://strandsection.com/products/high-rise-loose-worn-blue",
+     "https://strandsection.com/products/kaia-jean-rinsed-romance",
+     "https://strandsection.com/products/mid-rise-blondie-crop-crema",
+     "https://strandsection.com/products/the-rewind-jean-love-letter-blue-floral",
+     "https://strandsection.com/products/1990s-jean-light-fiction",
+     "https://strandsection.com/products/mid-rise-blondie-crop-leopardo",
+     "https://strandsection.com/products/levis-bandana-boyfriend-jean-assorted-indigo",
+     "https://strandsection.com/products/the-lean-jean-dark-star",
+     "https://strandsection.com/products/mid-rise-wide-leg-crop-silver-springs",
+     "https://strandsection.com/products/loosie-jean-silver-springs"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "SEROYA",
+    "lowestPrice": 278,
+    "highestPrice": 298,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://strandsection.com/products/astrid-denim-pant-petal-pink",
+     "https://strandsection.com/products/angelique-denim-pant-white"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "STILL HERE",
+    "lowestPrice": 280,
+    "highestPrice": 325,
+    "typicalPrice": 325,
+    "stylesSeen": 5,
+    "storeCostRange": [
+     130,
+     162.5
+    ],
+    "storeMargin": {
+     "dollarsPerPair": [
+      162.5,
+      195
+     ],
+     "percent": [
+      50,
+      60
+     ]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [
+      243,
+      243
+     ],
+     "percent": [
+      75,
+      75
+     ]
+    },
+    "evidenceUrls": [
+     "https://strandsection.com/products/cool-jean-indigo-indigo",
+     "https://strandsection.com/products/cowgirl-jean-indigo-indigo",
+     "https://strandsection.com/products/sport-jean-classic-blue",
+     "https://strandsection.com/products/cool-jean-classic-blue",
+     "https://strandsection.com/products/life-jean-vintage-blue"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-07T23:26:29.190Z"
+ },
+ {
+  "storeId": "thread-and-seed",
+  "summary": [
+   "2 denim brands found from 6 pages.",
+   "1 sale item excluded from margin estimates."
+  ],
+  "contactEmail": "support@threadandseed.com",
+  "brands": [
+   {
+    "brand": "Couldn't determine",
+    "lowestPrice": 98,
+    "highestPrice": 138,
+    "typicalPrice": 118,
+    "stylesSeen": 37,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://threadandseed.com/products/the-bailey-ecru-barrel-denim-jeans",
+     "https://threadandseed.com/products/the-bailey-red-bean-barrel-denim-jeans",
+     "https://threadandseed.com/products/the-paola-espresso-a-line-jeans",
+     "https://threadandseed.com/products/the-paola-black-cherry-a-line-jeans",
+     "https://threadandseed.com/products/the-bailey-barrel-denim-jeans",
+     "https://threadandseed.com/products/the-maeve-vintage-brown-patch-pocket-wide-leg-flare-jeans",
+     "https://threadandseed.com/products/the-raley-dark-brown-patch-pocket-wide-leg-jeans",
+     "https://threadandseed.com/products/the-kelsey-tencel-drawstring-pants",
+     "https://threadandseed.com/products/the-kelsey-tencel-culotte-pants",
+     "https://threadandseed.com/products/the-athena-super-dark-high-rise-flares",
+     "https://threadandseed.com/products/the-athena-black-high-rise-flares",
+     "https://threadandseed.com/products/the-josie-black-slim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-maeve-light-denim-patch-pocket-wide-leg-flare-jeans",
+     "https://threadandseed.com/products/the-maeve-medium-denim-patch-pocket-wide-leg-flare-jeans",
+     "https://threadandseed.com/products/the-josie-medium-slim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-josie-slim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-avery-micro-patch-pocket-wide-leg-jeans",
+     "https://threadandseed.com/products/the-beatrice-white-wide-leg-jeans",
+     "https://threadandseed.com/products/the-beatrice-black-wide-leg-jeans",
+     "https://threadandseed.com/products/the-devin-cropped-wide-leg-jeans",
+     "https://threadandseed.com/products/the-briar-navy-mini-patch-pocket-wide-leg-jeans",
+     "https://threadandseed.com/products/the-briar-black-mini-patch-pocket-wide-leg-jeans",
+     "https://threadandseed.com/products/the-raley-super-dark-patch-pocket-wide-leg-jeans",
+     "https://threadandseed.com/products/the-rae-black-denim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-layla-optic-white-relaxed-straight-leg-jeans",
+     "https://threadandseed.com/products/the-leana-white-denim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-raley-off-white-patch-pocket-jeans",
+     "https://threadandseed.com/products/the-layla-relaxed-straight-leg-jeans-copy",
+     "https://threadandseed.com/products/the-layla-dark-denim-relaxed-straight-leg-jeans",
+     "https://threadandseed.com/products/the-leana-black-denim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-barrel-jeans-with-seams-copy",
+     "https://threadandseed.com/products/the-shara-mini-patch-pocket-wide-jeans",
+     "https://threadandseed.com/products/the-rae-dark-denim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-leana-light-denim-wide-leg-jeans",
+     "https://threadandseed.com/products/the-kyle-vintage-black-cropped-flare-jeans",
+     "https://threadandseed.com/products/the-mia-straight-bootcut-jeans",
+     "https://threadandseed.com/products/the-raley-patch-pocket-wide-leg-jeans-by-just-black-denim"
+    ],
+    "marginNote": "Brand couldn't be determined"
+   },
+   {
+    "brand": "Just Black Denim",
+    "lowestPrice": 138,
+    "highestPrice": 138,
+    "typicalPrice": null,
+    "stylesSeen": 1,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://threadandseed.com/products/theathenahighriseflaresbyjustblackdenim-darkwash"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "L.T.J.",
+    "lowestPrice": 128,
+    "highestPrice": 128,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://threadandseed.com/products/the-paola-black-sailor-front-patch-pocket-jeans",
+     "https://threadandseed.com/products/the-paola-medium-denim-sailor-front-patch-pocket-jeans"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-07T23:12:13.657Z"
+ }
+]

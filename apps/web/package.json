@@ -1,0 +1,15 @@
+{
+  "name": "@eric-demo/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node -e \"console.log('The API serves the website from apps/web/public')\"",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@eric-demo/contracts": "workspace:*"
+  }
+}

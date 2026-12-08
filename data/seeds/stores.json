@@ -1,0 +1,152 @@
+[
+  {
+    "id": "by-the-creek-sd",
+    "name": "By the Creek Boutique",
+    "website": "https://bythecreeksd.com/",
+    "researchUrl": "https://bythecreeksd.com/collections/denim",
+    "city": "San Diego, CA",
+    "segment": "womens_mid",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://bythecreeksd.com/collections/denim"
+  },
+  {
+    "id": "thread-and-seed",
+    "name": "Thread + Seed",
+    "website": "https://threadandseed.com/",
+    "researchUrl": "https://threadandseed.com/pages/the-denim-shop",
+    "city": "San Diego, CA",
+    "segment": "womens_mid",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://threadandseed.com/pages/the-denim-shop"
+  },
+  {
+    "id": "ascot-shop",
+    "name": "The Ascot Shop",
+    "website": "https://ascotshop.com/",
+    "researchUrl": "https://ascotshop.com/collections/jeans",
+    "city": "La Jolla, CA",
+    "segment": "mens",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://ascotshop.com/collections/jeans"
+  },
+  {
+    "id": "ayi-san-diego",
+    "name": "AYI",
+    "website": "https://shop-ayi.com/",
+    "researchUrl": "https://shop-ayi.com/",
+    "city": "San Diego, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://shop-ayi.com/"
+  },
+  {
+    "id": "lone-flag",
+    "name": "Lone Flag",
+    "website": "https://www.loneflag.co/",
+    "researchUrl": "https://www.loneflag.co/collections",
+    "city": "San Diego, CA",
+    "segment": "mens",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://www.loneflag.co/collections"
+  },
+  {
+    "id": "denim-lab",
+    "name": "The Denim Lab",
+    "website": "https://www.thedenimlab.com/",
+    "researchUrl": "https://www.thedenimlab.com/",
+    "city": "Newport Beach, CA",
+    "segment": "womens_mid",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://www.thedenimlab.com/"
+  },
+  {
+    "id": "strand-section",
+    "name": "Strand Section",
+    "website": "https://strandsection.com/",
+    "researchUrl": "https://strandsection.com/pages/home",
+    "city": "Manhattan Beach, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://strandsection.com/pages/home"
+  },
+  {
+    "id": "m-fredric",
+    "name": "M.Fredric",
+    "website": "https://mfredric.com/",
+    "researchUrl": "https://mfredric.com/collections/denim",
+    "city": "Agoura Hills, CA",
+    "segment": "womens_mid",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://mfredric.com/collections/denim"
+  },
+  {
+    "id": "general-quarters",
+    "name": "General Quarters",
+    "website": "https://generalquarters.com/",
+    "researchUrl": "https://generalquarters.com/collections/shop",
+    "city": "Los Angeles, CA",
+    "segment": "mens",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://generalquarters.com/collections/shop"
+  },
+  {
+    "id": "snake-oil-provisions",
+    "name": "Snake Oil Provisions",
+    "website": "https://www.snakeoilprovisions.com/",
+    "researchUrl": "https://www.snakeoilprovisions.com/collections/jeans",
+    "city": "Long Beach, CA",
+    "segment": "mens",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://www.snakeoilprovisions.com/collections/jeans"
+  },
+  {
+    "id": "mohawk-general-store",
+    "name": "Mohawk General Store",
+    "website": "https://www.mohawkgeneralstore.com/",
+    "researchUrl": "https://www.mohawkgeneralstore.com/",
+    "city": "Los Angeles, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://www.mohawkgeneralstore.com/"
+  },
+  {
+    "id": "american-rag-cie",
+    "name": "American Rag Cie",
+    "website": "https://americanrag.com/",
+    "researchUrl": "https://americanrag.com/pages/womens",
+    "city": "Los Angeles, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://americanrag.com/pages/womens"
+  },
+  {
+    "id": "let-it-bleed",
+    "name": "Let It Bleed",
+    "website": "https://letitbleed.shop/",
+    "researchUrl": "https://letitbleed.shop/collections",
+    "city": "Studio City, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://letitbleed.shop/collections"
+  },
+  {
+    "id": "quirk-la",
+    "name": "QUIRK",
+    "website": "https://shopquirkla.com/",
+    "researchUrl": "https://shopquirkla.com/",
+    "city": "Los Angeles, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://shopquirkla.com/"
+  },
+  {
+    "id": "anastasia-boutique",
+    "name": "Anastasia Boutique",
+    "website": "https://anastasiaboutique.com/",
+    "researchUrl": "https://anastasiaboutique.com/",
+    "city": "Laguna Beach, CA",
+    "segment": "premium",
+    "verifiedOn": "2026-12-08",
+    "verificationUrl": "https://anastasiaboutique.com/"
+  }
+]

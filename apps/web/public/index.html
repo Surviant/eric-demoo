@@ -1,0 +1,1276 @@
+<!doctype html>
+<!--
+  Park Showroom follow-up demo: landing page.
+  Layout, styles and motion adapted from the "Squarefoot" template by 8B (MIT License, see LICENSE-8B.txt):
+  https://github.com/8bsite/home-renovation-website-template
+  Copy and denim drawings were made for this project. Fonts: Google Fonts (OFL).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Park Showroom · Know the rack before you write</title>
+<meta name="description" content="Reads boutique websites for denim brands and prices, compares store margins and drafts follow-up emails for approval. A demo: nothing is sent.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="generator" content="8B Templates">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.1.woff2) format('woff2');
+  unicode-range: U+200d, U+2620, U+26a7, U+fe0f, U+1f308, U+1f38c, U+1f3c1, U+1f3f3-1f3f4, U+1f6a9, U+e0062-e0063, U+e0065, U+e0067, U+e006c, U+e006e, U+e0073-e0074, U+e0077, U+e007f;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.2.woff2) format('woff2');
+  unicode-range: U+23, U+2a, U+30-39, U+a9, U+ae, U+200d, U+203c, U+2049, U+20e3, U+2122, U+2139, U+2194-2199, U+21a9-21aa, U+23cf, U+23e9-23ef, U+23f8-23fa, U+24c2, U+25aa-25ab, U+25b6, U+25c0, U+25fb-25fe, U+2611, U+2622-2623, U+2626, U+262a, U+262e-262f, U+2638, U+2640, U+2642, U+2648-2653, U+2660, U+2663, U+2665-2666, U+2668, U+267b, U+267e-267f, U+2695, U+269b-269c, U+26a0, U+26a7, U+26aa-26ab, U+26ce, U+26d4, U+2705, U+2714, U+2716, U+271d, U+2721, U+2733-2734, U+2747, U+274c, U+274e, U+2753-2755, U+2757, U+2764, U+2795-2797, U+27a1, U+27b0, U+27bf, U+2934-2935, U+2b05-2b07, U+2b1b-2b1c, U+2b55, U+3030, U+303d, U+3297, U+3299, U+fe0f, U+1f170-1f171, U+1f17e-1f17f, U+1f18e, U+1f191-1f19a, U+1f201-1f202, U+1f21a, U+1f22f, U+1f232-1f23a, U+1f250-1f251, U+1f310, U+1f3a6, U+1f3b5-1f3b6, U+1f3bc, U+1f3e7, U+1f441, U+1f499-1f49c, U+1f49f-1f4a0, U+1f4a2, U+1f4ac-1f4ad, U+1f4b1-1f4b2, U+1f4b9, U+1f4db, U+1f4f2-1f4f6, U+1f500-1f50a, U+1f515, U+1f518-1f524, U+1f52f-1f53d, U+1f549, U+1f54e, U+1f5a4, U+1f5e8, U+1f5ef, U+1f6ab, U+1f6ad-1f6b1, U+1f6b3, U+1f6b7-1f6bc, U+1f6be, U+1f6c2-1f6c5, U+1f6d0-1f6d1, U+1f6d7, U+1f6dc, U+1f7e0-1f7eb, U+1f7f0, U+1f90d-1f90e, U+1f9e1, U+1fa75-1fa77, U+1faaf;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.3.woff2) format('woff2');
+  unicode-range: U+231a-231b, U+2328, U+23f0-23f3, U+2602, U+260e, U+2692, U+2694, U+2696-2697, U+2699, U+26b0-26b1, U+26cf, U+26d1, U+26d3, U+2702, U+2709, U+270f, U+2712, U+fe0f, U+1f302, U+1f321, U+1f392-1f393, U+1f3a9, U+1f3bd, U+1f3ee, U+1f3f7, U+1f3fa, U+1f451-1f462, U+1f484, U+1f489-1f48a, U+1f48c-1f48e, U+1f4a1, U+1f4a3, U+1f4b0, U+1f4b3-1f4b8, U+1f4bb-1f4da, U+1f4dc-1f4f1, U+1f4ff, U+1f50b-1f514, U+1f516-1f517, U+1f526-1f529, U+1f52c-1f52e, U+1f550-1f567, U+1f56f-1f570, U+1f576, U+1f587, U+1f58a-1f58d, U+1f5a5, U+1f5a8, U+1f5b1-1f5b2, U+1f5c2-1f5c4, U+1f5d1-1f5d3, U+1f5dc-1f5de, U+1f5e1, U+1f5f3, U+1f6aa, U+1f6ac, U+1f6bd, U+1f6bf, U+1f6c1, U+1f6cb, U+1f6cd-1f6cf, U+1f6d2, U+1f6e0-1f6e1, U+1f6f0, U+1f97b-1f97f, U+1f9af, U+1f9ba, U+1f9e2-1f9e6, U+1f9ea-1f9ec, U+1f9ee-1f9f4, U+1f9f7-1f9ff, U+1fa71-1fa74, U+1fa79-1fa7b, U+1fa86, U+1fa91-1fa93, U+1fa96, U+1fa99-1faa0, U+1faa2-1faa7, U+1faaa-1faae;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.4.woff2) format('woff2');
+  unicode-range: U+265f, U+26bd-26be, U+26f3, U+26f8, U+fe0f, U+1f004, U+1f0cf, U+1f380-1f384, U+1f386-1f38b, U+1f38d-1f391, U+1f396-1f397, U+1f399-1f39b, U+1f39e-1f39f, U+1f3a3-1f3a5, U+1f3a7-1f3a9, U+1f3ab-1f3b4, U+1f3b7-1f3bb, U+1f3bd-1f3c0, U+1f3c5-1f3c6, U+1f3c8-1f3c9, U+1f3cf-1f3d3, U+1f3f8-1f3f9, U+1f47e, U+1f4e2, U+1f4f7-1f4fd, U+1f52b, U+1f579, U+1f58c-1f58d, U+1f5bc, U+1f6f7, U+1f6f9, U+1f6fc, U+1f93f, U+1f941, U+1f945, U+1f947-1f94f, U+1f9e7-1f9e9, U+1f9f5-1f9f6, U+1fa70-1fa71, U+1fa80-1fa81, U+1fa83-1fa85, U+1fa87-1fa88, U+1fa94-1fa95, U+1fa97-1fa98, U+1faa1, U+1faa9;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.5.woff2) format('woff2');
+  unicode-range: U+2693, U+26e9-26ea, U+26f1-26f2, U+26f4-26f5, U+26fa, U+26fd, U+2708, U+fe0f, U+1f301, U+1f303, U+1f306-1f307, U+1f309, U+1f310, U+1f3a0-1f3a2, U+1f3aa, U+1f3cd-1f3ce, U+1f3d5, U+1f3d7-1f3db, U+1f3df-1f3e6, U+1f3e8-1f3ed, U+1f3ef-1f3f0, U+1f488, U+1f492, U+1f4ba, U+1f54b-1f54d, U+1f5fa-1f5ff, U+1f680-1f6a2, U+1f6a4-1f6a8, U+1f6b2, U+1f6d1, U+1f6d5-1f6d6, U+1f6dd-1f6df, U+1f6e2-1f6e5, U+1f6e9, U+1f6eb-1f6ec, U+1f6f3-1f6f6, U+1f6f8, U+1f6fa-1f6fb, U+1f9bc-1f9bd, U+1f9ed, U+1f9f3, U+1fa7c;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.6.woff2) format('woff2');
+  unicode-range: U+2615, U+fe0f, U+1f32d-1f330, U+1f336, U+1f33d, U+1f345-1f37f, U+1f382, U+1f52a, U+1f942-1f944, U+1f950-1f96f, U+1f99e, U+1f9aa, U+1f9c0-1f9cb, U+1fad0-1fadb;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.7.woff2) format('woff2');
+  unicode-range: U+200d, U+2600-2601, U+2603-2604, U+2614, U+2618, U+26a1, U+26c4-26c5, U+26c8, U+26f0, U+2728, U+2744, U+2b1b, U+2b50, U+fe0f, U+1f300, U+1f304-1f305, U+1f308, U+1f30a-1f30f, U+1f311-1f321, U+1f324-1f32c, U+1f331-1f335, U+1f337-1f33c, U+1f33e-1f344, U+1f3d4, U+1f3d6, U+1f3dc-1f3de, U+1f3f5, U+1f400-1f43f, U+1f490, U+1f4a7, U+1f4ab, U+1f4ae, U+1f525, U+1f54a, U+1f573, U+1f577-1f578, U+1f648-1f64a, U+1f940, U+1f980-1f9ae, U+1f9ba, U+1fa90, U+1faa8, U+1fab0-1fabd, U+1fabf, U+1face-1facf, U+1fae7;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.8.woff2) format('woff2');
+  unicode-range: U+200d, U+2640, U+2642, U+2695-2696, U+26f7, U+26f9, U+2708, U+2764, U+fe0f, U+1f33e, U+1f373, U+1f37c, U+1f384-1f385, U+1f393, U+1f3a4, U+1f3a8, U+1f3c2-1f3c4, U+1f3c7, U+1f3ca-1f3cc, U+1f3eb, U+1f3ed, U+1f3fb-1f3ff, U+1f466-1f478, U+1f47c, U+1f481-1f483, U+1f486-1f487, U+1f48b, U+1f48f, U+1f491, U+1f4bb-1f4bc, U+1f527, U+1f52c, U+1f574-1f575, U+1f57a, U+1f645-1f647, U+1f64b, U+1f64d-1f64e, U+1f680, U+1f692, U+1f6a3, U+1f6b4-1f6b6, U+1f6c0, U+1f6cc, U+1f91d, U+1f926, U+1f930-1f931, U+1f934-1f93a, U+1f93c-1f93e, U+1f977, U+1f9af-1f9b3, U+1f9b8-1f9b9, U+1f9bc-1f9bd, U+1f9cc-1f9cf, U+1f9d1-1f9df, U+1fa82, U+1fac3-1fac5;
+}
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c8NTkAviSjcK1OSSywi.9.woff2) format('woff2');
+  unicode-range: U+200d, U+261d, U+2620, U+2639-263a, U+2665, U+270a-270d, U+2728, U+2763-2764, U+2b50, U+fe0f, U+1f31a-1f31f, U+1f32b, U+1f383, U+1f389, U+1f3fb-1f3ff, U+1f440-1f450, U+1f463-1f465, U+1f479-1f47b, U+1f47d-1f480, U+1f485, U+1f48b-1f48c, U+1f493-1f49f, U+1f4a4-1f4a6, U+1f4a8-1f4ab, U+1f4af, U+1f525, U+1f573, U+1f590, U+1f595-1f596, U+1f5a4, U+1f5e3, U+1f600-1f644, U+1f648-1f64a, U+1f64c, U+1f64f, U+1f90c-1f925, U+1f927-1f92f, U+1f932-1f933, U+1f970-1f976, U+1f978-1f97a, U+1f9a0, U+1f9b4-1f9b7, U+1f9bb, U+1f9be-1f9bf, U+1f9d0, U+1f9e0-1f9e1, U+1fa75-1fa79, U+1fac0-1fac2, U+1fae0-1fae6, U+1fae8, U+1faf0-1faf8;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89QSIjuyw.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89SCIjuyw.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89TyIjuyw.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* math */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89MCIjuyw.woff2) format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89QyIjuyw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89QiIjuyw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playpen Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playpensans/v22/dg4i_pj1p6gXP0gzAZgm4c89TCIj.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Iayoxdg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style data-8b-part="layers">
+@layer tokens, base, atoms, layout, sections, scenes;
+</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #f5f0e6;
+  --color-2: #25282e;
+  --color-3: #35608f;
+  --color-4: #1b2c47;
+  --color-5: #a8572a;
+  --color-6: #dfd1b6;
+  --color-7: #fffdf8;
+  --color-8: #4d4a44;
+  --font-1: "Schibsted Grotesk", "Schibsted Grotesk Fallback", Arial, sans-serif;
+  --font-2: "Playpen Sans", "Playpen Sans Fallback", "Comic Sans MS", Arial, cursive;
+  --radius-1: 3px;
+  --shadow-1: 3px 3px 0 color-mix(in srgb, var(--color-2) 16%, transparent);
+  --shadow-2: 0 22px 46px -22px color-mix(in srgb, var(--color-4) 60%, transparent);
+  --space-1: 24px;
+  --thread: #dd9a5f;
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+@font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 99.8%; ascent-override: 98.2%; descent-override: 26.1%; line-gap-override: 0%; }
+@font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 106.1%; ascent-override: 92.4%; descent-override: 24.5%; line-gap-override: 0%; }
+@font-face { font-family: "Playpen Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 104.2%; ascent-override: 112.3%; descent-override: 32.6%; line-gap-override: 0%; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--color-2);
+  background-color: var(--color-1);
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-2) 11%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-2) 11%, transparent) 1px, transparent 1px),
+    linear-gradient(to right, color-mix(in srgb, var(--color-2) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-2) 5%, transparent) 1px, transparent 1px);
+  background-size: calc(var(--space-1) * 5) calc(var(--space-1) * 5), calc(var(--space-1) * 5) calc(var(--space-1) * 5), var(--space-1) var(--space-1), var(--space-1) var(--space-1);
+  font-family: var(--font-1);
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+main { display: block; overflow-x: clip; }
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-3); outline-offset: 3px; }
+[data-ground="dark"] :focus-visible { outline-color: var(--color-7); }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-1); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-1); font-size: clamp(44px, 7.6vw, 112px); font-weight: 500; line-height: 0.94; letter-spacing: -0.045em; text-transform: none; font-style: normal; }
+.m-text-3 { font-family: var(--font-1); font-size: clamp(38px, 5.2vw, 72px); font-weight: 500; line-height: 0.98; letter-spacing: -0.035em; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: 23px; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; text-transform: none; font-style: normal; }
+.m-text-5 { font-family: var(--font-1); font-size: 14px; font-weight: 400; line-height: 1.45; letter-spacing: 0.005em; text-transform: none; font-style: normal; }
+.m-note { font-family: var(--font-2); font-size: 15px; font-weight: 400; line-height: 1.25; letter-spacing: 0.04em; text-transform: uppercase; font-style: normal; }
+.m-note svg { display: inline-block; width: 2.6em; height: 1.1em; vertical-align: -0.2em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.m-btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 18px 6px 6px; border: 0; border-radius: var(--radius-1); background: var(--color-4); color: var(--color-7); font-family: var(--font-1); font-size: 15px; font-weight: 600; line-height: 1.1; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; }
+.m-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--color-3); clip-path: inset(6px calc(100% - 38px) 6px 6px); transition: clip-path 0.55s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.m-btn__tile { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 2px; background: var(--color-5); color: var(--color-7); }
+.m-btn__tile svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.m-btn-2 { position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 5px 17px 5px 5px; border: 1px solid color-mix(in srgb, var(--color-2) 30%, transparent); border-radius: var(--radius-1); background: var(--color-7); color: var(--color-2); font-family: var(--font-1); font-size: 15px; font-weight: 600; line-height: 1.1; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; transition: color 0.3s; }
+.m-btn-2::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--color-4); clip-path: inset(5px calc(100% - 37px) 5px 5px); transition: clip-path 0.55s cubic-bezier(0.3, 0.7, 0.2, 1); }
+@media (hover: hover) {
+  .m-btn:hover::before, .m-btn-2:hover::before { clip-path: inset(0 0 0 0); }
+  .m-btn-2:hover { color: var(--color-7); }
+}
+.m-link { color: inherit; font-weight: 500; text-decoration: none; background-image: linear-gradient(currentColor, currentColor), linear-gradient(var(--color-5), var(--color-5)); background-size: 100% 1px, 0% 2px; background-position: 0 100%, 0 100%; background-repeat: no-repeat; padding-bottom: 3px; transition: background-size 0.5s cubic-bezier(0.3, 0.7, 0.2, 1); }
+@media (hover: hover) { .m-link:hover { background-size: 100% 1px, 100% 2px; } }
+.m-icon { position: relative; isolation: isolate; display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; padding: 0; border: 1px solid color-mix(in srgb, var(--color-2) 32%, transparent); border-radius: var(--radius-1); background: var(--color-7); color: var(--color-2); cursor: pointer; transition: color 0.3s; }
+.m-icon::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--color-3); clip-path: circle(0% at 0% 100%); transition: clip-path 0.55s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.m-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; transition: transform 0.4s; }
+@media (hover: hover) {
+  .m-icon:hover, summary:hover .m-icon { color: var(--color-7); }
+  .m-icon:hover::before, summary:hover .m-icon::before { clip-path: circle(142% at 0% 100%); }
+}
+.m-surface { background: var(--color-7); color: var(--color-2); border: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); border-radius: var(--radius-1); box-shadow: var(--shadow-1); }
+.m-surface-2 { background: color-mix(in srgb, var(--color-7) 93%, transparent); color: var(--color-2); border: 1px solid color-mix(in srgb, var(--color-3) 35%, transparent); border-radius: var(--radius-1); box-shadow: var(--shadow-2); }
+.m-field { display: block; width: 100%; min-height: 48px; padding: 11px 14px; border: 1px solid color-mix(in srgb, var(--color-2) 38%, transparent); border-radius: var(--radius-1); background: var(--color-7); color: var(--color-2); font-family: var(--font-1); font-size: 16px; line-height: 1.4; }
+.m-field:focus-visible { outline: 2px solid var(--color-3); outline-offset: 1px; border-color: var(--color-3); }
+.m-duo { position: relative; overflow: hidden; isolation: isolate; background-color: var(--color-1); }
+.m-duo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.9) brightness(1.18); mix-blend-mode: multiply; }
+.m-duo__tone { position: absolute; inset: 0; background: var(--color-3); mix-blend-mode: lighten; pointer-events: none; }
+.m-duo-2 { position: relative; overflow: hidden; isolation: isolate; background-color: var(--color-7); }
+.m-duo-2 img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.m-duo-2 .m-duo__tone { opacity: 0; }
+.m-tile { display: block; aspect-ratio: 1; background: var(--color-3); border-radius: 2px; }
+.m-tile svg { width: 100%; height: 100%; fill: var(--color-7); }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+#nav { position: fixed; inset: 0 0 auto; z-index: 50; pointer-events: none; transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1); }
+#nav.is-hidden { transform: translateY(calc(-100% - 20px)); }
+#nav .nv-bar { pointer-events: auto; position: relative; z-index: 1; display: flex; align-items: center; gap: 22px; width: min(820px, calc(100% - 32px)); margin: 14px auto 0; padding: 7px 7px 7px 14px; }
+#nav .nv-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+#nav .nv-mark { display: grid; grid-template-columns: repeat(2, 14px); gap: 2px; }
+#nav .nv-word { font-size: 20px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+#nav .nv-links { display: flex; gap: 20px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 14px; }
+#nav .nv-menu { display: none; margin-left: auto; }
+#nav .nv-corner { position: fixed; top: 28px; color: var(--color-8); pointer-events: auto; text-decoration: none; }
+#nav .nv-corner--left { left: 28px; }
+#nav .nv-corner--right { right: 28px; }
+#nav .nv-overlay { pointer-events: auto; position: fixed; inset: 0; z-index: 2; display: flex; flex-direction: column; gap: 28px; padding: 96px 24px 32px; background: var(--color-1); overflow-y: auto; }
+#nav .nv-overlay[hidden] { display: none; }
+#nav .nv-overlay ul { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+#nav .nv-overlay li a { font-size: 34px; letter-spacing: -0.03em; }
+#nav .nv-close { position: absolute; top: 22px; right: 24px; }
+#nav .nv-corner { padding: 5px 9px 3px; background: var(--color-7); border: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); border-radius: var(--radius-1); box-shadow: var(--shadow-1); }
+@media (max-width: 1180px) { #nav .nv-corner { display: none; } }
+@media (max-width: 860px) {
+  #nav .nv-links, #nav .nv-cta { display: none; }
+  #nav .nv-menu { display: inline-grid; }
+  #nav .nv-bar { margin-top: 10px; width: calc(100% - 20px); }
+}
+}
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+#opening { position: relative; --op-top: max(52svh, 430px); --op-side: var(--space-1); }
+#opening .op-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background-color: var(--color-1); }
+#opening .op-grid { position: absolute; inset: -6%; transform-origin: 50% 70%; background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-2) 11%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-2) 11%, transparent) 1px, transparent 1px),
+    linear-gradient(to right, color-mix(in srgb, var(--color-2) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-2) 5%, transparent) 1px, transparent 1px);
+  background-size: calc(var(--space-1) * 5) calc(var(--space-1) * 5), calc(var(--space-1) * 5) calc(var(--space-1) * 5), var(--space-1) var(--space-1), var(--space-1) var(--space-1); }
+#opening .op-print { position: absolute; inset: 0; }
+#opening .op-frame { --op-k: 1; position: absolute; inset: 0; clip-path: inset(calc(var(--op-k) * var(--op-top)) calc(var(--op-k) * var(--op-side)) 0 calc(var(--op-k) * var(--op-side))); }
+#opening .op-pic { display: contents; }
+#opening .op-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-position: 42% 60%; transform-origin: 26% 52%; }
+#opening .op-beam { position: absolute; top: -20%; left: 8%; width: 22%; height: 140%; transform: skewX(-16deg); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-7) 55%, transparent) 45%, color-mix(in srgb, var(--color-7) 55%, transparent) 55%, transparent); mix-blend-mode: soft-light; pointer-events: none; }
+#opening .op-dim { position: absolute; inset: 0; background: var(--color-4); mix-blend-mode: multiply; opacity: 0; pointer-events: none; }
+#opening .op-first { position: relative; z-index: 1; margin-top: -100svh; height: 100svh; display: flex; flex-direction: column; align-items: center; padding: clamp(92px, 14svh, 132px) 24px 0; text-align: center; }
+#opening .op-title { position: relative; max-width: 11.5em; }
+#opening .op-line { display: block; }
+#opening .op-note { position: absolute; width: 11em; color: var(--color-8); white-space: normal; }
+#opening .op-note--a { right: calc(100% + 14px); top: 0.35em; transform: rotate(-4deg); text-align: right; }
+#opening .op-note--b { left: calc(100% + 8px); bottom: 0.1em; transform: rotate(-3deg); text-align: left; }
+#opening .op-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 28px; margin-top: clamp(22px, 4svh, 36px); }
+#opening .op-second { position: relative; z-index: 1; min-height: 100svh; display: flex; align-items: center; justify-content: flex-end; padding: 112px 7vw 72px; }
+#opening .op-sheet { width: min(540px, 100%); padding: 30px 32px 28px; transform: rotate(-1.5deg); }
+#opening .op-plan { width: 100%; height: auto; margin-bottom: 22px; fill: none; stroke: var(--color-3); stroke-width: 2; stroke-linecap: square; }
+#opening .op-plan .thin { stroke-width: 1; stroke-dasharray: 1; stroke-dashoffset: 0; }
+#opening .op-plan path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+#opening .op-sheet h2 { margin-bottom: 14px; }
+#opening .op-sheet .m-note { margin-top: 16px; color: var(--color-8); }
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-line { animation: op-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  #opening .op-line + .op-line { animation-delay: 0.08s; }
+  #opening .op-note { animation: op-write 0.75s 0.35s ease-out backwards; }
+  #opening .op-actions { animation: op-rise 0.8s 0.18s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  #opening .op-print { animation: op-lift 1s 0.06s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+}
+@keyframes op-rise { from { transform: translateY(0.4em); } }
+@keyframes op-lift { from { transform: translateY(56px); } }
+@keyframes op-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@media (max-width: 1180px) { #opening .op-note { width: auto; white-space: nowrap; } #opening .op-note--a { right: auto; left: 0.2em; top: -1.6em; } #opening .op-note--b { left: auto; right: 0; bottom: -1.7em; } }
+@media (max-width: 860px) {
+  #opening { --op-top: max(44svh, 340px); --op-side: 12px; }
+  #opening .op-first { padding-top: 104px; }
+  #opening .op-title { font-size: clamp(36px, 10.4vw, 64px); }
+  #opening .op-photo { object-position: 22% 50%; }
+  #opening .op-note--a { top: -1.9em; left: 50%; transform: translateX(-50%) rotate(-3deg); }
+  #opening .op-note--b { position: static; display: block; margin-top: 12px; transform: rotate(-2deg); text-align: center; white-space: normal; }
+  #opening .op-actions { margin-top: 22px; }
+  #opening .op-second { justify-content: center; padding: 96px 16px 48px; }
+  #opening .op-sheet { padding: 22px 20px; }
+}
+/* Flicker fix (2026-10-29, checked on the user's phone): the parts the intro and the opening scene move hold their own layers from load on, and the scene keeps 3D transforms at its ends, so neither the end of the intro nor the return to the top repaints the first screen. */
+#opening .op-photo, #opening .op-grid, #opening .op-sheet { will-change: transform; } #opening .op-dim { will-change: opacity; }
+#opening .op-second { margin-top: -100svh; }
+#opening .op-frame { --op-k: 0; }
+#opening .op-photo { transform: translateX(5%) scale(1.5); }
+#opening .op-dim { opacity: .55; }
+#opening .op-sheet h1 { margin-bottom: 14px; }
+#opening .op-actions { justify-content: flex-start; gap: 12px 24px; margin-top: 22px; }
+@media (max-width: 860px) {
+  #opening .op-actions { margin-top: 18px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-print { animation: rw-fade .9s ease backwards; }
+  #opening .op-sheet { animation: rw-drop .8s .2s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-plan path { animation: rw-draw .7s ease-out backwards; animation-delay: calc(.6s + var(--i, 0) * .06s); }
+  #opening .op-plan path:nth-child(2) { --i: 1; } #opening .op-plan path:nth-child(3) { --i: 2; }
+  #opening .op-plan path:nth-child(4) { --i: 3; } #opening .op-plan path:nth-child(5) { --i: 4; }
+  #opening .op-plan path:nth-child(6) { --i: 5; } #opening .op-plan path:nth-child(7) { --i: 6; }
+  #opening .op-plan path:nth-child(8) { --i: 7; }
+}
+@keyframes rw-fade { from { opacity: 0; } }
+@keyframes rw-drop { from { transform: translateY(-24px) rotate(2.5deg); opacity: 0; } }
+@keyframes rw-draw { from { stroke-dashoffset: 1; } }
+}
+</style>
+<style data-8b-part="section:method">
+@layer sections {
+#method { padding: clamp(96px, 14svh, 150px) 0 clamp(64px, 10svh, 110px); }
+#method .mt-head, #method .mt-body { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#method .mt-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px 72px; align-items: end; margin-bottom: 56px; }
+#method .mt-head .m-note { display: block; margin-top: 14px; color: var(--color-8); }
+#method .mt-body { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 72px; }
+#method .mt-stick { position: sticky; top: max(96px, calc(50svh - 230px)); align-self: start; }
+#method .mt-frame { position: relative; aspect-ratio: 4 / 3; overflow: hidden; padding: 0; }
+#method .mt-sheet { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; width: 100%; height: 100%; transform-origin: 0 0; }
+#method .mt-shot { position: relative; overflow: hidden; border: 3px solid var(--color-7); }
+#method .mt-shot .art-box { position: absolute; inset: 0; }
+#method .mt-shot figcaption { position: absolute; left: 8px; bottom: 8px; padding: 3px 8px 2px; background: var(--color-7); color: var(--color-2); font-size: 12px; }
+#method .mt-steps { margin: 0; padding: 4svh 0 18svh; list-style: none; }
+#method .mt-step { min-height: 60svh; padding: 26px 0 40px; border-top: 1px solid color-mix(in srgb, var(--color-2) 25%, transparent); }
+#method .mt-num { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 18px; border: 2px solid var(--color-3); color: var(--color-3); font-weight: 600; font-size: 18px; transition: background-color 0.4s, color 0.4s; }
+#method .mt-step.is-active .mt-num { background: var(--color-3); color: var(--color-7); }
+#method .mt-step h3 { margin-bottom: 12px; }
+#method .mt-step .m-text { max-width: 30em; }
+#method .mt-step .m-note { margin-top: 14px; color: var(--color-8); }
+@media (max-width: 860px) {
+  #method .mt-head, #method .mt-body { grid-template-columns: 1fr; width: calc(100% - 32px); }
+  #method .mt-head { margin-bottom: 32px; }
+  #method .mt-body { gap: 0; }
+  #method .mt-stick { top: 70px; z-index: 2; padding-bottom: 12px; }
+  #method .mt-frame { aspect-ratio: 3 / 2; }
+  #method .mt-steps { padding-top: 8px; }
+  #method .mt-step { min-height: 56svh; }
+}
+}
+</style>
+<style data-8b-part="section:rooms">
+@layer sections {
+#pieces { padding: clamp(80px, 12svh, 130px) 0; }
+#pieces .rm-head, #pieces .rm-plan, #pieces .rm-legend { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#pieces .rm-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 20px 72px; align-items: end; margin-bottom: 48px; }
+#pieces .rm-plan { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(132px, auto)); padding: 3px; }
+#pieces .rm-room { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; margin: -1.5px; padding: 22px 22px 20px; border: 3px solid var(--color-3); background: color-mix(in srgb, var(--color-7) 78%, transparent); }
+#pieces .rm-room h3 { color: var(--color-3); }
+#pieces .rm-room .m-text-5 { max-width: 26em; }
+#pieces .rm-room--front { grid-column: 1 / 5; grid-row: 1 / 4; }
+#pieces .rm-room--cellar { grid-column: 1 / 5; grid-row: 4 / 5; }
+#pieces .rm-room--kitchen { grid-column: 5 / 9; grid-row: 1 / 5; }
+#pieces .rm-room--extension { grid-column: 9 / 13; grid-row: 1 / 3; background: color-mix(in srgb, var(--color-3) 10%, var(--color-7)); }
+#pieces .rm-room--loft { grid-column: 9 / 11; grid-row: 3 / 5; }
+#pieces .rm-room--bath { grid-column: 11 / 13; grid-row: 3 / 5; }
+#pieces .rm-door { position: absolute; width: 46px; height: 46px; fill: none; stroke: var(--color-3); stroke-width: 1.5; }
+#pieces .rm-door--b, #pieces .rm-door--t { right: 14px; top: 14px; transform: scaleY(-1); }
+#pieces .rm-room:has(.rm-door) h3 { padding-right: 52px; }
+#pieces .rm-legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 22px; color: var(--color-8); }
+@media (max-width: 1020px) {
+  #pieces .rm-room--loft, #pieces .rm-room--bath { grid-row: 3 / 5; }
+  #pieces .rm-room { padding: 18px 16px; }
+}
+@media (max-width: 860px) {
+  #pieces .rm-head, #pieces .rm-plan, #pieces .rm-legend { width: calc(100% - 32px); }
+  #pieces .rm-head { grid-template-columns: 1fr; margin-bottom: 32px; }
+  #pieces .rm-plan { grid-template-columns: 1fr 1fr; grid-template-rows: none; }
+  #pieces .rm-room { grid-column: auto; grid-row: auto; min-height: 150px; }
+  #pieces .rm-room--front, #pieces .rm-room--kitchen, #pieces .rm-room--extension { grid-column: 1 / 3; grid-row: auto; }
+  #pieces .rm-room--cellar, #pieces .rm-room--loft, #pieces .rm-room--bath { grid-row: auto; }
+  #pieces .rm-room--cellar { grid-column: 1 / 3; }
+}
+}
+</style>
+<style data-8b-part="section:pricing">
+@layer sections {
+#margin { padding: clamp(80px, 12svh, 130px) 0; }
+#margin .pr-head, #margin .pr-sheets, #margin .pr-foot { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#margin .pr-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 40px; margin-bottom: 56px; }
+#margin .pr-head h2 { max-width: 9em; }
+#margin .pr-head .m-note { color: var(--color-8); transform: rotate(-3deg); padding-bottom: 10px; }
+#margin .pr-sheets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 0; padding: 0; list-style: none; }
+#margin .pr-sheet { display: flex; flex-direction: column; gap: 18px; padding: 28px 26px 26px; border-radius: var(--radius-1); box-shadow: var(--shadow-1); }
+#margin .pr-sheet:nth-child(3n + 1) { background: var(--color-6); color: var(--color-2); transform: rotate(-1.2deg); }
+#margin .pr-sheet:nth-child(3n + 2) { background: var(--color-5); color: var(--color-7); transform: rotate(0.8deg) translateY(18px); }
+#margin .pr-sheet:nth-child(3n + 3) { background: var(--color-3); color: var(--color-7); transform: rotate(-0.5deg); }
+#margin .pr-price { font-size: clamp(40px, 4.4vw, 58px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; }
+#margin .pr-price small { display: block; margin-top: 6px; font-size: 15px; font-weight: 500; letter-spacing: 0; }
+#margin .pr-sheet ul { display: grid; gap: 6px; margin: 0; padding: 14px 0 0; list-style: none; border-top: 1px dashed currentColor; }
+#margin .pr-sheet li::before { content: "+ "; }
+#margin .pr-sheet .m-btn-2 { align-self: flex-start; margin-top: auto; }
+#margin .pr-foot { margin-top: 44px; color: var(--color-8); }
+@media (max-width: 960px) {
+  #margin .pr-sheets { grid-template-columns: 1fr; gap: 22px; width: calc(100% - 32px); }
+  #margin .pr-head, #margin .pr-foot { width: calc(100% - 32px); }
+  #margin .pr-sheet:nth-child(3n + 2) { transform: rotate(0.8deg); }
+}
+}
+</style>
+<style data-8b-part="section:projects">
+@layer sections {
+#rail { position: relative; padding: clamp(80px, 12svh, 130px) 0; }
+#rail .pj-pin { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr); gap: 40px 48px; align-items: start; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#rail .pj-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 32px; align-items: start; }
+#rail .pj-intro { display: flex; flex-direction: column; gap: 18px; position: sticky; top: 110px; }
+#rail .pj-intro .m-note { color: var(--color-8); }
+#rail .pj-card { display: flex; flex-direction: column; gap: 16px; }
+#rail .pj-card .m-duo-2 { aspect-ratio: 4 / 5; border: 6px solid var(--color-7); box-shadow: var(--shadow-1); }
+#rail .pj-cap { display: grid; gap: 4px; }
+#rail .pj-cap .m-text-5 { color: var(--color-8); }
+#rail .pj-cap .m-note { margin-top: 6px; color: var(--color-3); }
+@media (max-width: 860px) {
+  #rail .pj-pin { grid-template-columns: 1fr; width: calc(100% - 32px); }
+  #rail .pj-intro { position: static; }
+  #rail .pj-track { grid-template-columns: 1fr; gap: 56px; }
+}
+}
+</style>
+<style data-8b-part="section:diary">
+@layer sections {
+#run { padding: clamp(80px, 12svh, 130px) 0; }
+#run .dy-head, #run .dy-book { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#run .dy-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 20px 72px; align-items: end; margin-bottom: 48px; }
+#run .dy-head .m-note { color: var(--color-8); margin-top: 12px; }
+#run .dy-book { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+#run .dy-page { position: relative; padding: 40px 40px 48px 64px; background-image: linear-gradient(to right, transparent 46px, color-mix(in srgb, var(--color-5) 45%, transparent) 46px 47px, transparent 47px), repeating-linear-gradient(to bottom, transparent 0 31px, color-mix(in srgb, var(--color-3) 20%, transparent) 31px 32px); background-color: var(--color-7); }
+#run .dy-page + .dy-page { border-left: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); }
+#run .dy-entries { display: grid; gap: 32px; margin: 0; padding: 0; list-style: none; }
+#run .dy-entry { line-height: 32px; }
+#run .dy-entry h3 { font-size: 19px; line-height: 32px; color: var(--color-3); }
+#run .dy-entry p { line-height: 32px; }
+#run .dy-rule { height: 2px; margin-top: 30px; background: color-mix(in srgb, var(--color-2) 55%, transparent); transform-origin: 0 50%; }
+#run .dy-photo { position: relative; width: 78%; margin: 6px auto 36px; padding: 8px 8px 10px; background: var(--color-7); box-shadow: var(--shadow-1); border: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); transform: rotate(-2.4deg); }
+#run .dy-photo--b { transform: rotate(1.8deg); margin-top: 36px; margin-bottom: 0; }
+#run .dy-photo::before { content: ""; position: absolute; top: -12px; left: 50%; width: 88px; height: 24px; margin-left: -44px; background: color-mix(in srgb, var(--color-6) 75%, transparent); transform: rotate(3deg); }
+#run .dy-photo .art-box { aspect-ratio: 3 / 2; }
+#run .dy-photo figcaption { margin-top: 8px; color: var(--color-8); font-size: 13px; }
+#run .dy-margin { position: absolute; top: 40px; left: 8px; width: 34px; color: var(--color-5); font-size: 12px; writing-mode: vertical-rl; transform: rotate(180deg); }
+@media (max-width: 860px) {
+  #run .dy-head, #run .dy-book { width: calc(100% - 32px); grid-template-columns: 1fr; }
+  #run .dy-page { padding: 28px 18px 36px 56px; }
+  #run .dy-page + .dy-page { border-left: 0; border-top: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); }
+  #run .dy-photo { width: 100%; }
+}
+}
+</style>
+<style data-8b-part="section:letter">
+@layer sections {
+#drafts { position: relative; overflow: clip; padding: clamp(90px, 13svh, 140px) 0 clamp(80px, 12svh, 120px); background: var(--color-4); color: var(--color-7); }
+#drafts .lt-head { width: min(920px, calc(100% - 48px)); margin: 0 auto 56px; text-align: center; }
+#drafts .lt-head .m-note { display: inline-block; margin-top: 16px; transform: rotate(-2deg); }
+#drafts .lt-stage { position: relative; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#drafts .lt-tile { position: absolute; z-index: 0; width: clamp(64px, 11vw, 150px); }
+#drafts .lt-tile--1 { left: 1%; top: 6%; transform: rotate(-12deg); }
+#drafts .lt-tile--2 { right: 2%; top: 2%; transform: rotate(9deg); }
+#drafts .lt-tile--3 { left: 4%; bottom: 10%; transform: rotate(7deg); }
+#drafts .lt-tile--4 { right: 3%; bottom: 16%; transform: rotate(-8deg); }
+#drafts .lt-env { position: relative; z-index: 1; width: min(780px, 100%); margin: 0 auto; padding-bottom: 132px; }
+#drafts .lt-back { position: absolute; left: 0; right: 0; bottom: 0; height: 300px; background: color-mix(in srgb, var(--color-6) 78%, var(--color-2)); border-radius: var(--radius-1); }
+#drafts .lt-paper { position: relative; z-index: 1; width: calc(100% - 56px); margin: 0 auto; padding: 40px 44px 120px; }
+#drafts .lt-paper h3 { margin-bottom: 18px; }
+#drafts .lt-cols { columns: 2 300px; column-gap: 36px; }
+#drafts .lt-cols p { margin-bottom: 12px; break-inside: avoid; font-size: 16px; }
+#drafts .lt-sign { margin-top: 8px; color: var(--color-3); font-size: 18px; }
+#drafts .lt-front { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 212px; background: var(--color-6); border-radius: var(--radius-1); box-shadow: var(--shadow-2); overflow: hidden; }
+#drafts .lt-front svg { width: 100%; height: 100%; fill: none; stroke: color-mix(in srgb, var(--color-2) 30%, transparent); stroke-width: 1.5; }
+#drafts .lt-stampbox { position: absolute; right: 22px; top: 22px; width: 58px; height: 68px; border: 2px dashed var(--color-5); }
+#drafts .lt-addr { position: absolute; left: 34px; bottom: 30px; color: var(--color-2); font-size: 14px; }
+@media (max-width: 860px) {
+  #drafts .lt-head, #drafts .lt-stage { width: calc(100% - 32px); }
+  #drafts .lt-paper { width: calc(100% - 20px); padding: 26px 20px 110px; }
+  #drafts .lt-env { padding-bottom: 110px; }
+  #drafts .lt-front { height: 176px; }
+  #drafts .lt-tile--1 { left: -10px; top: -40px; }
+  #drafts .lt-tile--2 { right: -8px; top: -60px; }
+  #drafts .lt-tile--3 { left: -16px; bottom: -40px; }
+  #drafts .lt-tile--4 { right: -12px; bottom: -30px; }
+}
+}
+</style>
+<style data-8b-part="section:snags">
+@layer sections {
+#replies { padding: clamp(90px, 13svh, 140px) 0; }
+#replies .sn-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px 80px; align-items: center; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#replies .sn-sheet { position: relative; padding: 34px 34px 40px; transform: rotate(-1deg); }
+#replies .sn-sheet h3 { margin-bottom: 8px; }
+#replies .sn-sheet > .m-note { color: var(--color-8); margin-bottom: 18px; }
+#replies .sn-list { display: grid; margin: 0; padding: 0; list-style: none; }
+#replies .sn-item { position: relative; display: grid; grid-template-columns: 26px 1fr; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-3) 22%, transparent); }
+#replies .sn-box { width: 26px; height: 26px; border: 2px solid var(--color-2); border-radius: 2px; }
+#replies .sn-tick { width: 100%; height: 100%; fill: none; stroke: var(--color-5); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+#replies .sn-tick path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+#replies .sn-ink { background-image: linear-gradient(var(--color-5), var(--color-5)); background-repeat: no-repeat; background-position: 0 58%; background-size: 100% 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+#replies .sn-stamp { position: absolute; right: 24px; bottom: -26px; padding: 10px 16px 8px; border: 3px solid var(--color-5); border-radius: var(--radius-1); background: var(--color-7); color: var(--color-5); font-size: 22px; font-weight: 500; transform: rotate(-8deg); }
+#replies .sn-copy h2 { margin-bottom: 20px; }
+#replies .sn-copy .m-text { margin-bottom: 14px; max-width: 30em; }
+#replies .sn-copy .m-btn { margin-top: 12px; }
+@media (max-width: 860px) {
+  #replies .sn-wrap { grid-template-columns: 1fr; width: calc(100% - 32px); }
+  #replies .sn-sheet { padding: 26px 20px 44px; }
+  #replies .sn-copy { order: -1; }
+}
+}
+</style>
+<style data-8b-part="section:reviews">
+@layer sections {
+#rules { padding: clamp(80px, 12svh, 120px) 0; }
+#rules .rv-head, #rules .rv-slips { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+#rules .rv-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 36px; margin-bottom: 52px; }
+#rules .rv-head h2 { max-width: 10em; }
+#rules .rv-head .m-note { color: var(--color-8); padding-bottom: 8px; transform: rotate(-2deg); }
+#rules .rv-slips { display: grid; grid-template-columns: 1.1fr 0.9fr 1fr; gap: 36px; align-items: start; margin-top: 0; padding: 0; list-style: none; }
+#rules .rv-slip { position: relative; padding: 30px 28px 24px; }
+#rules .rv-slip:nth-child(3n + 1) { transform: rotate(-1.6deg); }
+#rules .rv-slip:nth-child(3n + 2) { transform: rotate(1.2deg) translateY(40px); }
+#rules .rv-slip:nth-child(3n + 3) { transform: rotate(-0.6deg) translateY(-10px); }
+#rules .rv-slip::before { content: ""; position: absolute; top: -11px; left: 28px; width: 74px; height: 22px; background: color-mix(in srgb, var(--color-3) 30%, transparent); transform: rotate(-4deg); }
+#rules .rv-text { font-size: 21px; line-height: 1.35; letter-spacing: -0.01em; }
+#rules .rv-cap { margin-top: 18px; color: var(--color-8); }
+@media (max-width: 860px) {
+  #rules .rv-head, #rules .rv-slips { width: calc(100% - 32px); }
+  #rules .rv-slips { grid-template-columns: 1fr; gap: 30px; }
+  #rules .rv-slip:nth-child(3n + 2), #rules .rv-slip:nth-child(3n + 3) { transform: rotate(1deg); }
+}
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+#faq { padding: clamp(110px, 16svh, 170px) 0 clamp(80px, 12svh, 120px); overflow-x: clip; }
+#faq .fq-folder { position: relative; width: min(1220px, calc(100% - 32px)); margin: 0 auto; padding: 56px 48px 56px; background: var(--color-6); color: var(--color-2); border-radius: 0 var(--radius-1) var(--radius-1) var(--radius-1); box-shadow: var(--shadow-2); transform-origin: 50% 0; }
+#faq .fq-tab { position: absolute; left: 0; bottom: 100%; padding: 10px 34px 4px; background: var(--color-6); border-radius: 12px 12px 0 0; font-size: 14px; }
+#faq .fq-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 40px 64px; }
+#faq .fq-side h2 { margin-bottom: 18px; }
+#faq .fq-side .m-text { margin-bottom: 22px; max-width: 24em; }
+#faq .fq-list { display: grid; margin: 0; padding: 0; list-style: none; }
+#faq details { border-bottom: 1px dashed color-mix(in srgb, var(--color-2) 55%, transparent); }
+#faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary .m-text-4 { font-size: 20px; }
+#faq details[open] .m-icon svg { transform: rotate(45deg); }
+#faq details .m-text { padding: 0 60px 22px 0; }
+@media (max-width: 860px) {
+  #faq .fq-folder { padding: 40px 20px 36px; }
+  #faq .fq-grid { grid-template-columns: 1fr; }
+  #faq details .m-text { padding-right: 0; }
+}
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+#footer { position: relative; overflow: clip; padding: 80px 0 24px; background: var(--color-3); color: var(--color-7); }
+#footer .ft-mark { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(360px, 62vw); margin: 0 auto 64px; }
+#footer .ft-tile { aspect-ratio: 1; border: 2px solid var(--color-7); border-radius: 2px; }
+#footer .ft-tile svg { width: 100%; height: 100%; fill: none; stroke: var(--color-7); stroke-width: 1.4; }
+#footer .ft-panel { width: min(1220px, calc(100% - 32px)); margin: 0 auto; padding: 48px 44px 28px; background: var(--color-4); border-radius: var(--radius-1); }
+#footer .ft-cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
+#footer .ft-cols h2 { max-width: 12em; font-size: clamp(26px, 2.6vw, 34px); }
+#footer .ft-cols h3 { margin-bottom: 12px; color: var(--color-6); }
+#footer .ft-cols ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+#footer .ft-word { display: block; margin: 48px 0 18px; font-size: min(22vw, calc((min(1220px, 100vw - 32px) - 88px) / (var(--len) * 0.5))); font-weight: 600; line-height: 0.85; letter-spacing: -0.06em; white-space: nowrap; }
+#footer .ft-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--color-7) 25%, transparent); }
+#footer .ft-legal ul { display: flex; gap: 20px; margin: 0; padding: 0; list-style: none; }
+@media (max-width: 860px) {
+  #footer .ft-panel { padding: 34px 20px 22px; }
+  #footer .ft-cols { grid-template-columns: 1fr 1fr; }
+  #footer .ft-cols > div:first-child { grid-column: 1 / -1; }
+  #footer .ft-word { font-size: calc((100vw - 72px) / (var(--len) * 0.5)); }
+}
+}
+</style>
+<style data-8b-part="motion">
+@layer scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] [data-8b-motion~="pencil"] { animation-name: motion-pencil-clippath; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="pencil"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="snap"] { animation-name: motion-snap-drop; animation-duration: 0.75s; animation-delay: var(--motion-snap-delay, calc(mod(var(--i, 0), 3) * 0.08s)); animation-timing-function: linear(0, 0.1159, 0.2239, 0.3241, 0.4168, 0.5023, 0.581, 0.6529, 0.7184, 0.7778, 0.8313, 0.8791, 0.9216, 0.959, 0.9916, 1.0195, 1.0432, 1.0628, 1.0787, 1.091, 1.1, 1.106, 1.1094, 1.1102, 1.1088, 1.1055, 1.1004, 1.094, 1.0864, 1.0779, 1.0688, 1.0592, 1.0496, 1.0401, 1.0311, 1.0227, 1.0152, 1.0089, 1.0042, 1.0011, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="snap"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"].is-in { animation-play-state: running; }
+@keyframes motion-pencil-clippath { 0% { clip-path: inset(0% 100% 0% 0%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+@keyframes motion-snap-drop { 0% { translate: 0 -24px; rotate: 4deg; opacity: 0; visibility: hidden; } 100% { translate: 0 0; rotate: 0deg; opacity: 1; } }
+@keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+}
+</style>
+<style data-8b-part="scene:opening">
+@layer scenes {
+[data-8b-live] #opening .op-beam { animation: opening-sweep 6s ease-in-out infinite alternate; }
+[data-8b-live] #opening .op-stage.is-off .op-beam { animation-play-state: paused; }
+@keyframes opening-sweep { from { transform: skewX(-16deg) translateX(0); } to { transform: skewX(-16deg) translateX(min(48vw, 560px)); } }
+}
+</style>
+<style data-8b-part="scene:method">
+@layer scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #method { timeline-scope: --method-t1; }
+[data-8b-live] #method .mt-steps { view-timeline: --method-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #method .mt-sheet { animation-name: method-div-mt-sheet-scale, method-div-mt-sheet-translate; animation-timeline: --method-t1; animation-range: cover 28vh cover calc(100% - 62vh); animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+@keyframes method-div-mt-sheet-scale { 0% { scale: 1; } 9.8039% { scale: 2; } 22.549% { scale: 2; } 32.3529% { scale: 2; } 45.098% { scale: 2; } 54.902% { scale: 2; } 67.6471% { scale: 2; } 77.451% { scale: 2; } 90.1961% { scale: 2; } 100% { scale: 1; } }
+@keyframes method-div-mt-sheet-translate { 0% { translate: 0px 0px; } 9.8039% { translate: 0px 0px; } 22.549% { translate: 0px 0px; } 32.3529% { translate: -100% 0px; } 45.098% { translate: -100% 0px; } 54.902% { translate: 0px -100%; } 67.6471% { translate: 0px -100%; } 77.451% { translate: -100% -100%; } 90.1961% { translate: -100% -100%; } 100% { translate: 0px 0px; } }
+}
+</style>
+<style data-8b-part="scene:rooms">
+@layer scenes {
+@property --rooms-left { syntax: "<number>"; inherits: true; initial-value: 0; }
+[data-8b-live] #pieces .rm-plan { view-timeline: --rooms-plan block; view-timeline-inset: 0; animation-name: rooms-gather; animation-timeline: --rooms-plan; animation-range: cover 15vh cover calc(50% - 5vh); animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1513, 0.18, 0.2113, 0.245, 0.2813, 0.32, 0.3612, 0.405, 0.4512, 0.5, 0.5488, 0.595, 0.6387, 0.68, 0.7188, 0.755, 0.7888, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); animation-fill-mode: both; }
+[data-8b-live] #pieces .rm-room { translate: round(calc(var(--rooms-left) * var(--rooms-dx, 0) * 24px), 24px) round(calc(var(--rooms-left) * var(--rooms-dy, 0) * 24px), 24px); }
+@media (max-width: 860px) {
+  [data-8b-live] #pieces .rm-room { translate: round(calc(var(--rooms-left) * (mod(var(--i, 0), 2) * 2 - 1) * 24px), 24px) round(calc(var(--rooms-left) * var(--i, 0) * 24px), 24px); }
+}
+@keyframes rooms-gather { from { --rooms-left: 1; } to { --rooms-left: 0; } }
+}
+</style>
+<style data-8b-part="scene:projects">
+@layer scenes {
+[data-8b-live] #rail .pj-cap, [data-8b-live] #rail .pj-card .art, [data-8b-live] #rail .pj-card .m-duo__tone { animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #rail .pj-cap { animation-name: projects-cap; }
+[data-8b-live] #rail .pj-card .art { animation-name: projects-photo; }
+[data-8b-live] #rail .pj-card .m-duo__tone { animation-name: projects-tone; }
+@media (min-width: 861px) {
+  [data-8b-live] #rail { --pj-len: calc(162vw + 192px); height: calc(var(--pj-len) + 100svh); padding: 0; view-timeline: --projects-run block; view-timeline-inset: 0; }
+  [data-8b-live] #rail .pj-pin { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; gap: 4svh; width: 100%; height: 100svh; overflow: hidden; }
+  [data-8b-live] #rail .pj-intro { position: static; flex-direction: row; flex-wrap: wrap; align-items: flex-end; gap: 12px 48px; padding: 56px 6vw 0; }
+  [data-8b-live] #rail .pj-intro .m-text { max-width: 30em; }
+  [data-8b-live] #rail .pj-track { display: flex; flex-wrap: nowrap; align-items: flex-start; gap: 48px; width: max-content; padding: 0 calc(50vw - 14vw) 0 86vw; animation-name: projects-travel; animation-timeline: --projects-run; animation-range: cover 100vh cover calc(100vh + var(--pj-len)); animation-timing-function: linear; animation-fill-mode: both; }
+  [data-8b-live] #rail .pj-card { flex: 0 0 28vw; --pj-step: calc(var(--i, 0) * (28vw + 48px)); }
+  [data-8b-live] #rail .pj-card:first-child { --pj-from: calc(23 / 24); }
+  [data-8b-live] #rail .pj-card .m-duo-2 { max-height: 52svh; }
+  [data-8b-live] #rail .pj-cap, [data-8b-live] #rail .pj-card .art, [data-8b-live] #rail .pj-card .m-duo__tone { animation-timeline: --projects-run; animation-range: cover calc(100vh + max(0px, var(--pj-step) - 2vw)) cover calc(100vh + var(--pj-step) + 46vw); }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #rail .pj-card { view-timeline: --projects-card block; view-timeline-inset: 0; }
+  [data-8b-live] #rail .pj-cap, [data-8b-live] #rail .pj-card .art, [data-8b-live] #rail .pj-card .m-duo__tone { animation-timeline: --projects-card; animation-range: cover 12vh cover calc(50% - 2vh); }
+}
+@keyframes projects-travel { from { translate: 0 0; } to { translate: calc(var(--pj-len) * -1) 0; } }
+@keyframes projects-cap { from { translate: 0 calc(36px * var(--pj-from, 1)); } to { translate: 0 0; } }
+@keyframes projects-photo { from { filter: grayscale(var(--pj-from, 1)) contrast(calc(1 + 0.2 * var(--pj-from, 1))); } to { filter: grayscale(0) contrast(1); } }
+@keyframes projects-tone { from { opacity: var(--pj-from, 1); } to { opacity: 0; } }
+}
+</style>
+<style data-8b-part="scene:letter">
+@layer scenes {
+[data-8b-live] #drafts { timeline-scope: --letter-t5; }
+[data-8b-live] #drafts .lt-tile--2, [data-8b-live] #drafts .lt-tile--1, [data-8b-live] #drafts .lt-tile--4, [data-8b-live] #drafts .lt-tile--3 { animation-range: cover 0% cover calc(50% - 12vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #drafts .lt-tile--2 { view-timeline: --letter-t1 block; view-timeline-inset: 0; animation-timeline: --letter-t1; animation-fill-mode: both; transform: none; }
+[data-8b-live] #drafts .lt-tile--1 { view-timeline: --letter-t2 block; view-timeline-inset: 0; animation-timeline: --letter-t2; animation-fill-mode: both; transform: none; }
+[data-8b-live] #drafts .lt-tile--4 { view-timeline: --letter-t3 block; view-timeline-inset: 0; animation-timeline: --letter-t3; animation-fill-mode: both; transform: none; }
+[data-8b-live] #drafts .lt-tile--3 { view-timeline: --letter-t4 block; view-timeline-inset: 0; animation-timeline: --letter-t4; animation-fill-mode: both; transform: none; }
+[data-8b-live] #drafts .lt-front { view-timeline: --letter-t5 block; view-timeline-inset: 0; }
+[data-8b-live] #drafts .lt-paper { animation-name: letter-article-lt-paper-translate; animation-timeline: --letter-t5; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes letter-span-m-tile-translate-d { 0% { translate: -180px 180px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-translate-m { 0% { translate: -72px 72px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-rotate { 0% { rotate: 0deg; } 100% { rotate: 9deg; } }
+@keyframes letter-span-m-tile-scale { 0% { scale: 0.55; } 100% { scale: 1; } }
+@keyframes letter-span-m-tile-translate-2-d { 0% { translate: 180px 160px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-translate-2-m { 0% { translate: 72px 64px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-rotate-2 { 0% { rotate: 0deg; } 100% { rotate: -12deg; } }
+@keyframes letter-span-m-tile-translate-3-d { 0% { translate: -170px -150px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-translate-3-m { 0% { translate: -68px -60px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-rotate-3 { 0% { rotate: 0deg; } 100% { rotate: -8deg; } }
+@keyframes letter-span-m-tile-translate-4-d { 0% { translate: 170px -140px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-translate-4-m { 0% { translate: 68px -56px; } 100% { translate: 0px 0px; } }
+@keyframes letter-span-m-tile-rotate-4 { 0% { rotate: 0deg; } 100% { rotate: 7deg; } }
+@keyframes letter-article-lt-paper-translate { 0% { translate: 0px 76%; } 100% { translate: 0px 0px; } }
+@media (min-width: 861px) {
+  [data-8b-live] #drafts .lt-tile--2 { animation-name: letter-span-m-tile-translate-d, letter-span-m-tile-rotate, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--1 { animation-name: letter-span-m-tile-translate-2-d, letter-span-m-tile-rotate-2, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--4 { animation-name: letter-span-m-tile-translate-3-d, letter-span-m-tile-rotate-3, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--3 { animation-name: letter-span-m-tile-translate-4-d, letter-span-m-tile-rotate-4, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-paper { animation-range: cover 4vh cover calc(50% - 2vh - 214.8px); }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #drafts .lt-tile--2 { animation-name: letter-span-m-tile-translate-m, letter-span-m-tile-rotate, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--1 { animation-name: letter-span-m-tile-translate-2-m, letter-span-m-tile-rotate-2, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--4 { animation-name: letter-span-m-tile-translate-3-m, letter-span-m-tile-rotate-3, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-tile--3 { animation-name: letter-span-m-tile-translate-4-m, letter-span-m-tile-rotate-4, letter-span-m-tile-scale; }
+  [data-8b-live] #drafts .lt-paper { animation-range: cover 4vh cover calc(50% - 2vh - 367px); }
+}
+}
+</style>
+<style data-8b-part="scene:snags">
+@layer scenes {
+[data-8b-live] { --ease-cb0991: linear(0, 0.1207, 0.2329, 0.3369, 0.433, 0.5215, 0.6026, 0.6767, 0.744, 0.8048, 0.8594, 0.908, 0.951, 0.9886, 1.0211, 1.0488, 1.072, 1.0909, 1.1059, 1.1171, 1.125, 1.1297, 1.1316, 1.131, 1.128, 1.123, 1.1164, 1.1083, 1.099, 1.0889, 1.0781, 1.0671, 1.056, 1.0452, 1.0349, 1.0254, 1.017, 1.01, 1.0046, 1.0012, 1); }
+[data-8b-live] #replies .sn-sheet { view-timeline: --snags-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #replies .sn-list > li > .m-text > .sn-ink { animation-name: snags-span-sn-ink-backgroundsize; animation-timeline: --snags-t1; animation-range: cover calc(28vh - 14.9296vh * var(--i) + 14.0845% * var(--i)) cover calc(14.0845% + 14.0845% * var(--i) + 13.0704vh - 14.9296vh * var(--i)); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; }
+[data-8b-live] #replies .sn-list > li > .sn-box > .sn-tick > path { animation-name: snags-svg-sn-tick-path-strokedashoffset; animation-timeline: --snags-t1; animation-range: cover calc(7.7465% + 14.0845% * var(--i) + 19.7887vh - 14.9295vh * var(--i)) cover calc(14.0845% + 14.0845% * var(--i) + 13.0704vh - 14.9296vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #replies .sn-stamp { animation-name: snags-p-m-note-scale, snags-p-m-note-opacity, snags-p-m-note-visibility, snags-p-m-note-rotate; animation-timeline: --snags-t1; animation-range: cover calc(87.3239% - 64.5634vh) cover calc(100% - 78vh); animation-timing-function: var(--ease-cb0991), var(--ease-cb0991), linear, var(--ease-cb0991); animation-fill-mode: both; transform: none; }
+@keyframes snags-span-sn-ink-backgroundsize { 0% { background-size: 0% 2px; } 100% { background-size: 100% 2px; } }
+@keyframes snags-svg-sn-tick-path-strokedashoffset { 0% { stroke-dashoffset: 1px; } 99.998% { stroke-dashoffset: 0.0002px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes snags-p-m-note-scale { 0% { scale: 1.9; } 100% { scale: 1; } }
+@keyframes snags-p-m-note-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes snags-p-m-note-visibility { 0% { visibility: hidden; } 0.002% { visibility: visible; animation-timing-function: linear(0, 0.1207, 0.2329, 0.3369, 0.433, 0.5215, 0.6026, 0.6767, 0.744, 0.8048, 0.8594, 0.908, 0.951, 0.9886, 1.0211, 1.0488, 1.072, 1.0909, 1.1059, 1.1171, 1.125, 1.1297, 1.1316, 1.131, 1.128, 1.123, 1.1164, 1.1083, 1.099, 1.0889, 1.0781, 1.0671, 1.056, 1.0452, 1.0349, 1.0254, 1.017, 1.01, 1.0046, 1.0012, 1); } 100% { visibility: visible; } }
+@keyframes snags-p-m-note-rotate { 0% { rotate: 8deg; } 100% { rotate: -8deg; } }
+}
+</style>
+<style data-8b-part="scene:faq">
+@layer scenes {
+[data-8b-live] #faq .fq-folder { view-timeline: --faq-t1 block; view-timeline-inset: 0; animation-name: faq-div-fq-folder-translate, faq-div-fq-folder-rotate; animation-timeline: --faq-t1; animation-range: cover 0% cover 68vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes faq-div-fq-folder-translate { 0% { translate: 0px 150px; } 100% { translate: 0px 0px; } }
+@keyframes faq-div-fq-folder-rotate { 0% { rotate: -4.5deg; } 100% { rotate: 0deg; } }
+}
+</style>
+<style data-8b-part="scene:footer">
+@layer scenes {
+[data-8b-live] #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .ft-mark > .ft-tile { animation-name: footer-span-ft-tile-translate, footer-span-ft-tile-rotate-2; animation-timeline: --footer-t1; animation-range: cover 0% cover calc(50% - 10vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #footer .ft-mark > span:first-of-type, [data-8b-live] #footer .ft-mark > span:last-of-type { animation-name: footer-span-ft-tile-translate, footer-span-ft-tile-rotate; }
+@keyframes footer-span-ft-tile-translate { 0% { translate: var(--footer-span-ft-tile-translate-from, -90px) var(--footer-span-ft-tile-translate-from-2, -60px); } 100% { translate: 0px 0px; } }
+@keyframes footer-span-ft-tile-rotate { 0% { rotate: -90deg; } 100% { rotate: 0deg; } }
+@keyframes footer-span-ft-tile-rotate-2 { 0% { rotate: 90deg; } 100% { rotate: 0deg; } }
+}
+</style>
+<style data-8b-part="section:denim">
+@layer sections {
+.art { width: 100%; height: 100%; }
+.art-box { overflow: hidden; }
+h1, h2 { text-wrap: balance; }
+#nav .nv-word, #nav .nv-links a, #nav .nv-cta { white-space: nowrap; }
+#run .dy-entries + .dy-photo { margin-top: 40px; }
+#footer .ft-word { line-height: 1; margin-bottom: 26px; }
+#opening .op-sheet { background: var(--color-7); }
+#rail .m-duo-2 { background-color: var(--color-1); }
+#opening .op-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+#pieces .rm-cut { width: min(62%, 210px); margin: auto; fill: color-mix(in srgb, var(--color-3) 8%, transparent); stroke: var(--color-3); stroke-width: 2; stroke-linejoin: round; }
+#pieces .rm-cut .st { fill: none; stroke: var(--color-5); stroke-width: 1.6; stroke-dasharray: 7 5; }
+#rules .rv-text { font-weight: 500; }
+#drafts .lt-back { background: color-mix(in srgb, var(--color-3) 62%, var(--color-4)); }
+#drafts .lt-front { background: var(--color-3); }
+#drafts .lt-front svg { stroke: var(--thread); stroke-width: 2.5; stroke-dasharray: 10 6; }
+#drafts .lt-front rect { stroke: none; }
+#drafts .lt-addr { padding: 4px 10px 3px; background: var(--color-7); }
+#drafts mark { padding: 0 .2em; background: color-mix(in srgb, var(--color-3) 15%, transparent); color: var(--color-4); }
+@media (max-width: 860px) { #pieces .rm-cut { width: 130px; } }
+}
+</style>
+<style data-8b-part="section:opening-card">
+@layer sections {
+#opening .op-second { padding: 96px 7vw 32px; }
+#opening .op-sheet { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 30px; align-items: center; width: min(690px, 100%); padding: clamp(24px, 4.4svh, 40px) 42px clamp(26px, 4.4svh, 40px); transform: rotate(-1deg); will-change: auto; outline: 2px dashed var(--thread); outline-offset: -13px; }
+#opening .op-sheet h1 { margin-bottom: clamp(10px, 1.8svh, 16px); font-size: clamp(34px, min(3.6vw, 7.4svh), 52px); line-height: 1.02; }
+#opening .op-sheet .m-note { margin-top: clamp(10px, 1.8svh, 16px); color: var(--color-5); }
+#opening .op-sheet .op-actions { margin-top: clamp(14px, 2.6svh, 24px); }
+#opening .op-sewn { color: var(--color-3); text-decoration: underline dashed var(--thread) 3px; text-underline-offset: 0.13em; }
+#opening .op-plan { width: auto; height: clamp(270px, 50svh, 400px); margin: 0; stroke: var(--color-4); stroke-linecap: round; stroke-linejoin: round; }
+#opening .op-plan .op-dye { fill: url(#twill); stroke: none; }
+#opening .op-plan .op-fade { stroke: var(--color-7); stroke-width: 7; stroke-dasharray: none; opacity: 0.16; }
+#opening .op-plan .op-stitch { stroke: var(--thread); stroke-width: 1.5; stroke-dasharray: 5 3.5; }
+#opening .op-plan .op-loop { fill: url(#twill); stroke-width: 1.5; stroke-dasharray: none; }
+#opening .op-plan .op-button { fill: var(--thread); stroke-width: 1.5; }
+#opening .op-plan .op-string { stroke: var(--color-5); stroke-width: 1.6; stroke-dasharray: none; }
+#opening .op-plan .op-card { fill: var(--color-6); stroke-width: 1.8; stroke-dasharray: none; }
+#opening .op-plan .op-hole { fill: var(--color-7); stroke-width: 1.3; }
+#opening .op-plan text { fill: var(--color-4); stroke: none; font: 500 16px var(--font-2); }
+#opening .op-plan .op-notes text { fill: var(--color-5); font-size: 15px; font-weight: 400; }
+#opening .op-plan .op-notes path { stroke: var(--color-5); stroke-width: 1.5; stroke-dasharray: none; }
+@media (max-width: 860px) {
+  #opening .op-second { padding: 88px 16px 28px; }
+  #opening .op-sheet { padding: 26px 26px 28px; outline-offset: -10px; }
+  #opening .op-sheet { grid-template-columns: 1fr; gap: 14px; }
+  #opening .op-plan { height: clamp(110px, calc(60svh - 280px), 230px); margin: 0 auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-plan :is(.op-dye, .op-fade, .op-stitch, .op-loop, .op-button, .op-tag, .op-notes) { animation: op-dye-in 0.7s ease-out backwards; }
+  #opening .op-plan .op-dye { animation-delay: 1.1s; animation-duration: 1s; }
+  #opening .op-plan :is(.op-fade, .op-stitch, .op-loop, .op-button) { animation-delay: 1.5s; }
+  #opening .op-plan .op-tag { animation-delay: 1.8s; }
+  #opening .op-plan .op-notes { animation-delay: 2.1s; }
+  #opening .op-plan :is(.op-tag, .op-notes) path { animation: none; }
+}
+@keyframes op-dye-in { from { opacity: 0; } }
+}
+</style>
+<script data-8b-part="motion-gate">
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><pattern id="twill" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="6" height="6" fill="#3f6b9a"/><path d="M0 1.5H6M0 4.5H6" stroke="#5583b1" stroke-width="1"/></pattern><pattern id="twill-dark" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="6" height="6" fill="#294a72"/><path d="M0 1.5H6M0 4.5H6" stroke="#375c88" stroke-width="1"/></pattern><pattern id="twill-light" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="6" height="6" fill="#9dbad4"/><path d="M0 1.5H6M0 4.5H6" stroke="#b6cde1" stroke-width="1"/></pattern></defs></svg>
+<header id="nav" data-8b-section="navigation">
+  <div class="nv-bar m-surface">
+    <a class="nv-logo" href="#opening" aria-label="Park Showroom, back to the top"><span class="nv-mark" aria-hidden="true"><span class="m-tile"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M8 7H32V25L20 34L8 25Z"/></svg></span><span class="m-tile"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M11 6H29L32 34H22.5L20 17L17.5 34H8Z"/></svg></span><span class="m-tile"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 6a14 14 0 1 1 0 28 14 14 0 0 1 0-28Zm0 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"/><circle cx="20" cy="20" r="4"/></svg></span><span class="m-tile"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M15 5H25L31 13V35H9V13ZM20 10a3 3 0 1 0 .01 0Z"/></svg></span></span><span class="nv-word">park showroom</span></a>
+    <ul class="nv-links" data-8b-items=":scope > li"><li><a class="m-link" href="#method">Steps</a></li><li><a class="m-link" href="#pieces">Findings</a></li><li><a class="m-link" href="#margin">Margin</a></li><li><a class="m-link" href="#drafts">Drafts</a></li><li><a class="m-link" href="#replies">Replies</a></li><li><a class="m-link" href="#faq">Questions</a></li></ul>
+    <a class="m-btn nv-cta" href="login.html"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Sign in</span></a>
+    <button class="m-icon nv-menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nv-overlay"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  </div>
+  <div class="nv-overlay" id="nv-overlay" hidden>
+    <button class="m-icon nv-close" type="button" aria-label="Close menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
+    <ul data-8b-items=":scope > li"><li><a class="m-link" href="#method">Steps</a></li><li><a class="m-link" href="#pieces">Findings</a></li><li><a class="m-link" href="#margin">Margin</a></li><li><a class="m-link" href="#drafts">Drafts</a></li><li><a class="m-link" href="#replies">Replies</a></li><li><a class="m-link" href="#faq">Questions</a></li></ul>
+    <a class="m-btn" href="login.html"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Open the demo</span></a>
+  </div>
+</header>
+
+<main>
+<!-- opening: a denim back pocket with three drafts in it, and a paper sheet whose jeans sketch draws itself -->
+<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+  <div class="op-stage"><div class="op-grid" aria-hidden="true"></div><div class="op-print"><div class="op-frame"><svg class="op-art" viewBox="0 0 1600 1000" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Drawing of a denim back pocket with three email drafts tucked into it"><rect width="1600" height="1000" fill="url(#twill-dark)"/>
+<path d="M0 120Q420 250 900 190T1600 90M1474 0Q1434 500 1504 1000" fill="none" stroke="var(--color-4)" stroke-width="6"/><path d="M0 136Q420 266 900 206T1600 106M0 154Q420 284 900 224T1600 124M1490 0Q1450 500 1520 1000M1512 0Q1472 500 1542 1000" fill="none" stroke="var(--thread)" stroke-width="4.5" stroke-dasharray="15 9" stroke-linecap="round"/>
+<g transform="translate(190 292) rotate(-8)"><rect width="210" height="260" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><text x="14" y="27" font-size="20" fill="var(--color-3)" font-family="var(--font-2)">first email</text><path d="M14 42H192M14 56H176M14 70H188M14 84H158" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(350 242) rotate(2)"><rect width="210" height="260" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><text x="14" y="27" font-size="20" fill="var(--color-3)" font-family="var(--font-2)">follow-up 1</text><path d="M14 42H192M14 56H176M14 70H188M14 84H158" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(510 262) rotate(9)"><rect width="210" height="260" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><text x="14" y="27" font-size="20" fill="var(--color-3)" font-family="var(--font-2)">follow-up 2</text><path d="M14 42H192M14 56H176M14 70H188M14 84H158" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(170 392) scale(1.08 .98)" stroke-linejoin="round"><path d="M0 0Q260 12 520 0L508 420L260 550L12 420Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="5"/><path d="M2 54Q260 66 518 54" fill="none" stroke="var(--color-4)" stroke-width="3"/>
+<path d="M14 14Q260 26 506 14M14 42Q260 54 506 42M16 66L27 411L260 531L493 411L504 66M34 66L44 401L260 512L476 401L486 66M44 250Q170 170 260 290Q350 170 476 250M44 276Q170 196 260 316Q350 196 476 276" fill="none" stroke="var(--thread)" stroke-width="4.5" stroke-dasharray="15 9" stroke-linecap="round"/>
+<g fill="var(--thread)" stroke="var(--color-4)" stroke-width="2.5"><circle cx="20" cy="28" r="10"/><circle cx="500" cy="28" r="10"/></g></g></svg><span class="op-beam" aria-hidden="true"></span></div></div></div>
+  <div class="op-second">
+    <div class="op-sheet m-surface-2">
+      <svg class="op-plan" viewBox="30 -16 206 306" aria-hidden="true">
+        <path class="op-dye" d="M52 20Q100 26 148 20C151 34 154 48 155 62L161 280Q137 285 113 280L101 110H99L87 280Q63 285 39 280L45 62C46 48 49 34 52 20Z"/>
+        <path class="op-fade" d="M66 92L61 262M134 92L139 262"/>
+        <path pathLength="1" style="--i:0" d="M52 20Q100 26 148 20C151 34 154 48 155 62L161 280Q137 285 113 280L101 110H99L87 280Q63 285 39 280L45 62C46 48 49 34 52 20Z"/>
+        <path pathLength="1" style="--i:3" d="M50 38Q100 44 150 38"/>
+        <path pathLength="1" style="--i:4" d="M100 42V110"/>
+        <path pathLength="1" style="--i:5" d="M62 40C63 58 56 66 45 70"/>
+        <path pathLength="1" style="--i:6" d="M138 40C137 58 144 66 155 70"/>
+        <path class="op-stitch" d="M52 34Q100 40 148 34M113 43V76C113 90 108 96 102 99M67 41C68 62 60 72 46 76M133 41C132 62 140 72 154 76M40 270Q63 275 87 270M113 270Q137 275 160 270M94 118L82 266M106 118L118 266"/>
+        <path class="op-loop" d="M70 18H77V43H70ZM123 18H130V43H123Z"/>
+        <circle class="op-button" cx="100" cy="31" r="5"/>
+        <g class="op-tag"><path class="op-string" d="M127 42C146 56 186 58 194 88"/><path class="op-card" d="M178 80H210L221 92V136H167V92Z"/><circle class="op-hole" cx="194" cy="91" r="3.5"/><text x="194" y="121" text-anchor="middle">$150</text></g>
+        <g class="op-notes"><text x="102" y="0">which brand?</text><path d="M97 -5C86 -5 81 2 81 13M76 8L81 14L87 9"/><text x="196" y="176" text-anchor="middle">what<tspan x="196" dy="17">price?</tspan></text><path d="M194 160V144M189 149L194 143L199 149"/></g>
+      </svg>
+      <div class="op-copy">
+      <h1 id="opening-title" class="m-text-3">Know the <span class="op-sewn">rack</span> before you write.</h1>
+      <p class="m-text">It reads a boutique’s website for denim brands and prices, compares the store’s margin with your line, then drafts three emails for you to approve.</p>
+      <p class="m-note">15 southern california stores. nothing is sent.</p>
+      <div class="op-actions"><a class="m-btn" href="login.html"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Open the demo</span></a><a class="m-link" href="#margin">See a margin example</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- method: four drawings the camera zooms across, beside four steps -->
+<section id="method" data-8b-section="method" aria-labelledby="method-title">
+  <div class="mt-head">
+    <div><h2 id="method-title" class="m-text-3">From their website to your draft</h2><p class="m-note" data-8b-motion="pencil"><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg> four steps, one store at a time</p></div>
+    <p class="m-text">A small boutique takes as much follow-up as a big account. Most of that time goes on research: what they carry, what it sells for, and what your line could earn them. This does the research first.</p>
+  </div>
+  <div class="mt-body">
+    <div class="mt-stick"><div class="mt-frame m-surface"><div class="mt-sheet" data-8b-items=":scope > figure" data-8b-fixed="4">
+<figure class="mt-shot"><div class="art-box"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a shop web page with three pairs of jeans under a magnifying glass"><rect width="400" height="300" fill="#dde7f0"/><rect x="42" y="30" width="316" height="226" rx="5" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="3"/><path d="M42 60H358" stroke="var(--color-4)" stroke-width="2.4"/><g fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.2"><circle cx="58" cy="45" r="5"/><circle cx="74" cy="45" r="5"/><circle cx="90" cy="45" r="5"/></g><rect x="108" y="38" width="236" height="14" rx="3" fill="var(--color-1)"/><g transform="translate(54 66) scale(.48 .56)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M41 270Q64 274 87 270M113 270Q136 274 159 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(152 66) scale(.48 .56)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M17 270Q50 275 88 270M112 270Q150 275 183 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(250 66) scale(.48 .56)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L154 66Q152 160 148 200L170 280Q142 285 114 280L101 108H99L86 280Q58 285 30 280L52 200Q48 160 46 66Z" fill="url(#twill-dark)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L154 66Q152 160 148 200L170 280Q142 285 114 280L101 108H99L86 280Q58 285 30 280L52 200Q48 160 46 66Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M33 270Q58 275 86 270M114 270Q142 275 167 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill-dark)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(282 150)"><path d="M32.199999999999996 32.199999999999996L73.60000000000001 73.60000000000001" stroke="var(--color-4)" stroke-width="11" stroke-linecap="round"/><circle r="46" fill="var(--color-7)" fill-opacity=".35" stroke="var(--color-5)" stroke-width="6"/><path d="M-25.3 -9.200000000000001A27.599999999999998 27.599999999999998 0 0 1 -2.3000000000000003 -27.599999999999998" fill="none" stroke="var(--color-7)" stroke-width="4" stroke-linecap="round"/></g></svg></div><figcaption class="m-note">1 · read</figcaption></figure>
+<figure class="mt-shot"><div class="art-box"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of two hang tags: their brand at 50 to 60 percent, your line at 63 percent, both estimates"><rect width="400" height="300" fill="var(--color-6)"/><path d="M0 34Q200 46 400 30" fill="none" stroke="var(--color-4)" stroke-width="5"/><g transform="translate(66 98) rotate(-5)"><path d="M62 14C56 -20 84 -34 70 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H106L124 20V140H0V20Z" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="62" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="62" y="50" font-size="15" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">their brand</text><text x="62" y="80" font-size="25" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">50–60%</text><text x="62" y="110" font-size="13" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">estimate</text></g><g transform="translate(214 94) rotate(4)"><path d="M62 14C56 -20 84 -34 70 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H106L124 20V140H0V20Z" fill="var(--color-3)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="62" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="62" y="50" font-size="15" fill="var(--color-7)" text-anchor="middle" font-family="var(--font-2)">your line</text><text x="62" y="80" font-size="30" fill="var(--color-7)" text-anchor="middle" font-family="var(--font-2)">63%</text><text x="62" y="110" font-size="13" fill="var(--color-7)" text-anchor="middle" font-family="var(--font-2)">estimate</text></g></svg></div><figcaption class="m-note">2 · compare</figcaption></figure>
+<figure class="mt-shot"><div class="art-box"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of three drafts in a denim pocket"><rect width="400" height="300" fill="#c5d6e6"/><g transform="translate(82 38) rotate(-9)"><rect width="104" height="130" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><path d="M14 42H86M14 56H70M14 70H82M14 84H52" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(150 24) rotate(1)"><rect width="104" height="130" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><path d="M14 42H86M14 56H70M14 70H82M14 84H52" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(206 34) rotate(7)"><rect width="100" height="130" rx="2" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><path d="M14 42H82M14 56H66M14 70H78M14 84H48" stroke="var(--color-4)" stroke-width="1.6" opacity=".4" fill="none"/></g><g transform="translate(92 112) scale(.42 .34)" stroke-linejoin="round"><path d="M0 0Q260 12 520 0L508 420L260 550L12 420Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="5"/><path d="M2 54Q260 66 518 54" fill="none" stroke="var(--color-4)" stroke-width="3"/>
+<path d="M14 14Q260 26 506 14M14 42Q260 54 506 42M16 66L27 411L260 531L493 411L504 66M34 66L44 401L260 512L476 401L486 66M44 250Q170 170 260 290Q350 170 476 250M44 276Q170 196 260 316Q350 196 476 276" fill="none" stroke="var(--thread)" stroke-width="4.5" stroke-dasharray="15 9" stroke-linecap="round"/>
+<g fill="var(--thread)" stroke="var(--color-4)" stroke-width="2.5"><circle cx="20" cy="28" r="10"/><circle cx="500" cy="28" r="10"/></g></g></svg></div><figcaption class="m-note">3 · draft</figcaption></figure>
+<figure class="mt-shot"><div class="art-box"><svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a leather patch marked approved, nothing is sent"><rect width="400" height="300" fill="url(#twill-dark)"/><g transform="rotate(-3 200 150)"><rect x="66" y="66" width="268" height="158" rx="5" fill="#d0a474" stroke="var(--color-4)" stroke-width="3"/><rect x="78" y="78" width="244" height="134" rx="3" fill="none" stroke="var(--color-7)" stroke-width="2.6" stroke-dasharray="9 6"/><text x="200" y="142" font-size="34" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">APPROVED</text><path d="M118 158H282" stroke="var(--color-4)" stroke-width="2"/><text x="200" y="188" font-size="18" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">nothing is sent</text></g></svg></div><figcaption class="m-note">4 · decide</figcaption></figure>
+    </div></div></div>
+    <ol class="mt-steps" data-8b-items=":scope > li" data-8b-fixed="4">
+<li class="mt-step"><span class="mt-num" aria-hidden="true">1</span><h3 class="m-text-4">Read the store</h3><p class="m-text">It opens the boutique’s public website, follows the denim links and notes the brands and prices it can see.</p><p class="m-note">you watch each step happen</p></li>
+<li class="mt-step"><span class="mt-num" aria-hidden="true">2</span><h3 class="m-text-4">Compare the margin</h3><p class="m-text">For each brand with enough prices, it estimates what the store earns per pair and sets that beside your line at the same shelf price.</p><p class="m-note">always labelled an estimate</p></li>
+<li class="mt-step"><span class="mt-num" aria-hidden="true">3</span><h3 class="m-text-4">Draft the emails</h3><p class="m-text">You pick the findings worth mentioning. It writes a first email and two follow-ups, starting from your own outreach message.</p><p class="m-note">follow-ups suggested for day 3 and 7</p></li>
+<li class="mt-step"><span class="mt-num" aria-hidden="true">4</span><h3 class="m-text-4">You decide</h3><p class="m-text">Read the three emails together, edit anything, then approve or reject the set. Approving marks the store. It does not send.</p><p class="m-note">nothing leaves the page</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- pieces: six pattern pieces that slide together -->
+<section id="pieces" data-8b-section="rooms" aria-labelledby="pieces-title">
+  <div class="rm-head"><h2 id="pieces-title" class="m-text-3">Every piece, cut to fit</h2><p class="m-text">Like a pattern, each piece is simple on its own. Put together, they give you a reason to write to this store, and something specific to say.</p></div>
+  <div class="rm-plan" data-8b-items=":scope > .rm-room" data-8b-fixed="6">
+    <article class="rm-room rm-room--front" style="--rooms-dx: -3; --rooms-dy: -2"><h3 class="m-text-4">Fifteen boutiques</h3><svg class="rm-cut" viewBox="0 0 200 150" aria-hidden="true"><path d="M30 10H150L185 60L170 140H20Z"/><path class="st" d="M38 20H145L174 62L161 130H31Z"/><path d="M95 45V108M88 54L95 45L102 54"/></svg><p class="m-text-5">Southern California stores that sell denim, each set to women’s mid-price, premium or men’s.</p></article>
+    <article class="rm-room rm-room--cellar" style="--rooms-dx: -3; --rooms-dy: 2"><h3 class="m-text-4">Denim brands</h3><p class="m-text-5">Listed only when the store’s own page names them.</p></article>
+    <article class="rm-room rm-room--kitchen" style="--rooms-dx: 0; --rooms-dy: -3"><h3 class="m-text-4">Shelf prices</h3><svg class="rm-cut" viewBox="0 0 200 270" aria-hidden="true"><path d="M50 10H140Q150 70 188 92L166 260H52Z"/><path class="st" d="M60 20H131Q143 76 176 98L157 250H62Z"/><path d="M108 90V210M101 99L108 90L115 99M101 201L108 210L115 201"/></svg><p class="m-text-5">Lowest, highest and typical price for each brand, using full-price styles only.</p></article>
+    <article class="rm-room rm-room--extension" style="--rooms-dx: 3; --rooms-dy: -2"><h3 class="m-text-4">Margin comparison</h3><svg class="rm-cut" viewBox="0 0 200 84" aria-hidden="true"><path d="M10 78H190M32 78V34H82V78M118 78V10H168V78"/><path class="st" d="M39 78V41H75V78M125 78V17H161V78"/></svg><p class="m-text-5">What the store may earn on a pair today, next to what it could earn on yours. In dollars and as a percentage.</p></article>
+    <article class="rm-room rm-room--loft" style="--rooms-dx: 2; --rooms-dy: 3"><h3 class="m-text-4">Three drafts</h3><svg class="rm-cut" viewBox="0 0 120 110" aria-hidden="true"><path d="M8 24L52 16L60 84L16 92Z"/><path d="M38 12H84V84H38Z"/><path d="M70 18L112 26L100 96L58 88Z"/><path class="st" d="M80 40L101 44M78 54L98 58M75 68L88 70"/></svg><p class="m-text-5">A first email and two follow-ups.</p></article>
+    <article class="rm-room rm-room--bath" style="--rooms-dx: 4; --rooms-dy: 2"><h3 class="m-text-4">Sorted replies</h3><svg class="rm-cut" viewBox="0 0 120 110" aria-hidden="true"><path d="M6 36H54V82L30 100L6 82Z"/><path d="M66 36H114V82L90 100L66 82Z"/><path class="st" d="M12 43H48V78L30 92L12 78ZM72 43H108V78L90 92L72 78Z"/><path d="M16 36V14H44V36"/></svg><p class="m-text-5">Only the ones that need you.</p></article>
+  </div>
+  <div class="rm-legend"><p class="m-note" data-8b-motion="pencil">← from their site</p><p class="m-note" data-8b-motion="pencil">cut on the solid line, stitch on the dashes</p><p class="m-note" data-8b-motion="pencil">to your desk →</p></div>
+</section>
+
+<!-- margin: the worked example, using the sample numbers from the PRD -->
+<section id="margin" data-8b-section="pricing" aria-labelledby="margin-title">
+  <div class="pr-head"><h2 id="margin-title" class="m-text-3">The margin on one pair</h2><p class="m-note" data-8b-motion="pencil">an example, with sample numbers</p></div>
+  <ul class="pr-sheets" data-8b-items=":scope > li">
+    <li class="pr-sheet" data-8b-motion="snap"><h3 class="m-text-4">On the shelf</h3><p class="pr-price">$150<small>full price on the store’s site</small></p><p class="m-text-5">The starting point is a price anyone can see.</p><ul class="m-text-5"><li>The store’s real cost is private</li><li>Estimated at price ÷ 2 to 2.5</li><li>So about $60 to $75 a pair</li></ul></li>
+    <li class="pr-sheet" data-ground="dark" data-8b-motion="snap"><h3 class="m-text-4">The brand they carry</h3><p class="pr-price">$75–$90<small>estimated store margin per pair</small></p><p class="m-text-5">What the store may keep when that pair sells.</p><ul class="m-text-5"><li>50% to 60% of the shelf price</li><li>Shown as a range</li><li>Labelled an estimate</li></ul></li>
+    <li class="pr-sheet" data-ground="dark" data-8b-motion="snap"><h3 class="m-text-4">Your line, same shelf price</h3><p class="pr-price">$95<small>estimated store margin per pair</small></p><p class="m-text-5">If your wholesale price were $55.</p><ul class="m-text-5"><li>About 63% of the shelf price</li><li>$5 to $20 more per pair</li><li>A specific reason to write</li></ul></li>
+  </ul>
+  <p class="pr-foot m-text-5">All margins are estimates. The $150 shelf price and $55 wholesale price are sample numbers, not real store or Park Showroom prices.</p>
+</section>
+
+<!-- rail: five drawings on a sideways track that go from blue sketch to full colour -->
+<section id="rail" data-8b-section="projects" aria-labelledby="rail-title">
+  <div class="pj-pin">
+    <div class="pj-intro"><h2 id="rail-title" class="m-text-3">Off the rail</h2><p class="m-text">Five things it looks for on a store’s denim pages, and the rule it follows for each one.</p><p class="m-note" data-8b-motion="pencil">sketched first, then dyed <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg></p></div>
+    <div class="pj-track" data-8b-items=":scope > .pj-card">
+<figure class="pj-card"><div class="m-duo-2"><svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawing of straight-leg jeans on a hanger with a brand label"><rect width="400" height="500" fill="var(--color-1)"/><path d="M0 46Q200 52 400 44" stroke="var(--color-4)" stroke-width="8" fill="none"/><path d="M200 48C214 20 178 22 186 40M200 48V84M112 96L200 80L288 96" fill="none" stroke="var(--color-4)" stroke-width="4" stroke-linecap="round"/><path d="M134 92v28M266 92v28" stroke="var(--color-5)" stroke-width="10"/><g transform="translate(48 88) scale(1.52 1.36)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M41 270Q64 274 87 270M113 270Q136 274 159 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(268 238) rotate(7)"><path d="M55 14C49 -20 77 -34 63 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H92L110 20V124H0V20Z" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="55" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="55" y="50" font-size="18" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">brand</text><text x="55" y="80" font-size="14" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">as named</text><text x="55" y="110" font-size="14" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">on the page</text></g></svg><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="pj-cap"><h3 class="m-text-4">The brand</h3><p class="m-text-5">Recorded only when the store’s own page names it.</p><p class="m-note">never guessed from a style name</p></figcaption></figure>
+<figure class="pj-card"><div class="m-duo-2"><svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawing of wide-leg jeans on a hanger with a full-price tag"><rect width="400" height="500" fill="var(--color-1)"/><path d="M0 46Q200 52 400 44" stroke="var(--color-4)" stroke-width="8" fill="none"/><path d="M200 48C214 20 178 22 186 40M200 48V84M112 96L200 80L288 96" fill="none" stroke="var(--color-4)" stroke-width="4" stroke-linecap="round"/><path d="M134 92v28M266 92v28" stroke="var(--color-5)" stroke-width="10"/><g transform="translate(48 88) scale(1.52 1.36)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M17 270Q50 275 88 270M112 270Q150 275 183 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(272 220) rotate(6)"><path d="M53 14C47 -20 75 -34 61 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H88L106 20V100H0V20Z" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="53" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="53" y="50" font-size="16" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">full price</text><text x="53" y="80" font-size="28" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">$150</text></g></svg><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="pj-cap"><h3 class="m-text-4">The full price</h3><p class="m-text-5">The lowest, the highest and the middle price for each brand.</p><p class="m-note">the middle one is “typical”</p></figcaption></figure>
+<figure class="pj-card"><div class="m-duo-2"><svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawing of bootcut jeans on a hanger with a crossed-out sale tag"><rect width="400" height="500" fill="var(--color-1)"/><path d="M0 46Q200 52 400 44" stroke="var(--color-4)" stroke-width="8" fill="none"/><path d="M200 48C214 20 178 22 186 40M200 48V84M112 96L200 80L288 96" fill="none" stroke="var(--color-4)" stroke-width="4" stroke-linecap="round"/><path d="M134 92v28M266 92v28" stroke="var(--color-5)" stroke-width="10"/><g transform="translate(48 88) scale(1.52 1.36)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L154 66Q152 160 148 200L170 280Q142 285 114 280L101 108H99L86 280Q58 285 30 280L52 200Q48 160 46 66Z" fill="url(#twill-dark)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L154 66Q152 160 148 200L170 280Q142 285 114 280L101 108H99L86 280Q58 285 30 280L52 200Q48 160 46 66Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M33 270Q58 275 86 270M114 270Q142 275 167 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill-dark)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(266 226) rotate(-5)"><path d="M53 14C47 -20 75 -34 61 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H88L106 20V98H0V20Z" fill="var(--color-5)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="53" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="53" y="50" font-size="26" fill="var(--color-7)" text-anchor="middle" font-family="var(--font-2)">SALE</text><text x="53" y="80" font-size="16" fill="var(--color-7)" text-anchor="middle" font-family="var(--font-2)">left out</text></g><path d="M276 288L366 252" stroke="var(--color-4)" stroke-width="5" stroke-linecap="round"/></svg><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="pj-cap"><h3 class="m-text-4">The sale rail</h3><p class="m-text-5">Marked-down jeans are spotted and kept out of the margin.</p><p class="m-note">a sale can’t skew the numbers</p></figcaption></figure>
+<figure class="pj-card"><div class="m-duo-2"><svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawing of three folded pairs of jeans on a shelf"><rect width="400" height="500" fill="var(--color-1)"/><g transform="translate(4 176)"><path d="M70 0H318Q342 34 318 70H70Q58 36 70 0Z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="3"/><path d="M66 35H330" stroke="var(--color-4)" stroke-width="1.8"/><path d="M76 27H322M76 62H316" stroke="var(--thread)" stroke-width="2.2" stroke-dasharray="8 5"/></g><g transform="translate(-4 248)"><path d="M70 0H318Q342 34 318 70H70Q58 36 70 0Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="3"/><path d="M66 35H330" stroke="var(--color-4)" stroke-width="1.8"/><path d="M76 27H322M76 62H316" stroke="var(--thread)" stroke-width="2.2" stroke-dasharray="8 5"/></g><g transform="translate(2 320)"><path d="M70 0H318Q342 34 318 70H70Q58 36 70 0Z" fill="url(#twill-dark)" stroke="var(--color-4)" stroke-width="3"/><path d="M66 35H330" stroke="var(--color-4)" stroke-width="1.8"/><path d="M76 27H322M76 62H316" stroke="var(--thread)" stroke-width="2.2" stroke-dasharray="8 5"/></g><path d="M22 394H378M22 408H378" stroke="var(--color-4)" stroke-width="5"/><text x="200" y="134" font-size="26" fill="var(--color-3)" text-anchor="middle" font-family="var(--font-2)">1, 2, 3 styles</text></svg><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="pj-cap"><h3 class="m-text-4">Enough to judge</h3><p class="m-text-5">A brand needs three full-price styles before it gets a margin.</p><p class="m-note">one odd price proves nothing</p></figcaption></figure>
+<figure class="pj-card"><div class="m-duo-2"><svg class="art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Drawing of a denim back pocket with a web link tag"><rect width="400" height="500" fill="var(--color-1)"/><g transform="translate(64 92) scale(.52 .62)" stroke-linejoin="round"><path d="M0 0Q260 12 520 0L508 420L260 550L12 420Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="5"/><path d="M2 54Q260 66 518 54" fill="none" stroke="var(--color-4)" stroke-width="3"/>
+<path d="M14 14Q260 26 506 14M14 42Q260 54 506 42M16 66L27 411L260 531L493 411L504 66M34 66L44 401L260 512L476 401L486 66M44 250Q170 170 260 290Q350 170 476 250M44 276Q170 196 260 316Q350 196 476 276" fill="none" stroke="var(--thread)" stroke-width="4.5" stroke-dasharray="15 9" stroke-linecap="round"/>
+<g fill="var(--thread)" stroke="var(--color-4)" stroke-width="2.5"><circle cx="20" cy="28" r="10"/><circle cx="500" cy="28" r="10"/></g></g><g transform="translate(212 238) rotate(8)"><path d="M64 14C58 -20 86 -34 72 -62" fill="none" stroke="var(--color-5)" stroke-width="2"/><path d="M18 0H110L128 20V98H0V20Z" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="64" cy="15" r="5" fill="var(--color-6)" stroke="var(--color-4)" stroke-width="1.6"/><text x="64" y="50" font-size="16" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">seen on</text><text x="64" y="80" font-size="16" fill="var(--color-4)" text-anchor="middle" font-family="var(--font-2)">/products/…</text></g></svg><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="pj-cap"><h3 class="m-text-4">Where it was seen</h3><p class="m-text-5">Every product keeps a link to the page it came from.</p><p class="m-note">check any of it yourself</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- run: the research steps as a two-page notebook -->
+<section id="run" data-8b-section="diary" aria-labelledby="run-title">
+  <div class="dy-head"><div><h2 id="run-title" class="m-text-3">The research log</h2><p class="m-note" data-8b-motion="pencil">real steps, no fake progress bar</p></div><p class="m-text">Start research on a store and this is what happens, in order. Follow along, or come back when it’s done.</p></div>
+  <div class="dy-book">
+    <div class="dy-page m-surface"><p class="m-note dy-margin" aria-hidden="true">one store, start to finish</p>
+      <ol class="dy-entries" data-8b-items=":scope > li"><li class="dy-entry"><h3 class="m-text-4">Reading the website</h3><p class="m-text">It starts on the store’s own site and follows the links that mention jeans or denim.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+<li class="dy-entry"><h3 class="m-text-4">Finding denim brands</h3><p class="m-text">Brand names come straight from the page. If there isn’t one, it says “Couldn’t determine”.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+<li class="dy-entry"><h3 class="m-text-4">Checking prices</h3><p class="m-text">Full-price styles are counted. Sale items are set aside.</p></li></ol>
+      <figure class="dy-photo" data-8b-motion="snap"><div class="art-box"><svg class="art" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a magnifying glass over a jeans waistband"><rect width="300" height="200" fill="#dde7f0"/><g transform="translate(-10 -14) scale(1.6)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L154 60L160 280Q136 284 112 280L101 110H99L88 280Q64 284 40 280L46 60Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M41 270Q64 274 87 270M113 270Q136 274 159 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="translate(196 92)"><path d="M29.4 29.4L67.2 67.2" stroke="var(--color-4)" stroke-width="11" stroke-linecap="round"/><circle r="42" fill="var(--color-7)" fill-opacity=".35" stroke="var(--color-5)" stroke-width="6"/><path d="M-23.1 -8.4A25.2 25.2 0 0 1 -2.1 -25.2" fill="none" stroke="var(--color-7)" stroke-width="4" stroke-linecap="round"/></g></svg></div><figcaption class="m-note">looking for the label</figcaption></figure></div>
+    <div class="dy-page m-surface">
+      <figure class="dy-photo dy-photo--b" data-8b-motion="snap" style="--motion-snap-delay: 0.08s"><div class="art-box"><svg class="art" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a tape measure across a pair of jeans"><rect width="300" height="200" fill="var(--color-6)"/><g transform="translate(40 -20) scale(1.1)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="2.6"/><path d="M52 20Q100 26 148 20L156 70L186 280Q150 285 112 280L101 108H99L88 280Q50 285 14 280L44 70Z" fill="none" stroke="var(--color-4)" stroke-width="1" opacity=".5" transform="rotate(.7 100 150) translate(1.5 -1)"/>
+<path d="M50 37Q100 43 150 37M100 41V108M60 38Q64 62 46 68M140 38Q136 62 154 68" fill="none" stroke="var(--color-4)" stroke-width="1.8"/>
+<path d="M53 33Q100 39 147 33M113 41V76Q113 92 101 97M64 40Q68 66 47 73M136 40Q132 66 153 73M17 270Q50 275 88 270M112 270Q150 275 183 270" fill="none" stroke="var(--thread)" stroke-width="1.6" stroke-dasharray="5 3.5"/>
+<path d="M66 18h7v23h-7zM127 18h7v23h-7z" fill="url(#twill-light)" stroke="var(--color-4)" stroke-width="1.6"/><circle cx="100" cy="31" r="4.5" fill="var(--thread)" stroke="var(--color-4)" stroke-width="1.4"/>
+<path d="M62 120q12 4 20 0M60 128q14 5 22 1M120 120q10 4 20 0M119 129q12 4 22 0" fill="none" stroke="var(--color-7)" stroke-width="1.4" opacity=".55"/></g><g transform="rotate(-7 150 130)"><rect x="-20" y="112" width="350" height="32" fill="var(--color-7)" stroke="var(--color-4)" stroke-width="2.2"/><path d="M-10 112v16M0 112v8M10 112v8M20 112v8M30 112v8M40 112v16M50 112v8M60 112v8M70 112v8M80 112v8M90 112v16M100 112v8M110 112v8M120 112v8M130 112v8M140 112v16M150 112v8M160 112v8M170 112v8M180 112v8M190 112v16M200 112v8M210 112v8M220 112v8M230 112v8M240 112v16M250 112v8M260 112v8M270 112v8M280 112v8M290 112v16M300 112v8M310 112v8" stroke="var(--color-5)" stroke-width="1.6"/></g></svg></div><figcaption class="m-note">measuring it up</figcaption></figure>
+      <ol class="dy-entries" data-8b-items=":scope > li" start="4"><li class="dy-entry"><h3 class="m-text-4">Comparing margins</h3><p class="m-text">Each brand’s typical price is compared with your line, in dollars and percent.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+<li class="dy-entry"><h3 class="m-text-4">Saving the result</h3><p class="m-text">The findings are kept with their date, so the store is ready when you come back to it.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+<li class="dy-entry"><h3 class="m-text-4">If a site won’t load</h3><p class="m-text">You’re told. The last good result stays, and an old result is never passed off as new.</p></li></ol></div>
+  </div>
+</section>
+
+<!-- drafts: a sample email rises out of a denim pocket -->
+<section id="drafts" data-8b-section="letter" data-ground="dark" aria-labelledby="drafts-title">
+  <div class="lt-head"><h2 id="drafts-title" class="m-text-3">Your message, with their store in it</h2><p class="m-note" data-8b-motion="pencil">a sample first email</p></div>
+  <div class="lt-stage">
+    <span class="m-tile lt-tile lt-tile--1" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M8 7H32V25L20 34L8 25Z"/></svg></span><span class="m-tile lt-tile lt-tile--2" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M11 6H29L32 34H22.5L20 17L17.5 34H8Z"/></svg></span><span class="m-tile lt-tile lt-tile--3" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 6a14 14 0 1 1 0 28 14 14 0 0 1 0-28Zm0 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"/><circle cx="20" cy="20" r="4"/></svg></span><span class="m-tile lt-tile lt-tile--4" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M15 5H25L31 13V35H9V13ZM20 10a3 3 0 1 0 .01 0Z"/></svg></span>
+    <div class="lt-env">
+      <div class="lt-back" aria-hidden="true"></div>
+      <article class="lt-paper m-surface">
+        <h3 class="m-text-4">Hi <mark>{Store name}</mark> team,</h3>
+        <div class="lt-cols">
+          <p class="m-text">I run Park Showroom in Los Angeles. I was looking through your denim and saw that you carry <mark>{brand}</mark>, mostly around <mark>{typical price}</mark>.</p>
+          <p class="m-text">We have a line that could sit at the same shelf price. By my estimate it would leave you about <mark>{margin}</mark> a pair.</p>
+          <p class="m-text">Would a line sheet be useful? I’m happy to send one over, or to find a time to show you the pieces.</p>
+          <p class="m-note lt-sign">Eric, Park Showroom</p>
+        </div>
+      </article>
+      <div class="lt-front" aria-hidden="true"><svg viewBox="0 0 780 212" preserveAspectRatio="none"><rect width="780" height="212" fill="url(#twill)"/><path d="M0 12H780M0 30H780M14 42V212M28 42V212M766 42V212M752 42V212"/><path d="M28 100Q220 30 390 130Q560 30 752 100M28 116Q220 46 390 146Q560 46 752 116"/></svg><span class="m-note lt-addr">Draft only · not sent</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- replies: sample replies are struck through, then stamped -->
+<section id="replies" data-8b-section="snags" aria-labelledby="replies-title">
+  <div class="sn-wrap">
+    <div class="sn-sheet m-surface"><h3 class="m-text-4">Replies that don’t need you</h3><p class="m-note">sample replies</p>
+      <ul class="sn-list" data-8b-items=":scope > li">
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“I’m out of the office until Monday”</span></span></li>
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“Please take me off your list”</span></span></li>
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“Not this season, thanks”</span></span></li>
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“Address not found”</span></span></li>
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“I no longer do the buying here”</span></span></li>
+<li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">“We’re set for now”</span></span></li>
+      </ul><p class="m-note sn-stamp">Handled</p></div>
+    <div class="sn-copy"><h2 id="replies-title" class="m-text-3">Only the replies that need you</h2>
+      <p class="m-text">Questions about pricing, line sheets, samples, minimums or appointments go to you. So does any objection about margin or the brands a store already carries.</p>
+      <p class="m-text">Out-of-office notes, bounces and “not now” are set aside, each with the reason. If the tool isn’t sure, the reply goes to you.</p>
+      <p class="m-text">The demo shows this on sample replies. It isn’t connected to an inbox.</p><a class="m-btn" href="#faq"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Read the questions</span></a></div>
+  </div>
+</section>
+
+<!-- rules: three promises on taped slips -->
+<section id="rules" data-8b-section="reviews" aria-labelledby="rules-title">
+  <div class="rv-head"><h2 id="rules-title" class="m-text-3">Three rules, sewn in</h2><p class="m-note" data-8b-motion="pencil">the same for every store</p></div>
+  <ul class="rv-slips" data-8b-items=":scope > li">
+    <li class="rv-slip m-surface" data-8b-motion="snap"><h3 class="rv-text">Nothing is sent. Every email is a draft, and it stays one.</h3><p class="m-note rv-cap">you have the last word</p></li>
+    <li class="rv-slip m-surface" data-8b-motion="snap"><h3 class="rv-text">Nothing is made up. No guessed brands, prices or contacts.</h3><p class="m-note rv-cap">“couldn’t determine” is an answer</p></li>
+    <li class="rv-slip m-surface" data-8b-motion="snap"><h3 class="rv-text">Nothing old is shown as new. Saved research carries its date.</h3><p class="m-note rv-cap">a failed run erases nothing</p></li>
+  </ul>
+</section>
+
+<!-- faq: five questions in a folder -->
+<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="fq-folder"><p class="fq-tab m-note">Questions</p><div class="fq-grid">
+    <div class="fq-side"><h2 id="faq-title" class="m-text-3">Asked across the cutting table</h2><p class="m-text">What the demo does, what it doesn’t, and where the numbers come from.</p></div>
+    <ul class="fq-list" data-8b-items=":scope > li">
+<li><details><summary><span class="m-text-4">Does it send emails to stores?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">No. It writes drafts for you to read, edit and approve. There is no email service connected, so approving a draft only changes its status on screen.</p></details></li>
+<li><details><summary><span class="m-text-4">Where do the brands and prices come from?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">From each store’s public website. Every product it records keeps a link to the page where it was seen. Stock changes, so check a brand list against the live site before you rely on it.</p></details></li>
+<li><details><summary><span class="m-text-4">How is the margin worked out?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">A store’s real cost is private, so it is estimated as the shelf price divided by 2 to 2.5, the usual boutique denim markup. Your line is compared at the same shelf price, using sample wholesale prices for this demo.</p></details></li>
+<li><details><summary><span class="m-text-4">What if it can’t find something?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">It says “Couldn’t determine”. It does not fill gaps with a likely brand, a likely price or a guessed email address.</p></details></li>
+<li><details><summary><span class="m-text-4">Whose voice are the drafts in?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">For the demo, a temporary stand-in voice. It can be replaced with yours if you choose to share a few emails you’ve written.</p></details></li>
+    </ul>
+  </div></div>
+</section>
+</main>
+
+<footer id="footer" data-8b-section="footer" data-ground="dark">
+  <div class="ft-mark" aria-hidden="true" data-8b-items=":scope > .ft-tile" data-8b-fixed="4"><span class="ft-tile" style="--footer-span-ft-tile-translate-from: -90px; --footer-span-ft-tile-translate-from-2: -60px"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M8 7H32V25L20 34L8 25Z"/></svg></span><span class="ft-tile" style="--footer-span-ft-tile-translate-from: 90px; --footer-span-ft-tile-translate-from-2: -70px"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M11 6H29L32 34H22.5L20 17L17.5 34H8Z"/></svg></span><span class="ft-tile" style="--footer-span-ft-tile-translate-from: -100px; --footer-span-ft-tile-translate-from-2: 60px"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 6a14 14 0 1 1 0 28 14 14 0 0 1 0-28Zm0 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"/><circle cx="20" cy="20" r="4"/></svg></span><span class="ft-tile" style="--footer-span-ft-tile-translate-from: 100px; --footer-span-ft-tile-translate-from-2: 70px"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M15 5H25L31 13V35H9V13ZM20 10a3 3 0 1 0 .01 0Z"/></svg></span></div>
+  <div class="ft-panel">
+    <div class="ft-cols">
+      <div><h2 class="m-text-3">Less digging. Better first lines.</h2></div>
+      <div><h3 class="m-note">The page</h3><ul class="m-text-5" data-8b-items=":scope > li"><li><a class="m-link" href="#method">Steps</a></li><li><a class="m-link" href="#pieces">Findings</a></li><li><a class="m-link" href="#margin">Margin</a></li><li><a class="m-link" href="#drafts">Drafts</a></li><li><a class="m-link" href="#replies">Replies</a></li><li><a class="m-link" href="#faq">Questions</a></li></ul></div>
+      <div><h3 class="m-note">The demo</h3><ul class="m-text-5" data-8b-items=":scope > li"><li>15 Southern California stores</li><li>Denim only</li><li>Drafts only, nothing sent</li></ul></div>
+    </div>
+    <p class="ft-word" style="--len:14.2" aria-hidden="true">park showroom</p>
+    <div class="ft-legal m-text-5"><p>Park Showroom follow-up demo · Los Angeles · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p></div>
+  </div>
+</footer>
+
+<script data-8b-part="section-script:nav">
+(() => {
+  const nav = document.getElementById('nav');
+  const overlay = document.getElementById('nv-overlay');
+  const openBtn = nav.querySelector('.nv-menu');
+  const closeBtn = nav.querySelector('.nv-close');
+  let last = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (Math.abs(y - last) < 6) return;
+    nav.classList.toggle('is-hidden', y > last && y > 160 && overlay.hidden);
+    last = y;
+  }, { passive: true });
+  nav.addEventListener('focusin', () => nav.classList.remove('is-hidden'));
+  const setOpen = open => {
+    overlay.hidden = !open;
+    openBtn.setAttribute('aria-expanded', String(open));
+    if (open) { window.motionKit?.wheel?.stop(); closeBtn.focus(); } else { window.motionKit?.wheel?.start(); openBtn.focus(); }
+  };
+  openBtn.addEventListener('click', () => setOpen(true));
+  closeBtn.addEventListener('click', () => setOpen(false));
+  overlay.addEventListener('click', event => { if (event.target.closest('a')) { overlay.hidden = true; openBtn.setAttribute('aria-expanded', 'false'); window.motionKit?.wheel?.start(); } });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !overlay.hidden) setOpen(false); });
+})();
+</script>
+<script data-8b-part="section-script:opening">
+(() => {
+  const stage = document.querySelector('#opening .op-stage');
+  if (!stage || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(entries => entries.forEach(entry => stage.classList.toggle('is-off', !entry.isIntersecting))).observe(stage);
+})();
+</script>
+
+<script data-8b-part="motion-kit">
+(() => {
+const live = document.documentElement.hasAttribute('data-8b-live');
+const measures = new Set();
+let queued = false;
+const run = fn => { try { fn(); } catch (error) { console.error('[motion-kit] measure failed', error); } };
+const remeasure = () => {
+if (queued) return;
+queued = true;
+requestAnimationFrame(() => { queued = false; measures.forEach(run); realign(); });
+};
+const realign = () => document.getAnimations().forEach(animation => {
+if (animation.timeline && animation.timeline !== document.timeline && animation.playState === 'running') { animation.pause(); animation.play(); }
+});
+window.motionKit = {
+live,
+box(element) {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+},
+set(element, vars) { for (const [name, value] of Object.entries(vars)) element.style.setProperty(name, String(value)); },
+measure(fn) { if (!live) return; measures.add(fn); run(fn); },
+scene(id, fn) {
+if (!live) return;
+try { fn(); } catch (error) {
+console.error(`[motion-kit] scene ${id} failed; its section stays static`, error);
+document.querySelector(`style[data-8b-part="scene:${id}"]`)?.setAttribute('media', 'not all');
+}
+}
+};
+if (!live) { window.motionReady = Promise.resolve(); return; }
+const number = () => document.querySelectorAll('[data-8b-items]').forEach(group => {
+let items;
+try { items = [...group.querySelectorAll(group.getAttribute('data-8b-items'))]; } catch { return; }
+items.forEach((item, index) => { item.style.setProperty('--i', index); item.style.setProperty('--n', items.length); });
+});
+number();
+measures.add(number);
+requestAnimationFrame(realign);
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts?.ready.then(remeasure);
+addEventListener('load', remeasure);
+window.motionReady = (document.fonts?.ready ?? Promise.resolve()).then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live || !matchMedia('(pointer: fine)').matches) return;
+let target = scrollY, current = scrollY, last = 0, running = false, paused = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (paused || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+kit.wheel = { stop() { paused = true; }, start() { paused = false; } };
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live) return;
+const at = element => {
+const own = /^(\d{1,3}(?:\.\d+)?)%$/.exec((element.getAttribute('data-8b-enter') || '').trim());
+return own && +own[1] <= 100 ? own[1] / 100 : 0.88;
+};
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element) }));
+let queued = false;
+const check = () => {
+queued = false;
+pending = pending.filter(item => {
+if (item.y > scrollY + innerHeight * item.at) return true;
+item.element.classList.add('is-in');
+return false;
+});
+};
+const queue = () => { if (!queued) { queued = true; requestAnimationFrame(check); } };
+kit.measure(() => { pending.forEach(item => { item.y = kit.box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+})();
+(() => {
+if (!window.motionKit.live) return;
+const sheet = new CSSStyleSheet();
+sheet.replaceSync('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+const watch = new IntersectionObserver(entries => entries.forEach(entry => entry.target.toggleAttribute('data-8b-off', !entry.isIntersecting)));
+const watched = new WeakSet();
+const scan = () => document.getAnimations().forEach(animation => {
+const element = animation.effect?.target;
+if (!element || watched.has(element) || animation.effect.getTiming().iterations !== Infinity || animation.timeline !== document.timeline) return;
+watched.add(element);
+watch.observe(element);
+});
+scan();
+addEventListener('load', scan);
+document.addEventListener('animationstart', scan, true);
+})();
+(() => {
+const kit = window.motionKit;
+kit.track = () => {};
+if (!kit.live) return;
+const named = { top: 0, center: 0.5, bottom: 1 };
+const point = text => text.trim().split(/\s+/).map(word => named[word] ?? parseFloat(word) / 100);
+kit.track = (element, start, end, fn) => {
+const [s0, v0] = point(start), [s1, v1] = point(end);
+let queued = false;
+const run = () => {
+queued = false;
+const box = element.getBoundingClientRect(), vh = innerHeight;
+const d0 = box.top + box.height * s0 - vh * v0, d1 = box.top + box.height * s1 - vh * v1;
+fn(d1 === d0 ? (d0 <= 0 ? 1 : 0) : Math.min(1, Math.max(0, -d0 / (d1 - d0))));
+};
+addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(run); } }, { passive: true });
+kit.measure(run);
+};
+})();
+</script>
+<script data-8b-part="scene-script:method">
+motionKit.scene("method", () => {
+  { const targets = ["#method .mt-steps > li:nth-of-type(1)"].map(s => document.querySelector(s)); motionKit.track(document.querySelector("#method .mt-steps > li:nth-of-type(1)"), "0% 62%", "100% 62%", p => targets.forEach(t => t.classList.toggle("is-active", p > 0 && p < 1))); }
+  { const targets = ["#method .mt-steps > li:nth-of-type(2)"].map(s => document.querySelector(s)); motionKit.track(document.querySelector("#method .mt-steps > li:nth-of-type(2)"), "0% 62%", "100% 62%", p => targets.forEach(t => t.classList.toggle("is-active", p > 0 && p < 1))); }
+  { const targets = ["#method .mt-steps > li:nth-of-type(3)"].map(s => document.querySelector(s)); motionKit.track(document.querySelector("#method .mt-steps > li:nth-of-type(3)"), "0% 62%", "100% 62%", p => targets.forEach(t => t.classList.toggle("is-active", p > 0 && p < 1))); }
+  { const targets = ["#method .mt-steps > li:nth-of-type(4)"].map(s => document.querySelector(s)); motionKit.track(document.querySelector("#method .mt-steps > li:nth-of-type(4)"), "0% 62%", "100% 62%", p => targets.forEach(t => t.classList.toggle("is-active", p > 0 && p < 1))); }
+});
+</script>
+<script data-8b-part="scene-script:projects">
+motionKit.scene("projects", () => {
+  const section = document.getElementById('rail');
+  const track = section.querySelector('.pj-track');
+  motionKit.measure(() => motionKit.set(section, { '--pj-len': Math.max(0, track.scrollWidth - window.innerWidth) + 'px' }));
+});
+</script>
+</body>
+</html>

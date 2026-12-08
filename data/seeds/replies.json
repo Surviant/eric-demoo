@@ -1,0 +1,12 @@
+[
+  { "id": "r01", "from": "Sample store 01", "subject": "Re: Denim line", "body": "Hi Eric, this looks interesting. Can you send over the line sheet with your wholesale prices?" },
+  { "id": "r02", "from": "Sample store 02", "subject": "Re: Denim line", "body": "Hello, what are your minimums, and could we see a few samples before we commit to an opening order?" },
+  { "id": "r03", "from": "Sample store 03", "subject": "Re: Denim line", "body": "Thanks for the note. Honestly your margin estimate looks off to me. We do better than that on denim already." },
+  { "id": "r04", "from": "Sample store 04", "subject": "Re: Denim line", "body": "We're happy with the brands we carry and our denim wall is full. What makes yours different?" },
+  { "id": "r05", "from": "Sample store 05", "subject": "Re: Denim line", "body": "Got this. Let me run it past my sister." },
+  { "id": "r06", "from": "Sample store 06", "subject": "Automatic reply: Denim line", "body": "I'm out of the office until Monday with limited access to email. I'll get back to you when I return." },
+  { "id": "r07", "from": "Sample store 07", "subject": "Re: Denim line", "body": "Please take us off your list. Thank you." },
+  { "id": "r08", "from": "Sample store 08", "subject": "Re: Denim line", "body": "Our buying is done for this season. Try us again in the spring." },
+  { "id": "r09", "from": "Mail delivery system", "subject": "Delivery Status Notification (Failure)", "body": "Your message could not be delivered. The address was not found." },
+  { "id": "r10", "from": "Sample store 10", "subject": "Re: Denim line", "body": "I only look after the website and don't handle buying. You have the wrong person for this." }
+]
