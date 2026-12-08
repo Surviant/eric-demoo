@@ -18,6 +18,40 @@ export class Repository {
     return row ? mapStore(row) : null;
   }
 
+  /** Refreshes store metadata from the repository-owned seed file without touching research or drafts. */
+  refreshStores(stores: Array<Pick<Store, "id" | "name" | "website" | "researchUrl" | "city" | "segment" | "verifiedOn" | "verificationUrl">>, at: string): number {
+    const statement = this.database.prepare(`
+      INSERT INTO stores(id, name, website, research_url, city, segment, status, created_at, updated_at, verified_on, verification_url)
+      VALUES (?, ?, ?, ?, ?, ?, 'not_started', ?, ?, ?, ?)
+      ON CONFLICT(id) DO UPDATE SET
+        name=excluded.name, website=excluded.website, research_url=excluded.research_url,
+        city=excluded.city, segment=excluded.segment, updated_at=excluded.updated_at,
+        verified_on=excluded.verified_on, verification_url=excluded.verification_url
+    `);
+    let changed = 0;
+    this.database.exec("BEGIN IMMEDIATE");
+    try {
+      for (const store of stores) {
+        changed += Number(statement.run(
+          store.id, store.name, store.website, store.researchUrl, store.city, store.segment,
+          at, at, store.verifiedOn, store.verificationUrl
+        ).changes);
+      }
+      this.database.exec("COMMIT");
+    } catch (error) {
+      this.database.exec("ROLLBACK");
+      throw error;
+    }
+    return changed;
+  }
+
+  /** Rebuilding from persisted facts is safe to repeat and repairs a damaged display status. */
+  resyncStatuses(at: string): number {
+    const stores = this.listStores();
+    for (const store of stores) this.settleStatus(store.id, null, at);
+    return stores.length;
+  }
+
   getWholesale(segment: Store["segment"]): number {
     const row = this.database.prepare("SELECT eric_wholesale FROM pricing_config WHERE segment=?").get(segment) as Row | undefined;
     if (!row) throw new Error(`No pricing configured for ${segment}`);

@@ -7,6 +7,17 @@ const PLACEHOLDER = '{Store name}';
 const MAX_MESSAGE = 4000;
 const main = document.getElementById('view');
 const toastBox = document.querySelector('.toast');
+let teamKey = null;
+try {
+  const url = new URL(location.href);
+  const supplied = url.searchParams.get('teamKey');
+  if (supplied) {
+    sessionStorage.setItem('park-team-key', supplied);
+    url.searchParams.delete('teamKey');
+    history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+  }
+  teamKey = sessionStorage.getItem('park-team-key');
+} catch { /* private team actions simply remain unavailable */ }
 
 class Html { constructor(text) { this.text = text; } toString() { return this.text; } }
 const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -18,7 +29,8 @@ class ApiProblem extends Error { constructor(code) { super(code); this.code = co
 async function api(method, path, body) {
   let response;
   try {
-    response = await fetch(API + path, { method, ...(body === undefined ? {} : { headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }) });
+    const headers = { ...(body === undefined ? {} : { 'content-type': 'application/json' }), ...(teamKey ? { 'x-team-key': teamKey } : {}) };
+    response = await fetch(API + path, { method, ...(Object.keys(headers).length ? { headers } : {}), ...(body === undefined ? {} : { body: JSON.stringify(body) }) });
   } catch { throw new ApiProblem('OFFLINE'); }
   const data = await response.json().catch(() => null);
   if (!response.ok || !data) throw new ApiProblem(data?.error?.code ?? 'OFFLINE');
@@ -29,8 +41,15 @@ const PROBLEMS = {
   OFFLINE: 'The app can’t reach its server. Check that it’s running, then try again.',
   STORE_NOT_FOUND: 'That store isn’t in the list.',
   RESEARCH_REQUIRED: 'Research this store first. The emails are built from what it finds.',
+  RESEARCH_IN_PROGRESS: 'Wait for this store’s research to finish before writing emails.',
   FINDING_REQUIRED: 'Tick at least one finding to mention.',
   FINDING_NOT_AVAILABLE: 'One of those findings is no longer available. Check the list and try again.',
+  DRAFT_WRITE_FAILED: 'The new emails could not be written. Your last good version is still here.',
+  UNTICKED_BRAND_IN_DRAFT: 'A draft mentioned a brand you did not select, so it was not saved.',
+  UNDO_REQUIRED: 'Undo the rejection before approving these emails.',
+  RATE_LIMITED: 'Too many starts in a short time. Wait a minute and try again.',
+  UNAUTHORIZED_TEAM_CALL: 'This team-only action needs the private team link.',
+  SORT_FAILED: 'Sorting failed. The last saved reply groups are still shown.',
   NEWER_VERSION_EXISTS: 'There’s a newer version of these emails. Open it and approve that one.',
   SUBJECT_LENGTH: 'Every email needs a subject of up to 200 characters.',
   BODY_LENGTH: 'Every email needs some text, up to 6,000 characters.',
@@ -519,7 +538,7 @@ async function draftsView(id, live, openId) {
 /* ---------- outreach message and voice ---------- */
 
 async function messageView(live) {
-  const [saved, voice, { stores }] = await Promise.all([api('GET', '/outreach-message'), api('GET', '/voice'), api('GET', '/stores')]);
+  const [saved, voice, { stores }, capabilities] = await Promise.all([api('GET', '/outreach-message'), api('GET', '/voice'), api('GET', '/stores'), api('GET', '/capabilities')]);
   if (!live()) return;
   let current = saved;
   const text = kept.message ?? saved.text;
@@ -545,7 +564,7 @@ async function messageView(live) {
       <h2 class="m-text-4" id="voice-title">Voice</h2>
       <p class="lead">Written for Eric to send to each store’s buyer or owner, using the saved Srivant communication style.</p>
       <fieldset class="voice-grid"><legend class="sr-only">Choose a voice</legend>${Object.entries(VOICES).map(([key, [name, about, sample]]) => html`
-        <label class="voice m-surface"><input type="radio" name="voice" value="${key}" ${voice.style === key ? new Html('checked') : ''}><strong>${name}</strong><span>${about}</span><q>${sample}</q></label>`)}</fieldset>
+        <label class="voice m-surface"><input type="radio" name="voice" value="${key}" ${voice.style === key ? new Html('checked') : ''} ${capabilities.teamActions ? '' : new Html('disabled')}><strong>${name}</strong><span>${about}</span><q>${sample}</q></label>`)}</fieldset>
       <details class="rules"><summary>The rules every email follows</summary><ul>${voice.rules.map((rule) => html`<li>${rule}</li>`)}</ul></details>
     </section>`;
 
@@ -603,7 +622,8 @@ const CATEGORIES = {
 };
 
 async function repliesView(live, sorted) {
-  const { replies } = sorted ?? await api('GET', '/replies');
+  const [replyData, capabilities] = await Promise.all([sorted ?? api('GET', '/replies'), api('GET', '/capabilities')]);
+  const { replies } = replyData;
   if (!live()) return;
   const group = (title, about, items) => html`<section class="tray" aria-label="${title}"><header><h2 class="m-text-4">${title} <span>${items.length}</span></h2><p class="small">${about}</p></header>
     ${items.map((reply) => html`<article class="reply m-surface">
@@ -611,7 +631,7 @@ async function repliesView(live, sorted) {
       <blockquote>${reply.body}</blockquote>
       <p class="small">${reply.reason}${reply.followUpsStopped ? html` <b>Follow-ups stopped.</b>` : ''}</p></article>`)}</section>`;
   main.innerHTML = html`
-    <header class="head"><div><h1 class="title">Replies</h1><p class="lead">How answers would be sorted once you’re emailing stores.</p></div>${button('sort', 'Sort again', { second: true })}</header>
+    <header class="head"><div><h1 class="title">Replies</h1><p class="lead">How answers would be sorted once you’re emailing stores.</p></div>${capabilities.teamActions ? button('sort', 'Sort again', { second: true }) : ''}</header>
     <p class="saved">These ten replies are samples we wrote. No store sent them, and no inbox is connected.</p>
     <div class="trays">${group('Needs Eric', 'A person should answer these.', replies.filter((r) => r.needsEric))}${group('Handled', 'Nothing for you to do here.', replies.filter((r) => !r.needsEric))}</div>`;
   actions({

@@ -11,7 +11,11 @@
     "build": "pnpm -r build",
     "start": "pnpm -r build && node apps/api/dist/index.js",
     "test": "pnpm -r test",
-    "typecheck": "pnpm -r typecheck"
+    "typecheck": "pnpm -r typecheck",
+    "security:check": "node scripts/security-check.mjs",
+    "dry-run": "node scripts/railway-dry-run.mjs",
+    "regenerate:drafts": "node scripts/regenerate-drafts.mjs",
+    "verify": "pnpm security:check && pnpm typecheck && pnpm test && pnpm build"
   },
   "devDependencies": {
     "@types/node": "^24.10.0",

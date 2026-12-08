@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { timingSafeEqual } from "node:crypto";
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { listFindings, LocalDraftWriter } from "@eric-demo/email-generator";
 import { ApiError } from "./api-error.js";
@@ -12,7 +13,41 @@ const MAX_BODY = 64_000;
 type Reply = [status: number, payload: unknown];
 type Handler = (params: string[], request: IncomingMessage) => Promise<Reply> | Reply;
 
-export function createHttpServer(repository: Repository, research: ResearchService, drafts = new DraftService(repository, new LocalDraftWriter())) {
+export interface HttpServerOptions {
+  forceSortFailure?: boolean;
+  teamKey?: string;
+  rateLimitMax?: number;
+  rateLimitWindowMs?: number;
+}
+
+export function createHttpServer(
+  repository: Repository,
+  research: ResearchService,
+  drafts = new DraftService(repository, new LocalDraftWriter()),
+  options: HttpServerOptions = {}
+) {
+  const starts = new Map<string, number[]>();
+  const hasTeamAccess = (request: IncomingMessage): boolean => {
+    if (!options.teamKey) return true;
+    const supplied = request.headers["x-team-key"];
+    if (typeof supplied !== "string") return false;
+    const expected = Buffer.from(options.teamKey);
+    const actual = Buffer.from(supplied);
+    return expected.length === actual.length && timingSafeEqual(expected, actual);
+  };
+  const requireTeam = (request: IncomingMessage): void => {
+    if (!hasTeamAccess(request)) throw new ApiError("UNAUTHORIZED_TEAM_CALL", 403);
+  };
+  const limitStart = (request: IncomingMessage, action: string): void => {
+    const now = Date.now();
+    const windowMs = options.rateLimitWindowMs ?? 60_000;
+    const maximum = options.rateLimitMax ?? 20;
+    const key = `${request.socket.remoteAddress ?? "unknown"}:${action}`;
+    const recent = (starts.get(key) ?? []).filter((at) => now - at < windowMs);
+    if (recent.length >= maximum) throw new ApiError("RATE_LIMITED", 429);
+    recent.push(now);
+    starts.set(key, recent);
+  };
   const store = (id: string) => {
     const found = repository.getStore(id);
     if (!found) throw new ApiError("STORE_NOT_FOUND", 404);
@@ -27,12 +62,35 @@ export function createHttpServer(repository: Repository, research: ResearchServi
     const raw = JSON.parse(readFileSync(new URL("../../../data/seeds/replies.json", import.meta.url), "utf8")) as RawReply[];
     return { isSample: true, sortedAt: new Date().toISOString(), replies: raw.map(sortReply) };
   };
+  let savedReplies = replies();
+  let sorting: Promise<typeof savedReplies> | null = null;
+  const sortReplies = (): Promise<typeof savedReplies> => {
+    if (sorting) return sorting;
+    const task = Promise.resolve().then(() => {
+      if (options.forceSortFailure) throw new ApiError("SORT_FAILED", 502);
+      savedReplies = replies();
+      return savedReplies;
+    }).finally(() => { if (sorting === task) sorting = null; });
+    sorting = task;
+    return task;
+  };
 
   const routes: Array<[method: string, path: string, handler: Handler]> = [
     ["GET", "/health", () => [200, { ok: true, db: repository.listStores().length > 0 }]],
+    ["GET", "/capabilities", (_params, request) => [200, { teamActions: hasTeamAccess(request) }]],
     ["GET", "/stores", () => [200, { stores: repository.listStores() }]],
+    ["POST", "/stores/refresh", (_params, request) => {
+      requireTeam(request);
+      const stores = JSON.parse(readFileSync(new URL("../../../data/seeds/stores.json", import.meta.url), "utf8"));
+      return [200, { refreshed: repository.refreshStores(stores, new Date().toISOString()) }];
+    }],
+    ["POST", "/stores/resync", (_params, request) => {
+      requireTeam(request);
+      return [200, { resynced: repository.resyncStatuses(new Date().toISOString()) }];
+    }],
     ["GET", "/stores/:id", ([id]) => [200, store(id!)]],
-    ["POST", "/stores/:id/research", ([id]) => {
+    ["POST", "/stores/:id/research", ([id], request) => {
+      limitStart(request, "research");
       const started = research.start(id!);
       return [202, { runId: started.run.runId, joined: started.joined }];
     }],
@@ -56,7 +114,10 @@ export function createHttpServer(repository: Repository, research: ResearchServi
       return [200, run];
     }],
     ["GET", "/stores/:id/drafts", ([id]) => [200, { versions: repository.listDrafts(store(id!).id) }]],
-    ["POST", "/stores/:id/drafts", async ([id], request) => [201, await drafts.write(id!, await readJson(request))]],
+    ["POST", "/stores/:id/drafts", async ([id], request) => {
+      limitStart(request, "draft");
+      return [201, await drafts.write(id!, await readJson(request))];
+    }],
     ["POST", "/stores/:id/drafts/versions", async ([id], request) => [201, drafts.edit(id!, await readJson(request))]],
     ["POST", "/stores/:id/drafts/versions/:version/approve", ([id, version]) => [200, drafts.approve(id!, version!)]],
     ["POST", "/stores/:id/drafts/reject", ([id]) => [200, drafts.reject(id!)]],
@@ -64,9 +125,13 @@ export function createHttpServer(repository: Repository, research: ResearchServi
     ["GET", "/outreach-message", () => [200, repository.getMessage()]],
     ["PUT", "/outreach-message", async (_params, request) => [200, drafts.saveMessage(await readJson(request))]],
     ["GET", "/voice", () => [200, voice()]],
-    ["PUT", "/voice", async (_params, request) => { drafts.saveToneStyle(await readJson(request)); return [200, voice()]; }],
-    ["GET", "/replies", () => [200, replies()]],
-    ["POST", "/replies/sort", () => [200, replies()]]
+    ["PUT", "/voice", async (_params, request) => { requireTeam(request); drafts.saveToneStyle(await readJson(request)); return [200, voice()]; }],
+    ["GET", "/replies", () => [200, savedReplies]],
+    ["POST", "/replies/sort", async (_params, request) => {
+      requireTeam(request);
+      limitStart(request, "sort");
+      return [200, await sortReplies()];
+    }]
   ];
   const compiled = routes.map(([method, path, handler]) => ({ method, handler, pattern: new RegExp(`^/api/v1${path.replace(/:[a-z]+/g, "([^/]+)")}$`) }));
 

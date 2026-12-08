@@ -21,7 +21,8 @@ export async function serveStatic(pathname: string, response: ServerResponse, he
     const content = await readFile(file);
     response.writeHead(200, {
       "content-type": type, "content-length": content.byteLength, "cache-control": "no-cache",
-      "x-content-type-options": "nosniff", "referrer-policy": "same-origin"
+      "x-content-type-options": "nosniff", "referrer-policy": "same-origin",
+      "x-robots-tag": "noindex, nofollow, noarchive"
     });
     response.end(headOnly ? undefined : content);
     return true;

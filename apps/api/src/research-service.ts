@@ -12,7 +12,7 @@ export class ResearchService {
   constructor(
     private readonly repository: Repository,
     private readonly scraper: StoreScraper,
-    private readonly options: { timeoutMs?: number; retryDelayMs?: number } = {}
+    private readonly options: { timeoutMs?: number; retryDelayMs?: number; forceFail?: boolean } = {}
   ) {}
 
   start(storeId: string): { run: ResearchRun; joined: boolean } {
@@ -35,17 +35,18 @@ export class ResearchService {
       runId, current, RESEARCH_STEPS.slice(0, RESEARCH_STEPS.indexOf(current)), detail, new Date().toISOString());
     let timer: NodeJS.Timeout | undefined;
     try {
+      if (this.options.forceFail) throw new ApiError("FORCED_RESEARCH_FAILURE", 503);
       const limit = new Promise<never>((_resolve, reject) => {
         timer = setTimeout(() => reject(new ApiError("TIMED_OUT", 504)), this.options.timeoutMs ?? 45_000);
       });
       const scrape = await Promise.race([this.scrapeWithRetry(store, report), limit]);
       report("comparing_margin", "Comparing estimated margins");
       const result = buildResearchResult(store, scrape, this.repository.getWholesale(store.segment), new Date().toISOString());
-      if (result.brands.length === 0) throw new ApiError("NO_DENIM_FOUND", 422);
       this.repository.completeResearch(runId, result, new Date().toISOString());
     } catch (error) {
       const code = error instanceof ApiError ? error.code : "SITE_RESEARCH_FAILED";
-      console.error("Research run failed", { runId, storeId: store.id, code, reason: error instanceof Error ? error.message : String(error) });
+      // Do not log provider/site error text: it may contain a URL or credential supplied by an upstream service.
+      console.error("Research run failed", { runId, storeId: store.id, code });
       this.repository.failResearch(runId, code, new Date().toISOString());
     } finally {
       clearTimeout(timer);
@@ -59,7 +60,6 @@ export class ResearchService {
           storeId: store.id, website: store.researchUrl, storeName: store.name, city: store.city,
           onProgress: (progress) => report(progress.step, progress.detail)
         });
-        if (scrape.products.length === 0) throw new ApiError("NO_DENIM_FOUND", 422);
         return scrape;
       } catch (error) {
         // Asking again straight away only makes a busy site refuse us for longer.

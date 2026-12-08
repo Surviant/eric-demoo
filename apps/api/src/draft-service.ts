@@ -9,11 +9,28 @@ import { Repository } from "./repository.js";
 
 /** Creates, edits and approves drafts. There is deliberately no way to send one. */
 export class DraftService {
-  constructor(private readonly repository: Repository, private readonly writer: DraftWriter) {}
+  private readonly runningWrites = new Map<string, Promise<DraftVersion>>();
 
-  async write(storeId: string, body: unknown): Promise<DraftVersion> {
+  constructor(
+    private readonly repository: Repository,
+    private readonly writer: DraftWriter,
+    private readonly options: { forceFail?: boolean } = {}
+  ) {}
+
+  write(storeId: string, body: unknown): Promise<DraftVersion> {
+    const running = this.runningWrites.get(storeId);
+    if (running) return running;
+    const task = this.writeOnce(storeId, body).finally(() => {
+      if (this.runningWrites.get(storeId) === task) this.runningWrites.delete(storeId);
+    });
+    this.runningWrites.set(storeId, task);
+    return task;
+  }
+
+  private async writeOnce(storeId: string, body: unknown): Promise<DraftVersion> {
     const store = this.repository.getStore(storeId);
     if (!store) throw new ApiError("STORE_NOT_FOUND", 404);
+    if (this.repository.getRunningResearch(storeId)) throw new ApiError("RESEARCH_IN_PROGRESS", 409);
     const research = this.repository.getShownResearch(storeId)?.result;
     if (!research) throw new ApiError("RESEARCH_REQUIRED", 409);
     const asked = field(body, "selectedFindings");
@@ -23,11 +40,19 @@ export class DraftService {
     if (selectedFindings.some((key) => !available.has(key))) throw new ApiError("FINDING_NOT_AVAILABLE", 422);
 
     const toneStyle = this.repository.getToneStyle();
-    const emails = await this.writer.write({
-      store, research, selectedFindings, style: toneStyle, outreachMessage: this.repository.getMessage().text,
-      tone: this.repository.getTone(),
-      variation: this.repository.listDrafts(storeId).filter((draft) => draft.origin === "written").length
-    });
+    let emails: DraftSet;
+    try {
+      if (this.options.forceFail) throw new Error("Forced draft failure");
+      emails = validateGeneratedEmails(await this.writer.write({
+        store, research, selectedFindings, style: toneStyle, outreachMessage: this.repository.getMessage().text,
+        tone: this.repository.getTone(),
+        variation: this.repository.listDrafts(storeId).filter((draft) => draft.origin === "written").length
+      }));
+      rejectUntickedBrands(emails, research.brands.map((item) => item.brand), selectedFindings);
+    } catch (error) {
+      if (error instanceof ApiError) throw error;
+      throw new ApiError("DRAFT_WRITE_FAILED", 502);
+    }
     return this.add(storeId, "written", toneStyle, selectedFindings, emails);
   }
 
@@ -48,6 +73,7 @@ export class DraftService {
     const draft = drafts.find((item) => item.id === versionId);
     if (!draft) throw new ApiError("VERSION_NOT_FOUND", 404);
     if (draft !== drafts[0]) throw new ApiError("NEWER_VERSION_EXISTS", 409);
+    if (draft.status === "rejected") throw new ApiError("UNDO_REQUIRED", 409);
     return draft.status === "approved" ? draft : this.repository.setDraftStatus(draft, "approved", new Date().toISOString());
   }
 
@@ -90,6 +116,21 @@ function readEmail(value: unknown): DraftEmail {
   if (typeof subject !== "string" || !subject.trim() || subject.length > 200) throw new ApiError("SUBJECT_LENGTH", 400);
   if (typeof body !== "string" || !body.trim() || body.length > 6000) throw new ApiError("BODY_LENGTH", 400);
   return { subject: subject.replace(/\s+/g, " ").trim(), body: body.trim() };
+}
+
+function validateGeneratedEmails(value: unknown): DraftSet {
+  return {
+    first: readEmail(field(value, "first")),
+    followUp1: { ...readEmail(field(value, "followUp1")), timingLabel: FOLLOW_UP_TIMING[0] },
+    followUp2: { ...readEmail(field(value, "followUp2")), timingLabel: FOLLOW_UP_TIMING[1] }
+  };
+}
+
+function rejectUntickedBrands(emails: DraftSet, brands: string[], selected: FindingKey[]): void {
+  if (selected.includes("brands")) return;
+  const text = Object.values(emails).map((email) => `${email.subject}\n${email.body}`).join("\n").toLocaleLowerCase();
+  const forbidden = brands.find((brand) => brand !== "Couldn't determine" && text.includes(brand.toLocaleLowerCase()));
+  if (forbidden) throw new ApiError("UNTICKED_BRAND_IN_DRAFT", 422);
 }
 
 const field = (value: unknown, key: string): unknown =>

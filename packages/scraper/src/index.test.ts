@@ -71,6 +71,21 @@ test("respects robots.txt", async () => {
   assert.equal(partly.products.length, 0);
 });
 
+test("rejects social-only, cross-site redirect and explicitly non-English storefronts", async () => {
+  await assert.rejects(
+    () => new WebsiteStoreScraper(new FixtureFetcher()).scrape({ storeId: "social", website: "https://instagram.com/demo" }),
+    /social profile/
+  );
+  await assert.rejects(
+    () => new WebsiteStoreScraper({ fetchPage: async () => ({ url: "https://other.example.net/", html: "<html lang='en'>" }) }).scrape(request),
+    /redirected to another website/
+  );
+  await assert.rejects(
+    () => new WebsiteStoreScraper({ fetchPage: async (url) => ({ url, html: "<html lang='fr'><p>Jean</p></html>" }) }).scrape(request),
+    /not in English/
+  );
+});
+
 test("a price beside a size stays a price, and one product page counts once", async () => {
   const html = `<div class="product-card"><a href="/products/a?variant=1"><h3>Straight Jean</h3></a><div class="price"><span>$615</span><span>1</span></div></div>
     <a href="/products/a?variant=2">Straight Jean in black</a>`;

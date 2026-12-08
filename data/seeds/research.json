@@ -2363,5 +2363,129 @@
    }
   ],
   "savedOn": "2026-12-07T23:12:13.657Z"
+ },
+ {
+  "storeId": "by-the-creek-sd",
+  "summary": [
+   "3 denim brands verified from the store's denim collection.",
+   "Only brands with enough full-price evidence receive a margin estimate."
+  ],
+  "contactEmail": null,
+  "brands": [
+   {
+    "brand": "Risen",
+    "lowestPrice": 56.99,
+    "highestPrice": 59.99,
+    "typicalPrice": 59.99,
+    "stylesSeen": 4,
+    "storeCostRange": [24, 30],
+    "storeMargin": {
+     "dollarsPerPair": [29.99, 35.99],
+     "percent": [50, 60]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [4.99, 4.99],
+     "percent": [8, 8]
+    },
+    "evidenceUrls": [
+     "https://bythecreeksd.com/collections/bottoms/products/risen-scarlet-cuffed-barrels-27-29-copy",
+     "https://bythecreeksd.com/collections/bottoms/products/risen-taylor-tummy-control-straight-denim",
+     "https://bythecreeksd.com/collections/bottoms/products/risen-parker-med-wash-cuffed-barrels-25-5-27-5",
+     "https://bythecreeksd.com/collections/bottoms/products/risen-bryn-light-crop-barrel"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "JBD",
+    "lowestPrice": 59.99,
+    "highestPrice": 59.99,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://bythecreeksd.com/collections/bottoms/products/jbd-front-detail-clean-hem-straight-washed-black-dp712",
+     "https://bythecreeksd.com/collections/bottoms/products/jbd-slim-straight-vintage-jean-vintage-brown-dp721"
+    ],
+    "marginNote": "Not enough full-price information"
+   },
+   {
+    "brand": "VERVET",
+    "lowestPrice": 59.99,
+    "highestPrice": 64.99,
+    "typicalPrice": null,
+    "stylesSeen": 2,
+    "storeCostRange": null,
+    "storeMargin": null,
+    "ericLineMargin": null,
+    "evidenceUrls": [
+     "https://bythecreeksd.com/collections/denim"
+    ],
+    "marginNote": "Not enough full-price information"
+   }
+  ],
+  "savedOn": "2026-12-08T12:00:00.000Z"
+ },
+ {
+  "storeId": "general-quarters",
+  "summary": [
+   "2 denim brands verified from current full-price product listings.",
+   "Sale products were excluded from margin estimates."
+  ],
+  "contactEmail": "service@generalquarters.com",
+  "brands": [
+   {
+    "brand": "OrSlow",
+    "lowestPrice": 285,
+    "highestPrice": 395,
+    "typicalPrice": 345,
+    "stylesSeen": 3,
+    "storeCostRange": [138, 172.5],
+    "storeMargin": {
+     "dollarsPerPair": [172.5, 207],
+     "percent": [50, 60]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [281, 281],
+     "percent": [81, 81]
+    },
+    "evidenceUrls": [
+     "https://generalquarters.com/collections/vendors?q=OrSlow"
+    ],
+    "marginNote": null
+   },
+   {
+    "brand": "Rogue Territory",
+    "lowestPrice": 265,
+    "highestPrice": 265,
+    "typicalPrice": 265,
+    "stylesSeen": 4,
+    "storeCostRange": [106, 132.5],
+    "storeMargin": {
+     "dollarsPerPair": [132.5, 159],
+     "percent": [50, 60]
+    },
+    "ericLineMargin": {
+     "dollarsPerPair": [201, 201],
+     "percent": [76, 76]
+    },
+    "evidenceUrls": [
+     "https://generalquarters.com/collections/rogue-territory"
+    ],
+    "marginNote": null
+   }
+  ],
+  "savedOn": "2026-12-08T12:00:00.000Z"
+ },
+ {
+  "storeId": "lone-flag",
+  "summary": [
+   "0 current denim brands found.",
+   "The storefront says it is not taking orders, so no comparison or outreach draft was generated."
+  ],
+  "contactEmail": null,
+  "brands": [],
+  "savedOn": "2026-12-08T12:00:00.000Z"
  }
 ]

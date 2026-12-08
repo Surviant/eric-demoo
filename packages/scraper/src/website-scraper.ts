@@ -8,6 +8,7 @@ const MAX_CATALOGS = 3;
 const DENIM_PATH = /denim|jeans?\b/i;
 const TROUSER_PATH = /pants?\b|bottoms?\b|trousers?\b/i;
 const OTHER_PATH = /service|repair|jacket|short|skirt|shirt|sweat|dress|sale/i;
+const SOCIAL_HOST = /(^|\.)(instagram\.com|facebook\.com|tiktok\.com|x\.com|twitter\.com|pinterest\.com)$/i;
 
 export class WebsiteStoreScraper implements StoreScraper {
   constructor(private readonly fetcher: PageFetcher, private readonly maxPages = 8) {}
@@ -16,12 +17,17 @@ export class WebsiteStoreScraper implements StoreScraper {
     const report = (step: ScrapeProgress["step"], detail: string) => request.onProgress?.({ step, detail });
     const pagesVisited: string[] = [];
     const warnings: string[] = [];
+    const requested = new URL(request.website);
+    if (SOCIAL_HOST.test(requested.hostname)) throw new Error("A social profile is not a readable store website");
 
     report("reading_site", `Opening ${new URL(request.website).hostname}`);
     const allowed = await this.#robots(request.website);
     const permitted = (url: string) => allowed(new URL(url).pathname + new URL(url).search);
     if (!permitted(request.website)) throw new Error("The site's robots.txt asks us not to read this page");
     const home = await this.fetcher.fetchPage(request.website);
+    if (!sameSite(requested.hostname, new URL(home.url).hostname)) throw new Error("The store redirected to another website");
+    const language = home.html.match(/<html\b[^>]*\blang=["']?([a-z-]+)/i)?.[1]?.toLowerCase();
+    if (language && !language.startsWith("en")) throw new Error(`The store page is not in English (${language})`);
     pagesVisited.push(home.url);
     const origin = new URL(home.url).origin;
     const currency = readCurrency(home.html);
@@ -121,3 +127,8 @@ function collect(into: Map<string, ScrapedProduct>, batch: ScrapedProduct[]): vo
 }
 
 const describe = (url: string, error: unknown): string => `${url}: ${error instanceof Error ? error.message : "Unknown fetch error"}`;
+
+function sameSite(left: string, right: string): boolean {
+  const root = (hostname: string) => hostname.toLowerCase().split(".").filter(Boolean).slice(-2).join(".");
+  return root(left) === root(right);
+}
