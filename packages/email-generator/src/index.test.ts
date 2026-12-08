@@ -13,9 +13,12 @@ test("builds a no-send prompt with only selected evidence", () => {
 
   assert.match(prompts.system, /exactly three drafts/);
   assert.match(prompts.system, /direct, practical, candid and calm/);
-  assert.match(prompts.system, /Sign off as: Srivant/);
+  assert.match(prompts.system, /Sign off as: Eric, Park Showroom/);
+  assert.match(prompts.system, /brands are comparison evidence only, never recipients/);
   assert.match(prompts.user, /"noSending": true/);
   assert.match(prompts.user, /"deadline": null/);
+  assert.match(prompts.user, /"sender": "Eric Martin at Park Showroom"/);
+  assert.match(prompts.user, /Demo Store's buyer or owner/);
   assert.match(prompts.user, /Brand A/);
   assert.doesNotMatch(prompts.user, /"priceRange":/);
 });

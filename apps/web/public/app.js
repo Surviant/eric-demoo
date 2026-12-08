@@ -54,7 +54,7 @@ const VOICES = {
   warm: ['Warm', 'A little more personal, for stores you’d like to know better.', 'I’d be glad to show you the line. Is there a day that suits you?'],
   brief: ['Brief', 'As few words as possible, for busy owners.', 'Worth a look?']
 };
-const FINDINGS = { brands: 'Brands they carry', prices: 'Their shelf prices', margin: 'The margin comparison' };
+const FINDINGS = { brands: 'Customer’s current denim brands', prices: 'Customer’s shelf prices', margin: 'The customer margin comparison' };
 const UNKNOWN = 'Couldn\'t determine';
 
 const money = (n) => `$${Math.round(n).toLocaleString('en-US')}`;
@@ -372,7 +372,7 @@ function showResults(store, data, versions, head, failure, common) {
         <p class="stamp-line small">${shown.summary.join(' ')} Read on ${date(shown.savedOn, true)}. <button type="button" class="plain" data-act="start">Research again</button></p>
       </div>
       <aside class="pick m-surface" aria-labelledby="pick-title">
-        <h2 class="m-text-4" id="pick-title">What should the emails mention?</h2>
+        <h2 class="m-text-4" id="pick-title">What should the customer email mention?</h2>
         <fieldset><legend class="sr-only">Findings to mention</legend>${findings.map((f) => html`
           <label class="finding ${f.available ? '' : 'is-off'}"><input type="checkbox" value="${f.key}" ${ticks.has(f.key) ? new Html('checked') : ''} ${f.available ? '' : new Html('disabled')}>
             <span><strong>${FINDINGS[f.key]}</strong><small>${f.text ?? f.reason}</small></span></label>`)}</fieldset>
@@ -451,7 +451,7 @@ async function draftsView(id, live, openId) {
   main.innerHTML = html`${head}
     <div class="version">
       <label>Version <select id="version" ${edit ? new Html('disabled') : ''}>${versions.map((v) => html`<option value="${v.id}" ${v === version ? new Html('selected') : ''}>${v.versionNumber}, ${v.origin === 'edited' ? 'edited' : 'written'} ${date(v.createdAt, true)}</option>`)}</select></label>
-      <p class="small">Mentions ${version.selectedFindings.map((key) => FINDINGS[key].toLowerCase()).join(', ')}. ${VOICES[version.toneStyle][0]} voice. Written using the temporary stand-in voice profile.</p>
+      <p class="small">To ${store.name}’s buyer or owner. From Eric at Park Showroom. Mentions ${version.selectedFindings.map((key) => FINDINGS[key].toLowerCase()).join(', ')}. ${VOICES[version.toneStyle][0]} variation of the saved Srivant writing style.</p>
       ${edit || old ? '' : html`<button type="button" class="plain" data-act="rewrite">Write again</button>`}
     </div>
     <form class="letters" id="letters" data-status="${edit ? 'editing' : version.status}" novalidate>${EMAILS.map(([key, label]) => html`
@@ -543,7 +543,7 @@ async function messageView(live) {
     </div>
     <section class="voices" aria-labelledby="voice-title">
       <h2 class="m-text-4" id="voice-title">Voice</h2>
-      <p class="lead">A temporary stand-in based on Srivant’s writing style, until there’s one based on Eric’s.</p>
+      <p class="lead">Written for Eric to send to each store’s buyer or owner, using the saved Srivant communication style.</p>
       <fieldset class="voice-grid"><legend class="sr-only">Choose a voice</legend>${Object.entries(VOICES).map(([key, [name, about, sample]]) => html`
         <label class="voice m-surface"><input type="radio" name="voice" value="${key}" ${voice.style === key ? new Html('checked') : ''}><strong>${name}</strong><span>${about}</span><q>${sample}</q></label>`)}</fieldset>
       <details class="rules"><summary>The rules every email follows</summary><ul>${voice.rules.map((rule) => html`<li>${rule}</li>`)}</ul></details>

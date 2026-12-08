@@ -25,6 +25,7 @@ export class DraftService {
     const toneStyle = this.repository.getToneStyle();
     const emails = await this.writer.write({
       store, research, selectedFindings, style: toneStyle, outreachMessage: this.repository.getMessage().text,
+      tone: this.repository.getTone(),
       variation: this.repository.listDrafts(storeId).filter((draft) => draft.origin === "written").length
     });
     return this.add(storeId, "written", toneStyle, selectedFindings, emails);

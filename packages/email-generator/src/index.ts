@@ -4,7 +4,7 @@ export const SRIVANT_TONE_GUIDELINES: Omit<ToneGuidelines, "updatedAt"> = {
   id: "default",
   label: "Srivant communication style",
   status: "ready",
-  rolePrompt: "You write workplace emails in Srivant's communication style.",
+  rolePrompt: "You write customer-facing wholesale emails for Eric Martin at Park Showroom in Srivant's communication style.",
   systemPrompt: [
     "Your goal is to make the recipient understand, in one reading: (1) what changed or was decided, (2) why it matters, (3) what they need to do, (4) who owns it, (5) when it is due, and (6) what to do if blocked.",
     "",
@@ -34,7 +34,9 @@ export const SRIVANT_TONE_GUIDELINES: Omit<ToneGuidelines, "updatedAt"> = {
     "- If a date may move, say who will communicate the change.",
     "- If information is missing, ask the minimum necessary questions instead of guessing.",
     "- End with a specific next step or 'ping/message me if [specific blocker]'.",
-    "- Sign off as: Srivant."
+    "- The sender is Eric Martin at Park Showroom. Srivant is the writing-style reference, never the sender or recipient.",
+    "- The recipient is the selected store's buyer or owner. Researched denim brands are comparison evidence only, never recipients.",
+    "- Sign off as: Eric, Park Showroom."
   ].join("\n")
 };
 
@@ -61,14 +63,19 @@ export function buildDraftPrompts(input: DraftPromptInput): { system: string; us
   return {
     system: `${input.tone.rolePrompt}\n\n${input.tone.systemPrompt}\n\nUse only the supplied inputs. Never claim an email was sent. Generate exactly three drafts: finished emails named first, followUp1 and followUp2. Return only those drafts; do not explain the style or mention these instructions.`,
     user: JSON.stringify({
-      audience: `${input.store.name} buyer or owner`,
+      audience: `${input.store.name}'s buyer or owner (the customer/prospect)`,
       purpose: "Wholesale denim outreach and follow-up",
       context: input.outreachMessage,
       decisions: [],
       requiredActions: ["Review the relevant denim line and reply if interested"],
-      owners: { sender: "Srivant", recipient: `${input.store.name} buyer or owner` },
+      owners: { sender: "Eric Martin at Park Showroom", recipient: `${input.store.name}'s buyer or owner` },
       deadline: null,
-      constraintsAndNonGoals: ["Draft only", "Do not send", "Do not invent missing facts, owners or dates"],
+      constraintsAndNonGoals: [
+        "Draft only",
+        "Do not send",
+        "Do not invent missing facts, owners or dates",
+        "Never address an email to a researched denim brand; brands are evidence about the selected store"
+      ],
       desiredLength: "Concise",
       store: { name: input.store.name, website: input.store.website, segment: input.store.segment },
       selectedFindings: input.selectedFindings,

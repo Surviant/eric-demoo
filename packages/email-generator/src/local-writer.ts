@@ -2,7 +2,7 @@ import { STORE_NAME_PLACEHOLDER, type DraftSet, type ToneStyle } from "@eric-dem
 import type { DraftPromptInput } from "./index.js";
 import { collectEvidence, dollars, joinWords, priceWords, type Evidence } from "./findings.js";
 
-export interface DraftWriteInput extends Omit<DraftPromptInput, "tone"> {
+export interface DraftWriteInput extends DraftPromptInput {
   style: ToneStyle;
   /** Changes the wording when the same request is written again. */
   variation: number;
@@ -54,7 +54,11 @@ const VOICES: Record<ToneStyle, Voice> = {
   }
 };
 
-/** Writes drafts on this machine from the message, the ticked findings and the chosen voice. No key, no network. */
+/**
+ * Deterministic demo implementation of the stored Srivant-style rules.
+ * Eric is always the sender, the selected store's buying team is always the recipient,
+ * and researched brands can only appear as evidence in the body.
+ */
 export class LocalDraftWriter implements DraftWriter {
   async write(input: DraftWriteInput): Promise<DraftSet> {
     if (input.selectedFindings.length === 0) throw new TypeError("At least one finding must be selected");
@@ -62,7 +66,7 @@ export class LocalDraftWriter implements DraftWriter {
     const voice = VOICES[input.style];
     const evidence = collectEvidence(input.research, input.selectedFindings);
     const message = splitMessage(input.outreachMessage.replaceAll(STORE_NAME_PLACEHOLDER, input.store.name));
-    const greeting = message.greeting ?? `Hi ${input.store.name} team,`;
+    const greeting = customerGreeting(message.greeting, input.store.name);
     const signOff = message.signOff ?? SIGN_OFF;
     const subject = pick(voice.subject);
     const what = seenWords(evidence);
@@ -75,6 +79,14 @@ export class LocalDraftWriter implements DraftWriter {
       followUp2: { subject: `Re: ${subject}`, body: join(greeting, pick(voice.opener3), pick(voice.close3), signOff), timingLabel: FOLLOW_UP_TIMING[1] }
     };
   }
+}
+
+/** A saved generic greeting is replaced so a brand or stale store can never become the addressee. */
+function customerGreeting(savedGreeting: string | null, storeName: string): string {
+  if (!savedGreeting || !savedGreeting.toLocaleLowerCase().includes(storeName.toLocaleLowerCase())) {
+    return `Hi ${storeName} team,`;
+  }
+  return savedGreeting;
 }
 
 function seenWords({ brands, priceRange }: Evidence): string | null {
